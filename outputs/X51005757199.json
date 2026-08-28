@@ -1,0 +1,37 @@
+{
+  "file": "X51005757199.jpg",
+  "store_name": {
+    "value": "POPULAR BOOK",
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01/03/18",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-80769188 /",
+      "price": 80757830.0,
+      "confidence": 0.894
+    },
+    {
+      "name": "SITI Trans",
+      "price": 21396.0,
+      "confidence": 0.94
+    },
+    {
+      "name": "T @ 6% 3.77",
+      "price": 9.23,
+      "confidence": 0.812
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.848,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

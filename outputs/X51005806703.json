@@ -1,0 +1,37 @@
+{
+  "file": "X51005806703.jpg",
+  "store_name": {
+    "value": "| Cash Sale",
+    "confidence": 0.914,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06/02/2018",
+    "confidence": 0.931,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "| PLASTIC BOWL",
+      "price": 2.8,
+      "confidence": 0.844
+    },
+    {
+      "name": "Rounding Adjustment : 0,",
+      "price": 0.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "SR@6% 103.49",
+      "price": 621.0,
+      "confidence": 0.8
+    }
+  ],
+  "total_amount": {
+    "value": 29.0,
+    "confidence": 0.942,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

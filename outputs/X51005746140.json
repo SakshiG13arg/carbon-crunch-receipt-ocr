@@ -1,0 +1,47 @@
+{
+  "file": "X51005746140.jpg",
+  "store_name": {
+    "value": "FOF",
+    "confidence": 0.489,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 0.91,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 012",
+      "price": 9719498.0,
+      "confidence": 0.89
+    },
+    {
+      "name": "SALESPERSON. TIME: 09:43",
+      "price": 0.0,
+      "confidence": 0.53
+    },
+    {
+      "name": "9555223500307 24 2.33",
+      "price": 55.99,
+      "confidence": 0.828
+    },
+    {
+      "name": "9557166110018 2 2.00 4,",
+      "price": 0.0,
+      "confidence": 0.818
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.865
+    }
+  ],
+  "total_amount": {
+    "value": 26.0,
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

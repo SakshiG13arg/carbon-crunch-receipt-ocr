@@ -1,0 +1,52 @@
+{
+  "file": "X51005337877.jpg",
+  "store_name": {
+    "value": "UROKO JAPANESE CUISINE SDN BHD",
+    "confidence": 0.966,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.905,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "03-7932 1023/",
+      "price": 191.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "Bill No : Q1H",
+      "price": 25029.0,
+      "confidence": 0.718
+    },
+    {
+      "name": "Table No",
+      "price": 9.0,
+      "confidence": 0.853
+    },
+    {
+      "name": "UDON @",
+      "price": 24.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "service Chg 10.00% : 4,",
+      "price": 0.0,
+      "confidence": 0.852
+    },
+    {
+      "name": "SR 600 5000",
+      "price": 3.0,
+      "confidence": 0.917
+    }
+  ],
+  "total_amount": {
+    "value": 46.0,
+    "confidence": 0.545,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

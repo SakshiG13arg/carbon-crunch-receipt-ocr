@@ -1,0 +1,42 @@
+{
+  "file": "X51005268200.jpg",
+  "store_name": {
+    "value": "Oe ee BN, coi",
+    "confidence": 0.463,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "/ 70\" 1.686 X SOOM BIG SIREVCH FIL\u2019",
+      "price": 792.0,
+      "confidence": 0.31
+    },
+    {
+      "name": "SUR-fUTAL (6ST)",
+      "price": 45.0,
+      "confidence": 0.457
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.675
+    },
+    {
+      "name": "ROUNDING",
+      "price": 0.0,
+      "confidence": 0.94
+    }
+  ],
+  "total_amount": {
+    "value": 15.0,
+    "confidence": 0.948,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

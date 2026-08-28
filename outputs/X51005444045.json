@@ -1,0 +1,27 @@
+{
+  "file": "X51005444045.jpg",
+  "store_name": {
+    "value": "| LOT P.T. 281%, JALAN ANGSA,",
+    "confidence": 0.846,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19-03-18",
+    "confidence": 0.674,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "s 2 / 10.75",
+      "price": 265.0,
+      "confidence": 0.618
+    }
+  ],
+  "total_amount": {
+    "value": 11.4,
+    "confidence": 0.903,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

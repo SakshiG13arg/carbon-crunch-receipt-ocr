@@ -1,0 +1,32 @@
+{
+  "file": "X51005806702.jpg",
+  "store_name": {
+    "value": "Cash Sale",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06/02/2018",
+    "confidence": 0.775,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "6R*",
+      "price": 60.0,
+      "confidence": 0.6
+    },
+    {
+      "name": "Rounding Adjustment",
+      "price": 0.0,
+      "confidence": 0.827
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "confidence": 0.877,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

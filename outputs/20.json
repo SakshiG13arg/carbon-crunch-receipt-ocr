@@ -1,0 +1,127 @@
+{
+  "file": "20.png",
+  "store_name": {
+    "value": "4& DOLLAR TREE.",
+    "confidence": 0.748,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "9/17/22",
+    "confidence": 0.941,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Storell 156 (517) 993",
+      "price": 356.0,
+      "confidence": 0.588
+    },
+    {
+      "name": "Suite",
+      "price": 101.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "Okenos MI 56252",
+      "price": 5601.0,
+      "confidence": 0.813
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.643
+    },
+    {
+      "name": "SP STICK ACTIVE DEO 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.713
+    },
+    {
+      "name": "SP STICK ACTIVE DEO 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.711
+    },
+    {
+      "name": "SP STICK ACTIVE DEO 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.782
+    },
+    {
+      "name": "SP STICK ACTIVE DEO 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.723
+    },
+    {
+      "name": "SP STICK ACTIVE DEO 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.739
+    },
+    {
+      "name": "SPEED STCK A/P ULT SPRT 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.768
+    },
+    {
+      "name": "SPEED STCK A/P ULT SPRT 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.769
+    },
+    {
+      "name": "SPEED STCK A/P ULT SPRT 1.82 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.83
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 1.0,
+      "confidence": 0.627
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.73
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.657
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.647
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.647
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.655
+    },
+    {
+      "name": "BAKBOO CHARCOAL TOOTHBRUSH 1 1.00 1",
+      "price": 7.0,
+      "confidence": 0.768
+    },
+    {
+      "name": "FIFTHTHIRO DEBIT",
+      "price": 25.44,
+      "confidence": 0.867
+    },
+    {
+      "name": "Auth/Trace Nuwber: 503800/",
+      "price": 49059.0,
+      "confidence": 0.637
+    }
+  ],
+  "total_amount": {
+    "value": 7.0,
+    "confidence": 0.758,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

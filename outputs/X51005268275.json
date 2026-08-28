@@ -1,0 +1,102 @@
+{
+  "file": "X51005268275.jpg",
+  "store_name": {
+    "value": "LIGHTROOM GALLERY SDN BHD",
+    "confidence": 0.971,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "20/11/2017",
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "BANDAR BUKIT RAJA,",
+      "price": 41050.0,
+      "confidence": 0.945
+    },
+    {
+      "name": "Code : 300-E",
+      "price": 9.0,
+      "confidence": 0.847
+    },
+    {
+      "name": "Nane : ESWARAN 012",
+      "price": 6369400.0,
+      "confidence": 0.882
+    },
+    {
+      "name": "2 * RM 46.29 UNIT ( 5.43)=RM 90",
+      "price": 57.0,
+      "confidence": 0.666
+    },
+    {
+      "name": "1 * RM 155.66 UNT ( 9.34)=RM",
+      "price": 155.66,
+      "confidence": 0.682
+    },
+    {
+      "name": "1 * RM 16.99 UNI ( 1.01)=RM",
+      "price": 16.7,
+      "confidence": 0.684
+    },
+    {
+      "name": "RM39, 80 CONTRA W LCNOO",
+      "price": 211.0,
+      "confidence": 0.862
+    },
+    {
+      "name": "Item Discount : . RM 0#",
+      "price": 20.0,
+      "confidence": 0.658
+    },
+    {
+      "name": "Service Charge : RM 0,",
+      "price": 0.0,
+      "confidence": 0.847
+    },
+    {
+      "name": "TOT\u2019 \u00b0: RM",
+      "price": 278.8,
+      "confidence": 0.675
+    },
+    {
+      "name": "CAS1, \u00a2 RM",
+      "price": 278.8,
+      "confidence": 0.492
+    },
+    {
+      "name": "BANK ACC MBB 5128 4851",
+      "price": 2118.0,
+      "confidence": 0.933
+    },
+    {
+      "name": "BANK ACC AMBANK 888 100 123",
+      "price": 3706.0,
+      "confidence": 0.95
+    },
+    {
+      "name": "co 068, 0",
+      "price": 78.0,
+      "confidence": 0.385
+    },
+    {
+      "name": "SR @ 6% 263,02",
+      "price": 18.0,
+      "confidence": 0.784
+    },
+    {
+      "name": "7R/08/EZ 0.00 0,",
+      "price": 0.0,
+      "confidence": 0.777
+    }
+  ],
+  "total_amount": {
+    "value": 940.0,
+    "confidence": 0.37,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

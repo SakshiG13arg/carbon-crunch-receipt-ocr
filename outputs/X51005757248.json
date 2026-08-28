@@ -1,0 +1,47 @@
+{
+  "file": "X51005757248.jpg",
+  "store_name": {
+    "value": "SRD FLA, AEQN TAMAN MALURT SC",
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12/03/2518",
+    "confidence": 0.839,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "1x Gi0001288a54 0",
+      "price": 2058.0,
+      "confidence": 0.393
+    },
+    {
+      "name": "Rounding &dj",
+      "price": 0.02,
+      "confidence": 0.65
+    },
+    {
+      "name": "Item Court 4 Charge Ant",
+      "price": 7.56,
+      "confidence": 0.76
+    },
+    {
+      "name": "ZR @ 0% 42.28",
+      "price": 0.0,
+      "confidence": 0.758
+    },
+    {
+      "name": "0304662 HEMADAS A/L BAL",
+      "price": 0.0,
+      "confidence": 0.642
+    }
+  ],
+  "total_amount": {
+    "value": 42.48,
+    "confidence": 0.765,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

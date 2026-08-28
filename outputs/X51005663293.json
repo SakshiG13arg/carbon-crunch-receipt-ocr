@@ -1,0 +1,32 @@
+{
+  "file": "X51005663293.jpg",
+  "store_name": {
+    "value": "2 LP OVS",
+    "confidence": 0.438,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "14-02-2018",
+    "confidence": 0.807,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Table",
+      "price": 15.0,
+      "confidence": 0.95
+    },
+    {
+      "name": "30",
+      "price": 30.0,
+      "confidence": 0.7
+    }
+  ],
+  "total_amount": {
+    "value": 4.0,
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

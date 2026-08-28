@@ -1,0 +1,32 @@
+{
+  "file": "X51005200931.jpg",
+  "store_name": {
+    "value": "Aone ae",
+    "confidence": 0.538,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL: 07-386 7524 FAX: 07-286",
+      "price": 3783.0,
+      "confidence": 0.459
+    },
+    {
+      "name": "6783 Woy\" 3.50",
+      "price": 1780.0,
+      "confidence": 0.424
+    }
+  ],
+  "total_amount": {
+    "value": 24.69,
+    "confidence": 0.581,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

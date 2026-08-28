@@ -1,0 +1,32 @@
+{
+  "file": "X51005433548.jpg",
+  "store_name": {
+    "value": "\u00bb pase KINL STH SENG. \u2018",
+    "confidence": 0.414,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "93/03/18",
+    "confidence": 0.457,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "eneeevan Payne petals \u201c",
+      "price": 7775.0,
+      "confidence": 0.212
+    },
+    {
+      "name": "a. (aoe) 0.20",
+      "price": 0.0,
+      "confidence": 0.595
+    }
+  ],
+  "total_amount": {
+    "value": 970.0,
+    "confidence": 0.202,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

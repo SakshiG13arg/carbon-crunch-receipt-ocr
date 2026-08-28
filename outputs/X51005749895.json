@@ -1,0 +1,72 @@
+{
+  "file": "X51005749895.jpg",
+  "store_name": {
+    "value": ", n\u00b0",
+    "confidence": 0.038,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02-03-18",
+    "confidence": 0.638,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "FZ02 - 6/",
+      "price": 54.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "9072351 2X 23.90",
+      "price": 47.8,
+      "confidence": 0.905
+    },
+    {
+      "name": "SHTEIDTOX FIK 800 {L MP",
+      "price": 45.0,
+      "confidence": 0.463
+    },
+    {
+      "name": "WAU",
+      "price": 24.0,
+      "confidence": 0.787
+    },
+    {
+      "name": "9556111988559 1X 8.90",
+      "price": 8.9,
+      "confidence": 0.89
+    },
+    {
+      "name": "ARG2 - 12/",
+      "price": 312.0,
+      "confidence": 0.907
+    },
+    {
+      "name": "9064017 4X 3,00",
+      "price": 12.0,
+      "confidence": 0.855
+    },
+    {
+      "name": "99999 1X 0.20",
+      "price": 0.2,
+      "confidence": 0.92
+    },
+    {
+      "name": "9555258806161. 5X 0.60 3,",
+      "price": 0.0,
+      "confidence": 0.868
+    },
+    {
+      "name": "Item(s) : 5 Qty(s)",
+      "price": 18.0,
+      "confidence": 0.85
+    }
+  ],
+  "total_amount": {
+    "value": 71.9,
+    "confidence": 0.812,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

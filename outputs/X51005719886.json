@@ -1,0 +1,57 @@
+{
+  "file": "X51005719886.jpg",
+  "store_name": {
+    "value": "SUNFISH",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "05/01/2018",
+    "confidence": 0.545,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 81855688.0,
+      "confidence": 0.63
+    },
+    {
+      "name": "NO",
+      "price": 10256.0,
+      "confidence": 0.81
+    },
+    {
+      "name": "SALTED F RICE",
+      "price": 8.5,
+      "confidence": 0.655
+    },
+    {
+      "name": "@FRIED EGG",
+      "price": 1.8,
+      "confidence": 0.893
+    },
+    {
+      "name": "_ NAST LEMAK DRUMSi iin",
+      "price": 9.8,
+      "confidence": 0.495
+    },
+    {
+      "name": "SOYA CINCAU",
+      "price": 4.3,
+      "confidence": 0.607
+    },
+    {
+      "name": "LARGE / ICE TEA",
+      "price": 4.3,
+      "confidence": 0.714
+    }
+  ],
+  "total_amount": {
+    "value": 818.0,
+    "confidence": 0.265,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

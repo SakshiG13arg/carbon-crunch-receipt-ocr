@@ -1,0 +1,37 @@
+{
+  "file": "X51005568827.jpg",
+  "store_name": {
+    "value": "Banh Mi CafE",
+    "confidence": 0.939,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "29-10-2017",
+    "confidence": 0.755,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "No, 1 Jalan Puteri 7/",
+      "price": 10.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "Serv, Charge (3%)",
+      "price": 0.65,
+      "confidence": 0.86
+    },
+    {
+      "name": "Rounding Adj: ~",
+      "price": 0.01,
+      "confidence": 0.907
+    }
+  ],
+  "total_amount": {
+    "value": 30.0,
+    "confidence": 0.825,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,57 @@
+{
+  "file": "X51005568889.jpg",
+  "store_name": {
+    "value": "HON HWA HARDWARE TRADING",
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Company Reg. No",
+      "price": 1055194.0,
+      "confidence": 0.688
+    },
+    {
+      "name": "+603-9130",
+      "price": 2672.0,
+      "confidence": 0.8
+    },
+    {
+      "name": "item Dcount",
+      "price": 0.0,
+      "confidence": 0.64
+    },
+    {
+      "name": "$38 Type: 1 Tofal",
+      "price": 19.6,
+      "confidence": 0.624
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "SR SR 13.49 1.11",
+      "price": 19.6,
+      "confidence": 0.868
+    }
+  ],
+  "total_amount": {
+    "value": 19.6,
+    "confidence": 0.926,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

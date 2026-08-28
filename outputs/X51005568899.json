@@ -1,0 +1,32 @@
+{
+  "file": "X51005568899.jpg",
+  "store_name": {
+    "value": "MR. D.I.Y. SON BHD",
+    "confidence": 0.908,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18-10-17",
+    "confidence": 0.627,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "WA36 - 6/",
+      "price": 60.0,
+      "confidence": 0.74
+    },
+    {
+      "name": "9555112901406 1X 5.90",
+      "price": 5.9,
+      "confidence": 0.767
+    }
+  ],
+  "total_amount": {
+    "value": 90.0,
+    "confidence": 0.889,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

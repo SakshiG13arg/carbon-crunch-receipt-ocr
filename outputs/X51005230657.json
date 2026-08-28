@@ -1,0 +1,37 @@
+{
+  "file": "X51005230657.jpg",
+  "store_name": {
+    "value": "tos \\",
+    "confidence": 0.696,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "31/12/2017",
+    "confidence": 0.762,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-6057 9688 Fax : 03-6057",
+      "price": 9678.0,
+      "confidence": 0.86
+    },
+    {
+      "name": "Paid Amount >",
+      "price": 1000.0,
+      "confidence": 0.882
+    },
+    {
+      "name": "\u00a2 ange",
+      "price": 205.0,
+      "confidence": 0.507
+    }
+  ],
+  "total_amount": {
+    "value": 7.95,
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "file": "X51005663300.jpg",
+  "store_name": {
+    "value": "LIM SENG THO HARDWARE TRADING",
+    "confidence": 0.965,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/02/2018",
+    "confidence": 0.948,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "03-6258",
+      "price": 7191.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "GS7 Reg No",
+      "price": 1260075968.0,
+      "confidence": 0.662
+    },
+    {
+      "name": "Invoice tt CS",
+      "price": 24146.0,
+      "confidence": 0.613
+    },
+    {
+      "name": "SR @6% 6.60",
+      "price": 0.4,
+      "confidence": 0.583
+    }
+  ],
+  "total_amount": {
+    "value": 7.0,
+    "confidence": 0.866,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

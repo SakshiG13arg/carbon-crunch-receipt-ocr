@@ -1,0 +1,87 @@
+{
+  "file": "X51005757308.jpg",
+  "store_name": {
+    "value": "a e",
+    "confidence": 0.762,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21-03-18",
+    "confidence": 0.75,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "RO22-32",
+      "price": 36.0,
+      "confidence": 0.71
+    },
+    {
+      "name": "9084134 1X 1.90",
+      "price": 1.9,
+      "confidence": 0.9
+    },
+    {
+      "name": "BOPP TAPE 48MM*100M CLEAR",
+      "price": 45.0,
+      "confidence": 0.7
+    },
+    {
+      "name": "GB12-21-22",
+      "price": 36.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "6935818350846 1X 3.90",
+      "price": 3.9,
+      "confidence": 0.863
+    },
+    {
+      "name": "CLOTH TAPE 46HM*5M (GREEN)",
+      "price": 49.0,
+      "confidence": 0.856
+    },
+    {
+      "name": "HD03",
+      "price": 36.0,
+      "confidence": 0.87
+    },
+    {
+      "name": "9084135 1X 1.90 1,",
+      "price": 90.0,
+      "confidence": 0.858
+    },
+    {
+      "name": "WA10 - 8/",
+      "price": 64.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "9554100363103 1X 11.90",
+      "price": 11.9,
+      "confidence": 0.885
+    },
+    {
+      "name": "C42",
+      "price": 88.0,
+      "confidence": 0.737
+    },
+    {
+      "name": "9080456 1X 1.70",
+      "price": 1.7,
+      "confidence": 0.917
+    },
+    {
+      "name": "99999 1X 0.20",
+      "price": 0.2,
+      "confidence": 0.743
+    }
+  ],
+  "total_amount": {
+    "value": 21.5,
+    "confidence": 0.831,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

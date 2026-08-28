@@ -1,0 +1,42 @@
+{
+  "file": "X51005719855.jpg",
+  "store_name": {
+    "value": "ROCKU YAKINIKU",
+    "confidence": 0.881,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19/02/2018",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SUBTTL",
+      "price": 155.7,
+      "confidence": 0.91
+    },
+    {
+      "name": "10% SVC CHG",
+      "price": 15.57,
+      "confidence": 0.905
+    },
+    {
+      "name": "Z:Zero Rated 0.00",
+      "price": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Bill Close: 19:08",
+      "price": 4.0,
+      "confidence": 0.797
+    }
+  ],
+  "total_amount": {
+    "value": 181.55,
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "file": "X51005587267.jpg",
+  "store_name": {
+    "value": "WS!",
+    "confidence": 0.622,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "4/02/2017",
+    "confidence": 0.708,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-51217970 Fax ; 03",
+      "price": 51218059.0,
+      "confidence": 0.81
+    },
+    {
+      "name": "Terminal: 155 - 5505P0S",
+      "price": 11.0,
+      "confidence": 0.752
+    },
+    {
+      "name": "Trans # +",
+      "price": 261172.0,
+      "confidence": 0.715
+    },
+    {
+      "name": "2901060611145 1 * 2.00",
+      "price": 2.0,
+      "confidence": 0.788
+    },
+    {
+      "name": "2501050611213 2 = * 12,00 24,",
+      "price": 0.0,
+      "confidence": 0.698
+    },
+    {
+      "name": "\u00a5555023304655 2 2.20",
+      "price": 4.4,
+      "confidence": 0.688
+    },
+    {
+      "name": "9655052401196 3\u00b0 * \u00a9) \u00ab14,96 44,",
+      "price": 70.0,
+      "confidence": 0.445
+    },
+    {
+      "name": "Rounding Adjustsent QG = Ra",
+      "price": 0.0,
+      "confidence": 0.752
+    },
+    {
+      "name": "lotal After Rounding BESaZ",
+      "price": 85.1,
+      "confidence": 0.636
+    },
+    {
+      "name": "$= 6% 80.27 4,",
+      "price": 83.0,
+      "confidence": 0.807
+    },
+    {
+      "name": "aints Missed",
+      "price": 85.0,
+      "confidence": 0.22
+    }
+  ],
+  "total_amount": {
+    "value": 85.1,
+    "confidence": 0.575,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

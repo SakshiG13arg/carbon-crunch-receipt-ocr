@@ -1,0 +1,52 @@
+{
+  "file": "X51005749905.jpg",
+  "store_name": {
+    "value": "ENW Hardware Centre (M) Sdn. Bhd.",
+    "confidence": 0.957,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "10/03/2018",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Ara Damansara,",
+      "price": 47301.0,
+      "confidence": 0.95
+    },
+    {
+      "name": "TEL: 03-7832 6929 , 012-659",
+      "price": 9829.0,
+      "confidence": 0.948
+    },
+    {
+      "name": "No. :CS",
+      "price": 230322.0,
+      "confidence": 0.655
+    },
+    {
+      "name": "Tel: 03-7832",
+      "price": 6929.0,
+      "confidence": 0.953
+    },
+    {
+      "name": "H/P: 012-659",
+      "price": 9829.0,
+      "confidence": 0.937
+    },
+    {
+      "name": "Rounding Adjusment",
+      "price": 0.0,
+      "confidence": 0.932
+    }
+  ],
+  "total_amount": {
+    "value": 34.0,
+    "confidence": 0.797,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

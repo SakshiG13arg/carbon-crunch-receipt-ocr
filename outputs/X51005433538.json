@@ -1,0 +1,42 @@
+{
+  "file": "X51005433538.jpg",
+  "store_name": {
+    "value": ". poet}",
+    "confidence": 0.352,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "s1.10 4 #",
+      "price": 110.0,
+      "confidence": 0.422
+    },
+    {
+      "name": "ast @B%",
+      "price": 8046.0,
+      "confidence": 0.29
+    },
+    {
+      "name": "et Tota",
+      "price": 8.2,
+      "confidence": 0.5
+    },
+    {
+      "name": "cast y",
+      "price": 28.0,
+      "confidence": 0.01
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.664,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,32 @@
+{
+  "file": "X51005806695.jpg",
+  "store_name": {
+    "value": "JUWITA WEDDINGS (366310-U)",
+    "confidence": 0.881,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Tel : 0341434733 / Fax",
+      "price": 341434722.0,
+      "confidence": 0.866
+    },
+    {
+      "name": "SR 3.87",
+      "price": 0.23,
+      "confidence": 0.88
+    }
+  ],
+  "total_amount": {
+    "value": 889.0,
+    "confidence": 0.354,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

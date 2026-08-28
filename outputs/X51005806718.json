@@ -1,0 +1,42 @@
+{
+  "file": "X51005806718.jpg",
+  "store_name": {
+    "value": "HUGO TRADING SDN BHD Tota",
+    "confidence": 0.969,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "13/01/2018",
+    "confidence": 0.888,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TRN: C",
+      "price": 2050063.0,
+      "confidence": 0.79
+    },
+    {
+      "name": "> MB-GARBAGE BAG 36x48 1X",
+      "price": 15.0,
+      "confidence": 0.624
+    },
+    {
+      "name": "jf Sse",
+      "price": 10.2,
+      "confidence": 0.393
+    },
+    {
+      "name": "i \u2018Boone 38.49",
+      "price": 2.31,
+      "confidence": 0.62
+    }
+  ],
+  "total_amount": {
+    "value": 894.0,
+    "confidence": 0.378,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

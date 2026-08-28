@@ -1,0 +1,57 @@
+{
+  "file": "X51005705804.jpg",
+  "store_name": {
+    "value": "ASO ELECTRICAL TRADING SDN BHD",
+    "confidence": 0.969,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "04/12/2017",
+    "confidence": 0.689,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL : 03-1221701, 81313091 FAX : 03",
+      "price": 61215716.0,
+      "confidence": 0.711
+    },
+    {
+      "name": "Salesperson. 144",
+      "price": 994.0,
+      "confidence": 0.505
+    },
+    {
+      "name": "402748 | 44.40 47.06",
+      "price": 47.06,
+      "confidence": 0.654
+    },
+    {
+      "name": "106766 1 49,00 51.904",
+      "price": 61.94,
+      "confidence": 0.864
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.607
+    },
+    {
+      "name": "Rounding : 0,",
+      "price": 0.0,
+      "confidence": 0.817
+    },
+    {
+      "name": "SR 6 93,40",
+      "price": 5.69,
+      "confidence": 0.82
+    }
+  ],
+  "total_amount": {
+    "value": 60.0,
+    "confidence": 0.774,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

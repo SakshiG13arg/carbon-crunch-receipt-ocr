@@ -1,0 +1,27 @@
+{
+  "file": "X51005230605.jpg",
+  "store_name": {
+    "value": "PETRO!N BKT LANJAN SB 7",
+    "confidence": 0.807,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 0.746,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "& 2 double ,mint te \u2018",
+      "price": 3.0,
+      "confidence": 0.884
+    }
+  ],
+  "total_amount": {
+    "value": 490.0,
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

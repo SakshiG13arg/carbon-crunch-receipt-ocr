@@ -1,0 +1,37 @@
+{
+  "file": "X51005442397.jpg",
+  "store_name": {
+    "value": "ZizG",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "28-03-2048",
+    "confidence": 0.919,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "4A 03 [",
+      "price": 28.0,
+      "confidence": 0.723
+    },
+    {
+      "name": "Triple Six Point Enterprise",
+      "price": 686.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Tel: 018",
+      "price": 7574666.0,
+      "confidence": 0.575
+    }
+  ],
+  "total_amount": {
+    "value": 7.6,
+    "confidence": 0.909,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

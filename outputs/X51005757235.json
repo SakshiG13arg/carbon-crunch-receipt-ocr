@@ -1,0 +1,42 @@
+{
+  "file": "X51005757235.jpg",
+  "store_name": {
+    "value": "SIT US0l+",
+    "confidence": 0.37,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/03/2018",
+    "confidence": 0.922,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "VALUED CUSTONER",
+      "price": 1970001392.0,
+      "confidence": 0.827
+    },
+    {
+      "name": "tx 600602781709 15",
+      "price": 5058.0,
+      "confidence": 0.597
+    },
+    {
+      "name": "SR @ 6Y 29,24",
+      "price": 1.76,
+      "confidence": 0.734
+    },
+    {
+      "name": "Tota) 24,24",
+      "price": 1.76,
+      "confidence": 0.72
+    }
+  ],
+  "total_amount": {
+    "value": 31.0,
+    "confidence": 0.936,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

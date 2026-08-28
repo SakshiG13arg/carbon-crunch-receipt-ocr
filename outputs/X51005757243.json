@@ -1,0 +1,37 @@
+{
+  "file": "X51005757243.jpg",
+  "store_name": {
+    "value": "Xe 8, Jalan 7/1188, Desa Tun Razak",
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11/03/18",
+    "confidence": 0.785,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Te] + 09-89709188 /",
+      "price": 80757830.0,
+      "confidence": 0.73
+    },
+    {
+      "name": "FANI Trans",
+      "price": 250504.0,
+      "confidence": 0.647
+    },
+    {
+      "name": "T @ 6% 5.42 0",
+      "price": 33.0,
+      "confidence": 0.808
+    }
+  ],
+  "total_amount": {
+    "value": 5.75,
+    "confidence": 0.952,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

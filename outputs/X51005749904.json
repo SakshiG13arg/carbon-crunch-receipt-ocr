@@ -1,0 +1,32 @@
+{
+  "file": "X51005749904.jpg",
+  "store_name": {
+    "value": "OF,",
+    "confidence": 0.468,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "06/03/2018",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tan Subang Perdana,",
+      "price": 40150.0,
+      "confidence": 0.772
+    },
+    {
+      "name": "OLS 23 B42i-t 1 2.00",
+      "price": 2.0,
+      "confidence": 0.8
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.933,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

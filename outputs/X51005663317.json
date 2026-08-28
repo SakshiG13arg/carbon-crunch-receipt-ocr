@@ -1,0 +1,47 @@
+{
+  "file": "X51005663317.jpg",
+  "store_name": {
+    "value": "Q'Gigojrx - -",
+    "confidence": 0.596,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "29/12/2017",
+    "confidence": 0.806,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel&Fax Ne 03 6258",
+      "price": 7191.0,
+      "confidence": 0.642
+    },
+    {
+      "name": "03-6258",
+      "price": 7191.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "Payment",
+      "price": 600.0,
+      "confidence": 0.81
+    },
+    {
+      "name": "SR @ 6% \u201c66",
+      "price": 34.0,
+      "confidence": 0.606
+    },
+    {
+      "name": "6\u00b0",
+      "price": 34.0,
+      "confidence": 0.67
+    }
+  ],
+  "total_amount": {
+    "value": 3.0,
+    "confidence": 0.708,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

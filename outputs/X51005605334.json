@@ -1,0 +1,37 @@
+{
+  "file": "X51005605334.jpg",
+  "store_name": {
+    "value": "Sy woof",
+    "confidence": 0.426,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "29/03/18",
+    "confidence": 0.916,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel = 03-9201 6281/",
+      "price": 6920.0,
+      "confidence": 0.795
+    },
+    {
+      "name": "WONG HUI LING Trans",
+      "price": 121722.0,
+      "confidence": 0.958
+    },
+    {
+      "name": "T @ B% 9,10",
+      "price": 0.55,
+      "confidence": 0.842
+    }
+  ],
+  "total_amount": {
+    "value": 9.85,
+    "confidence": 0.876,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

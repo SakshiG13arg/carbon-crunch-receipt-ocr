@@ -1,0 +1,47 @@
+{
+  "file": "X51005742110.jpg",
+  "store_name": {
+    "value": "YONG CEN ENTERPRISE",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06/01/2018",
+    "confidence": 0.804,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 012",
+      "price": 9719498.0,
+      "confidence": 0.855
+    },
+    {
+      "name": "SALESPERSON: TIME: 10:47",
+      "price": 0.0,
+      "confidence": 0.84
+    },
+    {
+      "name": "9555223500000 24 2.58",
+      "price": 61.99,
+      "confidence": 0.85
+    },
+    {
+      "name": "DISC 0,",
+      "price": 0.0,
+      "confidence": 0.68
+    },
+    {
+      "name": "ROUNDING \u2014",
+      "price": 0.01,
+      "confidence": 0.58
+    }
+  ],
+  "total_amount": {
+    "value": 24.0,
+    "confidence": 0.356,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,47 @@
+{
+  "file": "X51005365187.jpg",
+  "store_name": {
+    "value": "F&P PHARMACY",
+    "confidence": 0.951,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 0.678,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL 03",
+      "price": 89899823.0,
+      "confidence": 0.78
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.89
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.6
+    },
+    {
+      "name": "SR 6 20 38",
+      "price": 1.22,
+      "confidence": 0.886
+    },
+    {
+      "name": "ZRL 0 10 30",
+      "price": 0.0,
+      "confidence": 0.814
+    }
+  ],
+  "total_amount": {
+    "value": 30.68,
+    "confidence": 0.835,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

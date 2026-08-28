@@ -1,0 +1,42 @@
+{
+  "file": "X51005605287.jpg",
+  "store_name": {
+    "value": "% 3RD FLR, AEON TAMAN HALURT SC",
+    "confidence": 0.736,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14/03/2018",
+    "confidence": 0.922,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "VALUED CUSTOMER",
+      "price": 1130307913.0,
+      "confidence": 0.94
+    },
+    {
+      "name": "CIF REGULAR",
+      "price": 50.0,
+      "confidence": 0.943
+    },
+    {
+      "name": "Ifea Count 2 Charge Ant",
+      "price": 37.75,
+      "confidence": 0.685
+    },
+    {
+      "name": "SR & 6% 11.55",
+      "price": 0.7,
+      "confidence": 0.86
+    }
+  ],
+  "total_amount": {
+    "value": 12.25,
+    "confidence": 0.902,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

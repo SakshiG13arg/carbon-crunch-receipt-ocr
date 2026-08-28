@@ -1,0 +1,52 @@
+{
+  "file": "X51005441401.jpg",
+  "store_name": {
+    "value": "\u2018HREE STOOGES",
+    "confidence": 0.786,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12/03/2018",
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "ORDER : QO",
+      "price": 12916.0,
+      "confidence": 0.647
+    },
+    {
+      "name": "1 HH GUINESS 12 GLASSES 180,",
+      "price": 0.0,
+      "confidence": 0.867
+    },
+    {
+      "name": "1 HH TIGER 12 GLASSES",
+      "price": 145.0,
+      "confidence": 0.837
+    },
+    {
+      "name": "SERVICE CHARGE 10%",
+      "price": 29.5,
+      "confidence": 0.915
+    },
+    {
+      "name": "ROUNDING ADJ ~",
+      "price": 0.02,
+      "confidence": 0.843
+    },
+    {
+      "name": "SR GS. AK 324,",
+      "price": 59.0,
+      "confidence": 0.61
+    }
+  ],
+  "total_amount": {
+    "value": 343.5,
+    "confidence": 0.681,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

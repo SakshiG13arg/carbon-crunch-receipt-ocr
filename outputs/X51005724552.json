@@ -1,0 +1,52 @@
+{
+  "file": "X51005724552.jpg",
+  "store_name": {
+    "value": "\u00e9 x",
+    "confidence": 0.702,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "! TEL : 03-87686092 FAX: 03",
+      "price": 87686092.0,
+      "confidence": 0.678
+    },
+    {
+      "name": "TAMAN DESA",
+      "price": 43800.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "017",
+      "price": 6057770.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.903
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "SR 6 65.00",
+      "price": 3.9,
+      "confidence": 0.96
+    }
+  ],
+  "total_amount": {
+    "value": 68.9,
+    "confidence": 0.937,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

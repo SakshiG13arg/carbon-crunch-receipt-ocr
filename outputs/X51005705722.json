@@ -1,0 +1,47 @@
+{
+  "file": "X51005705722.jpg",
+  "store_name": {
+    "value": "ASO ELECTRICAL TRADING SDN BHD",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "27/00/2017",
+    "confidence": 0.648,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL : 03-51221701, 51313091 FAX: 03",
+      "price": 61215716.0,
+      "confidence": 0.483
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Rounding : 0",
+      "price": 11.0,
+      "confidence": 0.827
+    },
+    {
+      "name": "GASH",
+      "price": 248.05,
+      "confidence": 0.9
+    },
+    {
+      "name": "SR 6 234.00",
+      "price": 14.04,
+      "confidence": 0.925
+    }
+  ],
+  "total_amount": {
+    "value": 74.04,
+    "confidence": 0.637,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

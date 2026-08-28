@@ -1,0 +1,47 @@
+{
+  "file": "X51005745214.jpg",
+  "store_name": {
+    "value": "a nt han",
+    "confidence": 0.419,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "07-02-18",
+    "confidence": 0.713,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "1132-PI",
+      "price": 56.0,
+      "confidence": 0.3
+    },
+    {
+      "name": "03 X RK",
+      "price": 3.38,
+      "confidence": 0.682
+    },
+    {
+      "name": "Rounding Adjustment RM",
+      "price": 201.0,
+      "confidence": 0.748
+    },
+    {
+      "name": "CREDIT RM = 45,",
+      "price": 35.0,
+      "confidence": 0.547
+    },
+    {
+      "name": "z= 0% 35.20",
+      "price": 0.0,
+      "confidence": 0.682
+    }
+  ],
+  "total_amount": {
+    "value": 45.34,
+    "confidence": 0.914,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

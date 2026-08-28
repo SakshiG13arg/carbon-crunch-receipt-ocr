@@ -1,0 +1,67 @@
+{
+  "file": "X51005746207.jpg",
+  "store_name": {
+    "value": "SipeR SEVEN CASH & CARRY SDN BHO",
+    "confidence": 0.776,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Sungai Buloh Seksyen U3 Shah Alam,",
+      "price": 40150.0,
+      "confidence": 0.918
+    },
+    {
+      "name": "TEL + 03",
+      "price": 78590861.0,
+      "confidence": 0.807
+    },
+    {
+      "name": "FAX + 03",
+      "price": 78590864.0,
+      "confidence": 0.86
+    },
+    {
+      "name": "FRUIT (FP) 62,",
+      "price": 99.0,
+      "confidence": 0.757
+    },
+    {
+      "name": "\u2018 KIMBALL TOMATO PUREE 430G @",
+      "price": 3.8,
+      "confidence": 0.803
+    },
+    {
+      "name": "KIMBALL TOMATO PUREE 430G @",
+      "price": 3.8,
+      "confidence": 0.914
+    },
+    {
+      "name": "URO MUSHROOM 425G @",
+      "price": 2.8,
+      "confidence": 0.792
+    },
+    {
+      "name": "YOUNG CORN 425G (MS) @",
+      "price": 2.9,
+      "confidence": 0.898
+    },
+    {
+      "name": "ZR (0% 4,99",
+      "price": 0.9,
+      "confidence": 0.905
+    }
+  ],
+  "total_amount": {
+    "value": 18.29,
+    "confidence": 0.887,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

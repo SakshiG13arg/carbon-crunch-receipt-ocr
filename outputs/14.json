@@ -1,0 +1,21 @@
+{
+  "file": "14.jpg",
+  "store_name": {
+    "value": "RENAE coe Tal [ Soe . ee SSS Bes",
+    "confidence": 0.479,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [],
+  "total_amount": {
+    "value": 994.0,
+    "confidence": 0.217,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

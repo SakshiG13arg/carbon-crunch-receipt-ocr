@@ -1,0 +1,27 @@
+{
+  "file": "X51005447860.jpg",
+  "store_name": {
+    "value": "SRD FLR, AEON TAMAN MALURT SC",
+    "confidence": 0.874,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19/62/2018",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "BR @ 6% 16.7]",
+      "price": 0.99,
+      "confidence": 0.628
+    }
+  ],
+  "total_amount": {
+    "value": 70.0,
+    "confidence": 0.88,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

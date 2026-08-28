@@ -1,0 +1,37 @@
+{
+  "file": "X51005442341.jpg",
+  "store_name": {
+    "value": "pesraURANT SINT",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/03/2018",
+    "confidence": 0.672,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "OPT.OS RY",
+      "price": 149.0,
+      "confidence": 0.547
+    },
+    {
+      "name": "DPO4 RK",
+      "price": 21.0,
+      "confidence": 0.383
+    },
+    {
+      "name": "RM 170",
+      "price": 0.0,
+      "confidence": 0.723
+    }
+  ],
+  "total_amount": {
+    "value": 872.0,
+    "confidence": 0.029,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

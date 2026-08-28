@@ -1,0 +1,52 @@
+{
+  "file": "X51005712038.jpg",
+  "store_name": {
+    "value": "\u201csuc ENTERPRISE SDN BHD",
+    "confidence": 0.926,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28/03/2018",
+    "confidence": 0.935,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SEKSYEN 4, BANDAR UTAKA,",
+      "price": 44300.0,
+      "confidence": 0.78
+    },
+    {
+      "name": "* 03",
+      "price": 60571377.0,
+      "confidence": 0.425
+    },
+    {
+      "name": "PD 3.20 ~",
+      "price": 3.8,
+      "confidence": 0.703
+    },
+    {
+      "name": "Qty 6 Spec. Disc",
+      "price": 0.0,
+      "confidence": 0.786
+    },
+    {
+      "name": "Saving 9.80 Rounding",
+      "price": 0.0,
+      "confidence": 0.895
+    },
+    {
+      "name": "$(6%) 28.30 (",
+      "price": 70.0,
+      "confidence": 0.753
+    }
+  ],
+  "total_amount": {
+    "value": 30.0,
+    "confidence": 0.888,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

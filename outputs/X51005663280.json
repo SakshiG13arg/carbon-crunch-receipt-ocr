@@ -1,0 +1,62 @@
+{
+  "file": "X51005663280.jpg",
+  "store_name": {
+    "value": "Chilits",
+    "confidence": 0.776,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "30 Dec 17",
+    "confidence": 0.857,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel:03-2164",
+      "price": 1400.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "TBL44 / | 30/!a)",
+      "price": 17.0,
+      "confidence": 0.512
+    },
+    {
+      "name": "1 PINEAPPLE JUICE 12",
+      "price": 959.0,
+      "confidence": 0.792
+    },
+    {
+      "name": "10% Srv Chg",
+      "price": 8.78,
+      "confidence": 0.865
+    },
+    {
+      "name": "| 0,",
+      "price": 4.0,
+      "confidence": 0.725
+    },
+    {
+      "name": "YOUR OPINION waTTERS (",
+      "price": 0.4,
+      "confidence": 0.708
+    },
+    {
+      "name": "CHILI\u2019S VOUCHER FOR RM1,",
+      "price": 0.0,
+      "confidence": 0.797
+    },
+    {
+      "name": "YOUR SURVEY CODEs",
+      "price": 5013.0,
+      "confidence": 0.64
+    }
+  ],
+  "total_amount": {
+    "value": 102.39,
+    "confidence": 0.809,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

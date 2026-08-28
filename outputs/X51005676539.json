@@ -1,0 +1,37 @@
+{
+  "file": "X51005676539.jpg",
+  "store_name": {
+    "value": "\u2014 B8OlOt a",
+    "confidence": 0.365,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/01/2018",
+    "confidence": 0.813,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.893
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.883
+    },
+    {
+      "name": "SR 6 22.00",
+      "price": 1.32,
+      "confidence": 0.958
+    }
+  ],
+  "total_amount": {
+    "value": 23.32,
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

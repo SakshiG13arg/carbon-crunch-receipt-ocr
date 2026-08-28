@@ -1,0 +1,42 @@
+{
+  "file": "X51005442334.jpg",
+  "store_name": {
+    "value": "\u00b0 UNIHAKKA INTERNATIONAL SDN BHD.",
+    "confidence": 0.821,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "26 Mar 2018",
+    "confidence": 0.819,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Invoice \u00a5 0R18032602{",
+      "price": 70324.0,
+      "confidence": 0.412
+    },
+    {
+      "name": "$7.40 i",
+      "price": 97.4,
+      "confidence": 0.787
+    },
+    {
+      "name": "atic 4",
+      "price": 1.4,
+      "confidence": 0.47
+    },
+    {
+      "name": "CASA",
+      "price": 5.2,
+      "confidence": 0.645
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,21 @@
+{
+  "file": "X51005444044.jpg",
+  "store_name": {
+    "value": "ata AD Bt eet tenn tsi",
+    "confidence": 0.42,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10-03-18",
+    "confidence": 0.767,
+    "low_confidence": false
+  },
+  "items": [],
+  "total_amount": {
+    "value": 5.35,
+    "confidence": 0.823,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

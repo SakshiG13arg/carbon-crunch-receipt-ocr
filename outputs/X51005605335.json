@@ -1,0 +1,47 @@
+{
+  "file": "X51005605335.jpg",
+  "store_name": {
+    "value": "No 8, Jalan 7/118B, Desa Tun Razak",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12/01/18",
+    "confidence": 0.947,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-9201 6281/",
+      "price": 6920.0,
+      "confidence": 0.875
+    },
+    {
+      "name": "PEI YI Trans",
+      "price": 77489.0,
+      "confidence": 0.912
+    },
+    {
+      "name": "Stat-Great Saving -B",
+      "price": 40.0,
+      "confidence": 0.765
+    },
+    {
+      "name": "Rounding Adj 0,",
+      "price": 2.0,
+      "confidence": 0.877
+    },
+    {
+      "name": "T @ 6% 19. 79",
+      "price": 1.19,
+      "confidence": 0.802
+    }
+  ],
+  "total_amount": {
+    "value": 20.98,
+    "confidence": 0.956,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

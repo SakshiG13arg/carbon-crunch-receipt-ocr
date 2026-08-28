@@ -1,0 +1,42 @@
+{
+  "file": "X51005663323.jpg",
+  "store_name": {
+    "value": "ZI@Irol~",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/12/2017",
+    "confidence": 0.868,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 03-62504769 FAX: 03",
+      "price": 62504769.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.71
+    },
+    {
+      "name": "ROUNDING",
+      "price": 0.0,
+      "confidence": 0.875
+    },
+    {
+      "name": "SR g00.00 4",
+      "price": 48.0,
+      "confidence": 0.475
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

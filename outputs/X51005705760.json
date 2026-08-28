@@ -1,0 +1,67 @@
+{
+  "file": "X51005705760.jpg",
+  "store_name": {
+    "value": "MYDIN",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/08/2017",
+    "confidence": 0.797,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-51217970 Fay ; 03",
+      "price": 51218059.0,
+      "confidence": 0.823
+    },
+    {
+      "name": "Terminal: 195 ~ 5505P0S",
+      "price": 11.0,
+      "confidence": 0.843
+    },
+    {
+      "name": "| Trans #",
+      "price": 322569.0,
+      "confidence": 0.756
+    },
+    {
+      "name": "3555023304662 2 * 2,60",
+      "price": 5.2,
+      "confidence": 0.796
+    },
+    {
+      "name": "9555 1 o* 3.00",
+      "price": 3.0,
+      "confidence": 0.658
+    },
+    {
+      "name": "SEE AGE ANG 1 * 3.00",
+      "price": 3.0,
+      "confidence": 0.627
+    },
+    {
+      "name": "reunate 2 aent?",
+      "price": 0.0,
+      "confidence": 0.38
+    },
+    {
+      "name": "Z = 0% \u201c0.00",
+      "price": 0.0,
+      "confidence": 0.84
+    },
+    {
+      "name": "Paints Missed",
+      "price": 20.0,
+      "confidence": 0.867
+    }
+  ],
+  "total_amount": {
+    "value": 21.4,
+    "confidence": 0.711,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

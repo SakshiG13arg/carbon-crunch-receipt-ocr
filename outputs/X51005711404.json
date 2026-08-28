@@ -1,0 +1,27 @@
+{
+  "file": "X51005711404.jpg",
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14-03-2018",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "\u00a7R (@ 6X) 4,54",
+      "price": 0.26,
+      "confidence": 0.79
+    }
+  ],
+  "total_amount": {
+    "value": 4.0,
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

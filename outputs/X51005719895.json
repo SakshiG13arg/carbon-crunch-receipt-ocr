@@ -1,0 +1,32 @@
+{
+  "file": "X51005719895.jpg",
+  "store_name": {
+    "value": "GREEN LANE PHARHACY SIN. BHD }",
+    "confidence": 0.659,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "1/8/2018",
+    "confidence": 0.695,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "\"TEL s 62760693 FAX +",
+      "price": 62780493.0,
+      "confidence": 0.442
+    },
+    {
+      "name": "2: OF 25.80",
+      "price": 0.0,
+      "confidence": 0.608
+    }
+  ],
+  "total_amount": {
+    "value": 34.0,
+    "confidence": 0.643,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

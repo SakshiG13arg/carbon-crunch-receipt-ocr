@@ -1,0 +1,57 @@
+{
+  "file": "X51005582745.jpg",
+  "store_name": {
+    "value": "MODERN DEPOT SUN BHD",
+    "confidence": 0.876,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "04/12/2016",
+    "confidence": 0.709,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: +6U3-6242 8076 FAX: +403-6242",
+      "price": 9176.0,
+      "confidence": 0.77
+    },
+    {
+      "name": "SALESPERSON TINE",
+      "price": 9258200.0,
+      "confidence": 0.613
+    },
+    {
+      "name": "CLSTELS70 1 141.51 141,",
+      "price": 52.0,
+      "confidence": 0.512
+    },
+    {
+      "name": "S/N",
+      "price": 31274.0,
+      "confidence": 0.77
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.635
+    },
+    {
+      "name": "ROUNDING",
+      "price": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "SK 141.51 6",
+      "price": 8.49,
+      "confidence": 0.69
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

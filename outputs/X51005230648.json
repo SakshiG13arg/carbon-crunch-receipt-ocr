@@ -1,0 +1,37 @@
+{
+  "file": "X51005230648.jpg",
+  "store_name": {
+    "value": "~ CROSS CHANNEL NETWORK SDN. BHD.",
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "29/01/2018",
+    "confidence": 0.804,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SOCKET OUTLET @ 6",
+      "price": 0.0,
+      "confidence": 0.932
+    },
+    {
+      "name": "Rounding Adjustment",
+      "price": 0.01,
+      "confidence": 0.717
+    },
+    {
+      "name": "Paid Amount",
+      "price": 1990.0,
+      "confidence": 0.853
+    }
+  ],
+  "total_amount": {
+    "value": 6.36,
+    "confidence": 0.765,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,62 @@
+{
+  "file": "X51005705727.jpg",
+  "store_name": {
+    "value": "KEDAI BUKU NEW ACHEIVERS",
+    "confidence": 0.938,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "26/12/2017",
+    "confidence": 0.917,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "NO. 12 & 14, JALAN JINJANG 27/",
+      "price": 54.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "TAMAN ALAM MEGAH, SEKSYEN",
+      "price": 27.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "TEL : 603-51910643 FAX : 603",
+      "price": 51910643.0,
+      "confidence": 0.722
+    },
+    {
+      "name": "\u2018) 9555078912508 1 40.00 42.16",
+      "price": 42.4,
+      "confidence": 0.7
+    },
+    {
+      "name": "5 TOTOTY: 1",
+      "price": 42.16,
+      "confidence": 0.652
+    },
+    {
+      "name": "5 Discount : 4,",
+      "price": 0.0,
+      "confidence": 0.708
+    },
+    {
+      "name": "Rounding",
+      "price": 0.01,
+      "confidence": 0.893
+    },
+    {
+      "name": "SR 6 36,00",
+      "price": 2.16,
+      "confidence": 0.92
+    }
+  ],
+  "total_amount": {
+    "value": 2.16,
+    "confidence": 0.902,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

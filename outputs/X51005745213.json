@@ -1,0 +1,52 @@
+{
+  "file": "X51005745213.jpg",
+  "store_name": {
+    "value": "MUN HENG ELECTRICAL &",
+    "confidence": 0.898,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 0.746,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel018-223937 7101 4",
+      "price": 3852880.0,
+      "confidence": 0.17
+    },
+    {
+      "name": "Fay03",
+      "price": 70458334.0,
+      "confidence": 0.0
+    },
+    {
+      "name": "Na: C3",
+      "price": 51762.0,
+      "confidence": 0.25
+    },
+    {
+      "name": "Rounding Adjustmant",
+      "price": 0.04,
+      "confidence": 0.562
+    },
+    {
+      "name": "Paid Amount",
+      "price": 7.0,
+      "confidence": 0.61
+    },
+    {
+      "name": "OVO22018 16:22",
+      "price": 5.0,
+      "confidence": 0.335
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "confidence": 0.741,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "file": "X51005361895.jpg",
+  "store_name": {
+    "value": "Fuyi Ml MAR .ET",
+    "confidence": 0.429,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "25/01/2018",
+    "confidence": 0.755,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TRN: 1CRO5/",
+      "price": 6494.0,
+      "confidence": 0.635
+    },
+    {
+      "name": "otalty:1.00. ~~ ~",
+      "price": 92.0,
+      "confidence": 0.16
+    },
+    {
+      "name": "SR 8.49",
+      "price": 0.61,
+      "confidence": 0.43
+    }
+  ],
+  "total_amount": {
+    "value": 9.0,
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

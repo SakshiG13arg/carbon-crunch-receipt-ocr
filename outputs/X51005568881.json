@@ -1,0 +1,47 @@
+{
+  "file": "X51005568881.jpg",
+  "store_name": {
+    "value": "et ete he Oe ened bod hl oe hee Lae \u00b0",
+    "confidence": 0.415,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "| +603-9130",
+      "price": 2672.0,
+      "confidence": 0.667
+    },
+    {
+      "name": "5.9 Type: 2 = Tofal",
+      "price": 10.4,
+      "confidence": 0.828
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.0,
+      "confidence": 0.913
+    },
+    {
+      "name": "SR SR 9.81 0.59",
+      "price": 10.4,
+      "confidence": 0.84
+    }
+  ],
+  "total_amount": {
+    "value": 10.4,
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

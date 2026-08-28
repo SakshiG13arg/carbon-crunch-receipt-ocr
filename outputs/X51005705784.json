@@ -1,0 +1,37 @@
+{
+  "file": "X51005705784.jpg",
+  "store_name": {
+    "value": "F eh",
+    "confidence": 0.643,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "15/09/2017",
+    "confidence": 0.761,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "0320 3 3.20 3.39 10.18 | #",
+      "price": 53.0,
+      "confidence": 0.79
+    },
+    {
+      "name": "P RWT HARDCOVER FOOLSCAP 300,S",
+      "price": 26138.0,
+      "confidence": 0.64
+    },
+    {
+      "name": "6 45.268",
+      "price": 212.0,
+      "confidence": 0.653
+    }
+  ],
+  "total_amount": {
+    "value": 272.0,
+    "confidence": 0.798,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

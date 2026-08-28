@@ -1,0 +1,42 @@
+{
+  "file": "X51005715451.jpg",
+  "store_name": {
+    "value": "POPULAR BOOK",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06/02/18",
+    "confidence": 0.778,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel = O17-7765076 /",
+      "price": 7765987.0,
+      "confidence": 0.532
+    },
+    {
+      "name": "Cheah Pei Ni Trans",
+      "price": 246761.0,
+      "confidence": 0.94
+    },
+    {
+      "name": "Rounding Adj 0",
+      "price": 1.0,
+      "confidence": 0.79
+    },
+    {
+      "name": "T @ 6% 13.81",
+      "price": 0.83,
+      "confidence": 0.702
+    }
+  ],
+  "total_amount": {
+    "value": 14.64,
+    "confidence": 0.888,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

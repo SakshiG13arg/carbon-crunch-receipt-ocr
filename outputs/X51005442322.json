@@ -1,0 +1,27 @@
+{
+  "file": "X51005442322.jpg",
+  "store_name": {
+    "value": "RESTAURANT :",
+    "confidence": 0.632,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "03 Mar 19",
+    "confidence": 0.826,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "ON YOUR NEXT VISIT 70 TONY ROMA'S",
+      "price": 12.0,
+      "confidence": 0.726
+    }
+  ],
+  "total_amount": {
+    "value": 40.0,
+    "confidence": 0.884,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

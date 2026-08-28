@@ -1,0 +1,62 @@
+{
+  "file": "X51005301667.jpg",
+  "store_name": {
+    "value": ". BHD",
+    "confidence": 0.636,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20/11/2017",
+    "confidence": 0.969,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "| Code : 300-E",
+      "price": 9.0,
+      "confidence": 0.693
+    },
+    {
+      "name": "| Name : ESWARAN 012",
+      "price": 6369400.0,
+      "confidence": 0.886
+    },
+    {
+      "name": "REFER LCS",
+      "price": 3158.0,
+      "confidence": 0.75
+    },
+    {
+      "name": "2 * RM 18.77 UNI ( 2,25)=RM 37",
+      "price": 55.0,
+      "confidence": 0.596
+    },
+    {
+      "name": "Service Charge: RM",
+      "price": 0.0,
+      "confidence": 0.775
+    },
+    {
+      "name": "BANK ACC MBB 5626 4732 |",
+      "price": 744.0,
+      "confidence": 0.666
+    },
+    {
+      "name": "SR @ 6% 37. 55",
+      "price": 2.25,
+      "confidence": 0.813
+    },
+    {
+      "name": "ZR/0S/EZ 0.00",
+      "price": 0.0,
+      "confidence": 0.59
+    }
+  ],
+  "total_amount": {
+    "value": 80.0,
+    "confidence": 0.828,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

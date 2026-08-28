@@ -1,0 +1,32 @@
+{
+  "file": "X51005757273.jpg",
+  "store_name": {
+    "value": "MR. D.I.\u00a5. (KUCHAT) SDN BHD",
+    "confidence": 0.898,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12-03-18",
+    "confidence": 0.879,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "WAOS",
+      "price": 12.0,
+      "confidence": 0.82
+    },
+    {
+      "name": "9556268000210 3X 15.00",
+      "price": 45.0,
+      "confidence": 0.843
+    }
+  ],
+  "total_amount": {
+    "value": 45.0,
+    "confidence": 0.845,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

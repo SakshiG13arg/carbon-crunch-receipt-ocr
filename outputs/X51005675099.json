@@ -1,0 +1,42 @@
+{
+  "file": "X51005675099.jpg",
+  "store_name": {
+    "value": "Super Terminal Sdn Bhd",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "20/01/2018",
+    "confidence": 0.833,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 4603-6251",
+      "price": 2293.0,
+      "confidence": 0.833
+    },
+    {
+      "name": "4. OIL FILTER LC",
+      "price": 135.0,
+      "confidence": 0.897
+    },
+    {
+      "name": "SR @ 6% 125.00",
+      "price": 7.5,
+      "confidence": 0.916
+    },
+    {
+      "name": "_.. oo ; F",
+      "price": 50.0,
+      "confidence": 0.328
+    }
+  ],
+  "total_amount": {
+    "value": 132.5,
+    "confidence": 0.953,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

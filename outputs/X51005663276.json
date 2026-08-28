@@ -1,0 +1,42 @@
+{
+  "file": "X51005663276.jpg",
+  "store_name": {
+    "value": "IS PaWONY i",
+    "confidence": 0.428,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.833
+    },
+    {
+      "name": "BocNo ; CS00011955. Date: o2ni",
+      "price": 22017.0,
+      "confidence": 0.386
+    },
+    {
+      "name": "| Discount *",
+      "price": 0.0,
+      "confidence": 0.657
+    },
+    {
+      "name": "| Totel: 7.00",
+      "price": 0.42,
+      "confidence": 0.71
+    }
+  ],
+  "total_amount": {
+    "value": 7.0,
+    "confidence": 0.807,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

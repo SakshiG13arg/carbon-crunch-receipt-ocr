@@ -1,0 +1,32 @@
+{
+  "file": "X51005745244.jpg",
+  "store_name": {
+    "value": "a and",
+    "confidence": 0.657,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "14/02/2018",
+    "confidence": 0.927,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "@ST ID",
+      "price": 600220499968.0,
+      "confidence": 0.69
+    },
+    {
+      "name": "| (MY) EDV Meal RM",
+      "price": 11.9,
+      "confidence": 0.712
+    }
+  ],
+  "total_amount": {
+    "value": 11.9,
+    "confidence": 0.867,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

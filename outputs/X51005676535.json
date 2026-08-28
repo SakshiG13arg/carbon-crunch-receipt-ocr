@@ -1,0 +1,42 @@
+{
+  "file": "X51005676535.jpg",
+  "store_name": {
+    "value": "\u00abSAR Ol OF.",
+    "confidence": 0.459,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "30/12/2017",
+    "confidence": 0.814,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "| TEL * 03",
+      "price": 40210276.0,
+      "confidence": 0.823
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.907
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.817
+    },
+    {
+      "name": "SR 6 84.00",
+      "price": 5.04,
+      "confidence": 0.955
+    }
+  ],
+  "total_amount": {
+    "value": 84.0,
+    "confidence": 0.925,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

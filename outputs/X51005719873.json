@@ -1,0 +1,37 @@
+{
+  "file": "X51005719873.jpg",
+  "store_name": {
+    "value": "Your order number is",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/01/2018",
+    "confidence": 0.659,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "\u2018Pearl 1",
+      "price": 1.1,
+      "confidence": 0.76
+    },
+    {
+      "name": "Rounding RMO",
+      "price": 0.0,
+      "confidence": 0.82
+    },
+    {
+      "name": "SR @6% 8.12",
+      "price": 0.48,
+      "confidence": 0.85
+    }
+  ],
+  "total_amount": {
+    "value": 60.0,
+    "confidence": 0.919,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

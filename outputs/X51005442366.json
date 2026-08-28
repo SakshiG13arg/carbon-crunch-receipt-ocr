@@ -1,0 +1,37 @@
+{
+  "file": "X51005442366.jpg",
+  "store_name": {
+    "value": "\u2018 Triple Six Point Enterprise 666.",
+    "confidence": 0.825,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "22-03-2018",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "\u2018Tel: 016",
+      "price": 7574668.0,
+      "confidence": 0.685
+    },
+    {
+      "name": "1x Apollo cake 6.80",
+      "price": 650.0,
+      "confidence": 0.778
+    },
+    {
+      "name": "ix TG Coated 4.90",
+      "price": 4.9,
+      "confidence": 0.794
+    }
+  ],
+  "total_amount": {
+    "value": 22.6,
+    "confidence": 0.744,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

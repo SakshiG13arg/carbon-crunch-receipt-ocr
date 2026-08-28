@@ -1,0 +1,32 @@
+{
+  "file": "X51005676545.jpg",
+  "store_name": {
+    "value": "3 Por olt ,",
+    "confidence": 0.456,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "13/01/2018",
+    "confidence": 0.793,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "> TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.767
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.86
+    }
+  ],
+  "total_amount": {
+    "value": 6.0,
+    "confidence": 0.68,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

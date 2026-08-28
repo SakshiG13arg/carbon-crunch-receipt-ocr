@@ -1,0 +1,37 @@
+{
+  "file": "X51005719898.jpg",
+  "store_name": {
+    "value": "MR. O.1.\u00a5.(KUCHAT) SDN BHD",
+    "confidence": 0.905,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19-03-18",
+    "confidence": 0.855,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "CUSHION 45*45CM PLAIN",
+      "price": 45.0,
+      "confidence": 0.762
+    },
+    {
+      "name": "EZ09 - 5/",
+      "price": 60.0,
+      "confidence": 0.873
+    },
+    {
+      "name": "9064525 1X 11.90",
+      "price": 11.9,
+      "confidence": 0.71
+    }
+  ],
+  "total_amount": {
+    "value": 11.9,
+    "confidence": 0.866,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

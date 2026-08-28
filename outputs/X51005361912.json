@@ -1,0 +1,32 @@
+{
+  "file": "X51005361912.jpg",
+  "store_name": {
+    "value": "TED HENG STATIONERY 4 BOOKS",
+    "confidence": 0.773,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "29/01/2018",
+    "confidence": 0.773,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "ROUNDING",
+      "price": 0.01,
+      "confidence": 0.893
+    },
+    {
+      "name": "SR 6.00 1,00",
+      "price": 0.06,
+      "confidence": 0.932
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "file": "X51005757304.jpg",
+  "store_name": {
+    "value": "DAIS JAPAN, IOI MALL",
+    "confidence": 0.733,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.78,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "\u201cS",
+      "price": 30.0,
+      "confidence": 0.07
+    },
+    {
+      "name": "REG:01 CSH: Co",
+      "price": 8.0,
+      "confidence": 0.547
+    },
+    {
+      "name": "33.40 2,",
+      "price": 0.0,
+      "confidence": 0.465
+    }
+  ],
+  "total_amount": {
+    "value": 40.0,
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

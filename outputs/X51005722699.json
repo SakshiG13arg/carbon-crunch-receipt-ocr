@@ -1,0 +1,37 @@
+{
+  "file": "X51005722699.jpg",
+  "store_name": {
+    "value": "POPULAR BOOK",
+    "confidence": 0.716,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11/02/18",
+    "confidence": 0.943,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-42601064/",
+      "price": 66.0,
+      "confidence": 0.72
+    },
+    {
+      "name": "Mohd Nor Azni Trans",
+      "price": 79369.0,
+      "confidence": 0.926
+    },
+    {
+      "name": "T @ 6% 11.13",
+      "price": 0.67,
+      "confidence": 0.908
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.902,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

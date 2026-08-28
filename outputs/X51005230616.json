@@ -1,0 +1,52 @@
+{
+  "file": "X51005230616.jpg",
+  "store_name": {
+    "value": "\u2018oe Dez,",
+    "confidence": 0.619,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "18/01/2018",
+    "confidence": 0.948,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel No. : 03-4147",
+      "price": 3107.0,
+      "confidence": 0.863
+    },
+    {
+      "name": "INV# ...\u00b0",
+      "price": 141900016842.0,
+      "confidence": 0.315
+    },
+    {
+      "name": "2 M SpicyDeluxe",
+      "price": 25.4,
+      "confidence": 0.723
+    },
+    {
+      "name": "1M GrilChicBgr",
+      "price": 12.5,
+      "confidence": 0.723
+    },
+    {
+      "name": "1 Small Cone",
+      "price": 1.0,
+      "confidence": 0.905
+    },
+    {
+      "name": "ustomer Service Hotline : 03-2726",
+      "price": 5600.0,
+      "confidence": 0.856
+    }
+  ],
+  "total_amount": {
+    "value": 38.9,
+    "confidence": 0.919,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

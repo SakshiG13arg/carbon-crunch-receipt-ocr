@@ -1,0 +1,52 @@
+{
+  "file": "X51005715456.jpg",
+  "store_name": {
+    "value": "KHE ELECTRICAL TRADING",
+    "confidence": 0.956,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL : 03-4296 0133 FAX: 03-4296",
+      "price": 8869.0,
+      "confidence": 0.737
+    },
+    {
+      "name": "\u201cBocNo. ~~ y CS00058953\u00b0 Date: 2270S",
+      "price": 2078.0,
+      "confidence": 0.164
+    },
+    {
+      "name": "\u201c\u201cfolaG@y: 2",
+      "price": 10176.0,
+      "confidence": 0.277
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.773
+    },
+    {
+      "name": "Rounding : ~",
+      "price": 0.01,
+      "confidence": 0.667
+    },
+    {
+      "name": "SR 6 96.00",
+      "price": 6.76,
+      "confidence": 0.777
+    }
+  ],
+  "total_amount": {
+    "value": 96.0,
+    "confidence": 0.931,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

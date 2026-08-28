@@ -1,0 +1,42 @@
+{
+  "file": "X51005442388.jpg",
+  "store_name": {
+    "value": "CONTENTO (HO78tt70-H",
+    "confidence": 0.615,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20/02/18",
+    "confidence": 0.433,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "tx 4.90 RH",
+      "price": 4.9,
+      "confidence": 0.652
+    },
+    {
+      "name": "be 390 . MY",
+      "price": 3.9,
+      "confidence": 0.346
+    },
+    {
+      "name": "TTEYS",
+      "price": 50.0,
+      "confidence": 0.313
+    },
+    {
+      "name": "ss70L RM 21",
+      "price": 60.0,
+      "confidence": 0.472
+    }
+  ],
+  "total_amount": {
+    "value": 750.0,
+    "confidence": 0.229,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

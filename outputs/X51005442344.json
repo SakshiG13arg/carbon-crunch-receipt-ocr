@@ -1,0 +1,32 @@
+{
+  "file": "X51005442344.jpg",
+  "store_name": {
+    "value": "YONG TAT HARDWARE TRADING :",
+    "confidence": 0.899,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Discount: \u00ab",
+      "price": 0.0,
+      "confidence": 0.447
+    },
+    {
+      "name": "Rounding",
+      "price": 0.02,
+      "confidence": 0.27
+    }
+  ],
+  "total_amount": {
+    "value": 400.88,
+    "confidence": 0.538,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

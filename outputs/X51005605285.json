@@ -1,0 +1,37 @@
+{
+  "file": "X51005605285.jpg",
+  "store_name": {
+    "value": "3 FLOOR, AEON TAMAN MALURI SC",
+    "confidence": 0.851,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "22/03/2018",
+    "confidence": 0.929,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "HET TISSUE",
+      "price": 1505.0,
+      "confidence": 0.827
+    },
+    {
+      "name": "Sub-tota]",
+      "price": 5.9,
+      "confidence": 0.855
+    },
+    {
+      "name": "SR @ 6% 5.57",
+      "price": 0.33,
+      "confidence": 0.742
+    }
+  ],
+  "total_amount": {
+    "value": 5.9,
+    "confidence": 0.909,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

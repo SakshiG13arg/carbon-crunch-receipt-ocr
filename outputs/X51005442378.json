@@ -1,0 +1,27 @@
+{
+  "file": "X51005442378.jpg",
+  "store_name": {
+    "value": "ote TQFOR SHOPPING WITH myNEWS.com",
+    "confidence": 0.727,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "23/03/2018",
+    "confidence": 0.699,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "ee MYNEWS RETAIN, SB(308298-4} FAA, ISON STORES",
+      "price": 58.0,
+      "confidence": 0.38
+    }
+  ],
+  "total_amount": {
+    "value": 100.0,
+    "confidence": 0.691,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

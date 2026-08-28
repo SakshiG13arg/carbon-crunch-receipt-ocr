@@ -1,0 +1,27 @@
+{
+  "file": "X51005442379.jpg",
+  "store_name": {
+    "value": ". Nez1g",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "24 Mar 2048",
+    "confidence": 0.794,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "$0.50 t",
+      "price": 0.5,
+      "confidence": 0.76
+    }
+  ],
+  "total_amount": {
+    "value": 9.2,
+    "confidence": 0.748,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

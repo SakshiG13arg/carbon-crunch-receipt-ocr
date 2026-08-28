@@ -1,0 +1,37 @@
+{
+  "file": "X51005677334.jpg",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.951,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "31/01/2018",
+    "confidence": 0.881,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.923
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.81
+    },
+    {
+      "name": "SR 6 78.00",
+      "price": 4.68,
+      "confidence": 0.907
+    }
+  ],
+  "total_amount": {
+    "value": 82.68,
+    "confidence": 0.948,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

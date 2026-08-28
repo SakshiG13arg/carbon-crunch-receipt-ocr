@@ -1,0 +1,52 @@
+{
+  "file": "X51005200938.jpg",
+  "store_name": {
+    "value": "PERNIAGAAR ZHENG HUI .",
+    "confidence": 0.722,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Castior: USER \u2018Time:08:30\u00b0",
+      "price": 90.0,
+      "confidence": 0.69
+    },
+    {
+      "name": "SR: XTRASEAL RIV ACETIC SILICONE SA",
+      "price": 107.0,
+      "confidence": 0.627
+    },
+    {
+      "name": "o744 GB 1 1800",
+      "price": 4806.0,
+      "confidence": 0.412
+    },
+    {
+      "name": "2016 GA 3 07",
+      "price": 2.46,
+      "confidence": 0.492
+    },
+    {
+      "name": "Rounding (RM) +",
+      "price": 0.02,
+      "confidence": 0.61
+    },
+    {
+      "name": "SR 8 108-16",
+      "price": 6.37,
+      "confidence": 0.725
+    }
+  ],
+  "total_amount": {
+    "value": 637.0,
+    "confidence": 0.672,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

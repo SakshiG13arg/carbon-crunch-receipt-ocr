@@ -1,0 +1,47 @@
+{
+  "file": "X51005745188.jpg",
+  "store_name": {
+    "value": "SLF CASH & CARRY",
+    "confidence": 0.945,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/02/2018",
+    "confidence": 0.798,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SALESPERSON + TIME: 08:31",
+      "price": 0.0,
+      "confidence": 0.853
+    },
+    {
+      "name": "(UNIT) ROYAL BAKING POWER",
+      "price": 4506.0,
+      "confidence": 0.832
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.935
+    },
+    {
+      "name": "ROUNDING",
+      "price": 0.0,
+      "confidence": 0.905
+    },
+    {
+      "name": "SR 45.28 6 2",
+      "price": 721.0,
+      "confidence": 0.52
+    }
+  ],
+  "total_amount": {
+    "value": 4.0,
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

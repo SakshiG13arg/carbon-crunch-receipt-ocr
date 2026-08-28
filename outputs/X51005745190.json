@@ -1,0 +1,87 @@
+{
+  "file": "X51005745190.jpg",
+  "store_name": {
+    "value": "SUPER SEVEN CASH & CARRY SON BHD",
+    "confidence": 0.942,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "32-02-2618",
+    "confidence": 0.897,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Sungai Buloh Seksyen U3 Shah Alam,",
+      "price": 40150.0,
+      "confidence": 0.812
+    },
+    {
+      "name": "TEL : 03",
+      "price": 78590861.0,
+      "confidence": 0.77
+    },
+    {
+      "name": "FAX + 03",
+      "price": 78590864.0,
+      "confidence": 0.347
+    },
+    {
+      "name": "AST 19 +",
+      "price": 60839090688.0,
+      "confidence": 0.545
+    },
+    {
+      "name": "LORY FLITLET 300UP(3)6KG @",
+      "price": 63.0,
+      "confidence": 0.733
+    },
+    {
+      "name": "BERAS BIRI-BIRI 10KG 5% ISTIMEWA @53,",
+      "price": 50.0,
+      "confidence": 0.832
+    },
+    {
+      "name": "9656606389892 *1 53.50",
+      "price": 28.0,
+      "confidence": 0.613
+    },
+    {
+      "name": "BAWANG BESAR INDIA/CINA GUNI",
+      "price": 8.5,
+      "confidence": 0.65
+    },
+    {
+      "name": "CABAS CILI 1KG",
+      "price": 19.5,
+      "confidence": 0.38
+    },
+    {
+      "name": "HABEAS KART DAGING 1KG @17!,",
+      "price": 20.0,
+      "confidence": 0.43
+    },
+    {
+      "name": "LILY BOH 3KG KCK @",
+      "price": 7.9,
+      "confidence": 0.512
+    },
+    {
+      "name": "Ramding Adjustment RMO",
+      "price": 0.0,
+      "confidence": 0.422
+    },
+    {
+      "name": "ZR (0%) 359,20",
+      "price": 0.0,
+      "confidence": 0.77
+    }
+  ],
+  "total_amount": {
+    "value": 10.0,
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

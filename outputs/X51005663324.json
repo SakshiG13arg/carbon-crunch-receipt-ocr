@@ -1,0 +1,42 @@
+{
+  "file": "X51005663324.jpg",
+  "store_name": {
+    "value": "/ HUF Io0n.",
+    "confidence": 0.503,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "28/12/2017",
+    "confidence": 0.676,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.787
+    },
+    {
+      "name": "Discount ;",
+      "price": 0.0,
+      "confidence": 0.823
+    },
+    {
+      "name": "Rounding : 0,",
+      "price": 0.0,
+      "confidence": 0.847
+    },
+    {
+      "name": "| SR 6 439.00",
+      "price": 26.34,
+      "confidence": 0.952
+    }
+  ],
+  "total_amount": {
+    "value": 34.0,
+    "confidence": 0.701,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

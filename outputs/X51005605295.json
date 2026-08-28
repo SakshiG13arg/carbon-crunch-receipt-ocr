@@ -1,0 +1,52 @@
+{
+  "file": "X51005605295.jpg",
+  "store_name": {
+    "value": "yan",
+    "confidence": 0.384,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "22/03/18",
+    "confidence": 0.474,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Tel : (603) 4148",
+      "price": 1027.0,
+      "confidence": 0.828
+    },
+    {
+      "name": "TTEH #",
+      "price": 9555501403092.0,
+      "confidence": 0.813
+    },
+    {
+      "name": "ITEH #",
+      "price": 9555501400967.0,
+      "confidence": 0.747
+    },
+    {
+      "name": "| cast",
+      "price": 4.2,
+      "confidence": 0.657
+    },
+    {
+      "name": "\u00a7 ui 4.86",
+      "price": 0.29,
+      "confidence": 0.632
+    },
+    {
+      "name": "St: 10049 Ra:4 Chi1010 1r",
+      "price": 24382.0,
+      "confidence": 0.178
+    }
+  ],
+  "total_amount": {
+    "value": 51.0,
+    "confidence": 0.445,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "file": "X51005433533.jpg",
+  "store_name": {
+    "value": "PERNIAGARN ZHENG Hu .",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Receot Bsq0084e",
+      "price": 70.0,
+      "confidence": 0.0
+    },
+    {
+      "name": "4018? Paes zg 5M",
+      "price": 44.0,
+      "confidence": 0.282
+    },
+    {
+      "name": "42i3t. pitted 4 350",
+      "price": 38.0,
+      "confidence": 0.252
+    },
+    {
+      "name": "2226 . geist 1 600",
+      "price": 30.0,
+      "confidence": 0.378
+    },
+    {
+      "name": "3680 * Gyo! yo 080",
+      "price": 300.0,
+      "confidence": 0.608
+    },
+    {
+      "name": "a94 ape 2 yoon",
+      "price": 2406.0,
+      "confidence": 0.266
+    },
+    {
+      "name": "pauacsn seta ,",
+      "price": 380.0,
+      "confidence": 0.15
+    },
+    {
+      "name": "gounding RM 7",
+      "price": 0.04,
+      "confidence": 0.427
+    },
+    {
+      "name": "SR 6 Big50 T",
+      "price": 651.0,
+      "confidence": 0.33
+    }
+  ],
+  "total_amount": {
+    "value": 332.3,
+    "confidence": 0.668,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

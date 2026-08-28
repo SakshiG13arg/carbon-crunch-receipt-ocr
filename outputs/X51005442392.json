@@ -1,0 +1,32 @@
+{
+  "file": "X51005442392.jpg",
+  "store_name": {
+    "value": "~ Belize. .",
+    "confidence": 0.51,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "$7.10 1",
+      "price": 7.1,
+      "confidence": 0.833
+    },
+    {
+      "name": "Nett Totat",
+      "price": 7.1,
+      "confidence": 0.837
+    }
+  ],
+  "total_amount": {
+    "value": 7.1,
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

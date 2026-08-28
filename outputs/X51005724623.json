@@ -1,0 +1,52 @@
+{
+  "file": "X51005724623.jpg",
+  "store_name": {
+    "value": "KeEDS = YPAN YEW Ch JAN",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL : 03-87686092 FA 03",
+      "price": 87686092.0,
+      "confidence": 0.846
+    },
+    {
+      "name": "TAMAN DESA",
+      "price": 43800.0,
+      "confidence": 0.88
+    },
+    {
+      "name": "7 . \u201cCS00010612 \u2014\u2014sDat\u00e9: O8",
+      "price": 637018.0,
+      "confidence": 0.432
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.89
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.813
+    },
+    {
+      "name": "SR 6 295.00",
+      "price": 17.7,
+      "confidence": 0.955
+    }
+  ],
+  "total_amount": {
+    "value": 312.7,
+    "confidence": 0.715,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

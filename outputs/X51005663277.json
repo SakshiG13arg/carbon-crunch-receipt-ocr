@@ -1,0 +1,27 @@
+{
+  "file": "X51005663277.jpg",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.952,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/12/2017",
+    "confidence": 0.767,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SR 6 28,00",
+      "price": 4.68,
+      "confidence": 0.943
+    }
+  ],
+  "total_amount": {
+    "value": 28.0,
+    "confidence": 0.917,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,67 @@
+{
+  "file": "X51005746203.jpg",
+  "store_name": {
+    "value": "SUPER SEVEN CASH & den BHO",
+    "confidence": 0.784,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01-03-2018",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Sungai Bulch Seksyen U3 Shah Alam,",
+      "price": 40150.0,
+      "confidence": 0.803
+    },
+    {
+      "name": "FAX + 03",
+      "price": 78590864.0,
+      "confidence": 0.563
+    },
+    {
+      "name": "AYAMAS CHICKEN FRANKFURTER 3406",
+      "price": 4.3,
+      "confidence": 0.79
+    },
+    {
+      "name": "BUTTERCUP LUXURY SPREAD 500G 69,",
+      "price": 90.0,
+      "confidence": 0.848
+    },
+    {
+      "name": "BLTTERCUP LUXURY SPREAD 500G",
+      "price": 9.9,
+      "confidence": 0.834
+    },
+    {
+      "name": "QY CINCAU 2KG",
+      "price": 63.9,
+      "confidence": 0.895
+    },
+    {
+      "name": "CRAB NUGGET 500G MUSHROOM @",
+      "price": 8.2,
+      "confidence": 0.828
+    },
+    {
+      "name": "Rounding Adjustment. RMO",
+      "price": 0.0,
+      "confidence": 0.867
+    },
+    {
+      "name": "f 186,35",
+      "price": 0.0,
+      "confidence": 0.863
+    }
+  ],
+  "total_amount": {
+    "value": 408.45,
+    "confidence": 0.722,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

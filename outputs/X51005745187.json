@@ -1,0 +1,32 @@
+{
+  "file": "X51005745187.jpg",
+  "store_name": {
+    "value": "gp, SO0DS SOLD ARE NOT RETURNABLE, THAME YOU ~",
+    "confidence": 0.772,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "03/02/2018",
+    "confidence": 0.826,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Otscount",
+      "price": 0.0,
+      "confidence": 0.463
+    },
+    {
+      "name": "] Rounding +",
+      "price": 0.0,
+      "confidence": 0.802
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.842,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

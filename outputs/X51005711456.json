@@ -1,0 +1,42 @@
+{
+  "file": "X51005711456.jpg",
+  "store_name": {
+    "value": "SUSHI MENTAI - MAHKOTA CHERAS",
+    "confidence": 0.912,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "31-03-2018",
+    "confidence": 0.876,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Order#",
+      "price": 114105.0,
+      "confidence": 0.895
+    },
+    {
+      "name": "Serv, Charge (10%)",
+      "price": 5.62,
+      "confidence": 0.792
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.02,
+      "confidence": 0.953
+    },
+    {
+      "name": "SR (@ 6%) 61.82",
+      "price": 3.71,
+      "confidence": 0.884
+    }
+  ],
+  "total_amount": {
+    "value": 56.2,
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

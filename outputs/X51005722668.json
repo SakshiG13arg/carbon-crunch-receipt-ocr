@@ -1,0 +1,47 @@
+{
+  "file": "X51005722668.jpg",
+  "store_name": {
+    "value": "MY HAPPY PHARMACY PLT",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 0.778,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL +",
+      "price": 60342661226.0,
+      "confidence": 0.875
+    },
+    {
+      "name": "Footy 1",
+      "price": 805.0,
+      "confidence": 0.257
+    },
+    {
+      "name": "| Discount \u00b0",
+      "price": 0.0,
+      "confidence": 0.81
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "SR 6 19 34",
+      "price": 4.16,
+      "confidence": 0.85
+    }
+  ],
+  "total_amount": {
+    "value": 1.16,
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

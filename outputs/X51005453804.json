@@ -1,0 +1,42 @@
+{
+  "file": "X51005453804.jpg",
+  "store_name": {
+    "value": ". LAN HING STATIONERY SON BHD",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "270320 MW Ne ses",
+      "price": 20743.0,
+      "confidence": 0.175
+    },
+    {
+      "name": "FrCastell 187057. 75 Tack-k 2 SR",
+      "price": 1200.0,
+      "confidence": 0.376
+    },
+    {
+      "name": "73g- White (new) @",
+      "price": 6600.0,
+      "confidence": 0.522
+    },
+    {
+      "name": "Paid Ainount",
+      "price": 2000.0,
+      "confidence": 0.823
+    }
+  ],
+  "total_amount": {
+    "value": 6.0,
+    "confidence": 0.814,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

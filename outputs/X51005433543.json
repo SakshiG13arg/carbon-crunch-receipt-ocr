@@ -1,0 +1,27 @@
+{
+  "file": "X51005433543.jpg",
+  "store_name": {
+    "value": ". Aozosr",
+    "confidence": 0.436,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "87.10 4",
+      "price": 7.1,
+      "confidence": 0.807
+    }
+  ],
+  "total_amount": {
+    "value": 88.2,
+    "confidence": 0.846,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

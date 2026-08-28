@@ -1,0 +1,21 @@
+{
+  "file": "X51005712039.jpg",
+  "store_name": {
+    "value": "L TWO FLORIST & HANDICRAFT -",
+    "confidence": 0.918,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.655,
+    "low_confidence": true
+  },
+  "items": [],
+  "total_amount": {
+    "value": 3.0,
+    "confidence": 0.646,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

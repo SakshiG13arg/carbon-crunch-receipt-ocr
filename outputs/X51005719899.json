@@ -1,0 +1,27 @@
+{
+  "file": "X51005719899.jpg",
+  "store_name": {
+    "value": "~NYONYA COLORS @ 1 UTAMA",
+    "confidence": 0.684,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "18-03-2018",
+    "confidence": 0.948,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "NC #",
+      "price": 1.0,
+      "confidence": 0.845
+    }
+  ],
+  "total_amount": {
+    "value": 822.0,
+    "confidence": 0.349,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

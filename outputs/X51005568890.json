@@ -1,0 +1,42 @@
+{
+  "file": "X51005568890.jpg",
+  "store_name": {
+    "value": "- HON'HWA HARDWARE TRADING",
+    "confidence": 0.566,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "oo +603-81 30",
+      "price": 2672.0,
+      "confidence": 0.43
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.825
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.0,
+      "confidence": 0.867
+    },
+    {
+      "name": "SR__ SR 472 0.2%",
+      "price": 500.0,
+      "confidence": 0.656
+    }
+  ],
+  "total_amount": {
+    "value": 4.0,
+    "confidence": 0.803,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

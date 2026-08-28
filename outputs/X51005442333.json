@@ -1,0 +1,42 @@
+{
+  "file": "X51005442333.jpg",
+  "store_name": {
+    "value": "Apz ey.",
+    "confidence": 0.534,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Invoice # : OR",
+      "price": 18032702170334.0,
+      "confidence": 0.517
+    },
+    {
+      "name": "$2.00 {",
+      "price": 2.0,
+      "confidence": 0.54
+    },
+    {
+      "name": "_ 92.70 1",
+      "price": 2.7,
+      "confidence": 0.655
+    },
+    {
+      "name": "$4.10 2 &",
+      "price": 2.2,
+      "confidence": 0.502
+    }
+  ],
+  "total_amount": {
+    "value": 6.9,
+    "confidence": 0.767,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

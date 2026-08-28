@@ -1,0 +1,57 @@
+{
+  "file": "X00016469619.jpg",
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.942,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19/10/2018",
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "FelsG7-3507405 Faxs07",
+      "price": 3958160.0,
+      "confidence": 0.09
+    },
+    {
+      "name": "BBs NO",
+      "price": 24588.0,
+      "confidence": 0.465
+    },
+    {
+      "name": "Roos No: Of O",
+      "price": 50100025279.0,
+      "confidence": 0.693
+    },
+    {
+      "name": "99888 \u00a3 10.00 \u00a9",
+      "price": 14.0,
+      "confidence": 0.382
+    },
+    {
+      "name": "62483 1 55.90) (",
+      "price": 55.9,
+      "confidence": 0.468
+    },
+    {
+      "name": "@UISC 10.00% \u201c",
+      "price": 5.59,
+      "confidence": 0.347
+    },
+    {
+      "name": "ROUNDING ADI. ..sceenssee",
+      "price": 0.01,
+      "confidence": 0.445
+    }
+  ],
+  "total_amount": {
+    "value": 60.31,
+    "confidence": 0.751,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,32 @@
+{
+  "file": "X51005719888.jpg",
+  "store_name": {
+    "value": "POTTERS GARDEN SDN BHD",
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 0.917,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel: O16-B67 0982, 016-333",
+      "price": 3812.0,
+      "confidence": 0.766
+    },
+    {
+      "name": "INV NO: G/OO",
+      "price": 2268.0,
+      "confidence": 0.69
+    }
+  ],
+  "total_amount": {
+    "value": 40.0,
+    "confidence": 0.851,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

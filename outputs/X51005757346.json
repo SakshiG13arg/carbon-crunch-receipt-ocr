@@ -1,0 +1,32 @@
+{
+  "file": "X51005757346.jpg",
+  "store_name": {
+    "value": "MR. D.I.Y. (M) SON BHD",
+    "confidence": 0.901,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "23-03-18",
+    "confidence": 0.734,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "9553114461423 1X 25.90",
+      "price": 25.9,
+      "confidence": 0.825
+    },
+    {
+      "name": "99999 1X 0.20",
+      "price": 0.2,
+      "confidence": 0.915
+    }
+  ],
+  "total_amount": {
+    "value": 10.0,
+    "confidence": 0.857,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

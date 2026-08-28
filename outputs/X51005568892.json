@@ -1,0 +1,52 @@
+{
+  "file": "X51005568892.jpg",
+  "store_name": {
+    "value": "ln atti hn int",
+    "confidence": 0.489,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TELAFAX: 03",
+      "price": 609713.0,
+      "confidence": 0.245
+    },
+    {
+      "name": "\u2018 Pas",
+      "price": 442507.0,
+      "confidence": 0.427
+    },
+    {
+      "name": "EDDIE #O1-01 1805/2017",
+      "price": 1721.0,
+      "confidence": 0.258
+    },
+    {
+      "name": "FisgE 2 412.26 24",
+      "price": 525.0,
+      "confidence": 0.677
+    },
+    {
+      "name": "Tote! GET(E)",
+      "price": 1.47,
+      "confidence": 0.67
+    },
+    {
+      "name": "ROUNDING ADIUET",
+      "price": 0.01,
+      "confidence": 0.27
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "confidence": 0.442,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

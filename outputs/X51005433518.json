@@ -1,0 +1,32 @@
+{
+  "file": "X51005433518.jpg",
+  "store_name": {
+    "value": "An>",
+    "confidence": 0.545,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "07 Mar 2018",
+    "confidence": 0.814,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Invoice # : ORIBUSO7021704",
+      "price": 47.0,
+      "confidence": 0.358
+    },
+    {
+      "name": "Charge",
+      "price": 0.0,
+      "confidence": 0.735
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.804,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

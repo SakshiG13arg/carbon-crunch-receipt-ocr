@@ -1,0 +1,62 @@
+{
+  "file": "X51005763999.jpg",
+  "store_name": {
+    "value": "Seqi fash & Carry Sdn. Bhd (317041-H)",
+    "confidence": 0.753,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06 Jan 2018",
+    "confidence": 0.799,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "G5T Reg No",
+      "price": 101951645676.0,
+      "confidence": 0.784
+    },
+    {
+      "name": "Counter",
+      "price": 2.0,
+      "confidence": 0.73
+    },
+    {
+      "name": "No of items",
+      "price": 11.0,
+      "confidence": 0.935
+    },
+    {
+      "name": "Savings: RM",
+      "price": 1.6,
+      "confidence": 0.363
+    },
+    {
+      "name": "Missed Foint Today",
+      "price": 659.0,
+      "confidence": 0.877
+    },
+    {
+      "name": "Z @0.0% 425.27",
+      "price": 0.0,
+      "confidence": 0.688
+    },
+    {
+      "name": "Ref No",
+      "price": 600664580062513.0,
+      "confidence": 0.62
+    },
+    {
+      "name": "Goods Sold Are Not Returnable",
+      "price": 10.0,
+      "confidence": 0.91
+    }
+  ],
+  "total_amount": {
+    "value": 951.0,
+    "confidence": 0.329,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

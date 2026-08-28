@@ -1,0 +1,52 @@
+{
+  "file": "X51005447832.jpg",
+  "store_name": {
+    "value": "PETRODELI ENTERPRISE",
+    "confidence": 0.793,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "26/02/18",
+    "confidence": 0.815,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Site",
+      "price": 2395.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "CST ho",
+      "price": 145047552.0,
+      "confidence": 0.81
+    },
+    {
+      "name": "Invoice nunber",
+      "price": 60000152273.0,
+      "confidence": 0.77
+    },
+    {
+      "name": "39.42 litre Punp #",
+      "price": 9.0,
+      "confidence": 0.93
+    },
+    {
+      "name": "| Points Awarded",
+      "price": 39.0,
+      "confidence": 0.87
+    },
+    {
+      "name": "Diesel & Petrol RON",
+      "price": 95.0,
+      "confidence": 0.848
+    }
+  ],
+  "total_amount": {
+    "value": 54.0,
+    "confidence": 0.793,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

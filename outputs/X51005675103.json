@@ -1,0 +1,37 @@
+{
+  "file": "X51005675103.jpg",
+  "store_name": {
+    "value": "3 le orol",
+    "confidence": 0.522,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 0.849,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "SR 6 94.50",
+      "price": 5.67,
+      "confidence": 0.955
+    }
+  ],
+  "total_amount": {
+    "value": 4.0,
+    "confidence": 0.859,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

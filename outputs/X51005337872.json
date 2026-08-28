@@ -1,0 +1,72 @@
+{
+  "file": "X51005337872.jpg",
+  "store_name": {
+    "value": "Rak.",
+    "confidence": 0.657,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "06/03/2018",
+    "confidence": 0.921,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL 03-7731",
+      "price": 8169.0,
+      "confidence": 0.947
+    },
+    {
+      "name": "G-1ID",
+      "price": 2046390272.0,
+      "confidence": 0.68
+    },
+    {
+      "name": "Salesperson Time: 12:06",
+      "price": 0.0,
+      "confidence": 0.57
+    },
+    {
+      "name": "(102) BRAISED PORK 20 700",
+      "price": 1400.0,
+      "confidence": 0.915
+    },
+    {
+      "name": "(Ty urwT PORK = 1.0 12.00",
+      "price": 1200.0,
+      "confidence": 0.377
+    },
+    {
+      "name": "(VOZ) SOUR & SPICY 1.0 12.00",
+      "price": 1200.0,
+      "confidence": 0.819
+    },
+    {
+      "name": "(B03) JASMINE GREEN 20 2.30",
+      "price": 460.0,
+      "confidence": 0.892
+    },
+    {
+      "name": "{RO*) ROAST PORK + 10 1190",
+      "price": 11.9,
+      "confidence": 0.846
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.757
+    },
+    {
+      "name": "Roundin,",
+      "price": 0.0,
+      "confidence": 0.81
+    }
+  ],
+  "total_amount": {
+    "value": 51.42,
+    "confidence": 0.894,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

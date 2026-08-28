@@ -1,0 +1,37 @@
+{
+  "file": "X00016469676.jpg",
+  "store_name": {
+    "value": "tan chay yee",
+    "confidence": 0.956,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "23-01-2019",
+    "confidence": 0.917,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel: 07-8263254 Fax: 07",
+      "price": 8266888.0,
+      "confidence": 0.693
+    },
+    {
+      "name": "4132 1 20,00",
+      "price": 20.0,
+      "confidence": 0.723
+    },
+    {
+      "name": "ROUNDING ADJUSTMENT +",
+      "price": 0.0,
+      "confidence": 0.858
+    }
+  ],
+  "total_amount": {
+    "value": 20.0,
+    "confidence": 0.777,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

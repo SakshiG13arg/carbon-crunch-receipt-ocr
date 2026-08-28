@@ -1,0 +1,37 @@
+{
+  "file": "X00016469670.jpg",
+  "store_name": {
+    "value": "tan chay yee",
+    "confidence": 0.956,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Tel:07-388 2218 Fax:07-388",
+      "price": 8218.0,
+      "confidence": 0.745
+    },
+    {
+      "name": "900000111 1193.00 \"193,00",
+      "price": 68.0,
+      "confidence": 0.547
+    },
+    {
+      "name": "KINGS SAFETY SHOES KWD",
+      "price": 805.0,
+      "confidence": 0.93
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.884,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

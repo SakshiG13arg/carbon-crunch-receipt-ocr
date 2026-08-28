@@ -1,0 +1,52 @@
+{
+  "file": "X51005724627.jpg",
+  "store_name": {
+    "value": "KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "31/03/2018",
+    "confidence": 0.722,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03-87686092 FAX: 03",
+      "price": 87686092.0,
+      "confidence": 0.886
+    },
+    {
+      "name": "TAMAN DESA",
+      "price": 43800.0,
+      "confidence": 0.933
+    },
+    {
+      "name": "017",
+      "price": 6057770.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.857
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "SR 6 165.00",
+      "price": 9.9,
+      "confidence": 0.932
+    }
+  ],
+  "total_amount": {
+    "value": 70.0,
+    "confidence": 0.723,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

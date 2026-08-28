@@ -1,0 +1,57 @@
+{
+  "file": "X51005806678.jpg",
+  "store_name": {
+    "value": "KAISGN FURNISHING SDN BHD | .",
+    "confidence": 0.803,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "29-01-18",
+    "confidence": 0.646,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "; Tels 03 =",
+      "price": 41019864.0,
+      "confidence": 0.506
+    },
+    {
+      "name": "Slip GOOONLW-P",
+      "price": 3000024348.0,
+      "confidence": 0.27
+    },
+    {
+      "name": "; Staff: 1799 Siti Izza Trans",
+      "price": 1603029175.0,
+      "confidence": 0.784
+    },
+    {
+      "name": "; Barcode",
+      "price": 10182079.0,
+      "confidence": 0.507
+    },
+    {
+      "name": "Item No",
+      "price": 30001640.0,
+      "confidence": 0.757
+    },
+    {
+      "name": "Item No.;",
+      "price": 30001635.0,
+      "confidence": 0.697
+    },
+    {
+      "name": "1 SR 67,395.09 443.71",
+      "price": 7838.8,
+      "confidence": 0.362
+    }
+  ],
+  "total_amount": {
+    "value": 67395.09,
+    "confidence": 0.152,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

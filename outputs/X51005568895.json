@@ -1,0 +1,47 @@
+{
+  "file": "X51005568895.jpg",
+  "store_name": {
+    "value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "13/09/2017",
+    "confidence": 0.938,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 03-91334364 FAX: 03",
+      "price": 91310522.0,
+      "confidence": 0.922
+    },
+    {
+      "name": "Doc #: CS",
+      "price": 11567459.0,
+      "confidence": 0.687
+    },
+    {
+      "name": "Item Count: 3 Item Qty",
+      "price": 4.0,
+      "confidence": 0.943
+    },
+    {
+      "name": "Rounding Adj. : -0,",
+      "price": 2.0,
+      "confidence": 0.797
+    },
+    {
+      "name": "SR@6% 49.50",
+      "price": 2.97,
+      "confidence": 0.903
+    }
+  ],
+  "total_amount": {
+    "value": 52.45,
+    "confidence": 0.965,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

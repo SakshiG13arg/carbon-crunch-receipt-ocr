@@ -1,0 +1,32 @@
+{
+  "file": "X51005568900.jpg",
+  "store_name": {
+    "value": "KAWASAN PERINDUSTRIAN BALAKONG,",
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28-12-17",
+    "confidence": 0.782,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "02702 - 12/",
+      "price": 48.0,
+      "confidence": 0.677
+    },
+    {
+      "name": "6942131561507 1X 9.90 9,",
+      "price": 90.0,
+      "confidence": 0.905
+    }
+  ],
+  "total_amount": {
+    "value": 9.9,
+    "confidence": 0.912,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

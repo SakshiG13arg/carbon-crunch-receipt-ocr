@@ -1,0 +1,21 @@
+{
+  "file": "5.jpg",
+  "store_name": {
+    "value": "meal WHIHOLE FOODS 2",
+    "confidence": 0.53,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "9/19/2020",
+    "confidence": 0.878,
+    "low_confidence": false
+  },
+  "items": [],
+  "total_amount": {
+    "value": 28.28,
+    "confidence": 0.656,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

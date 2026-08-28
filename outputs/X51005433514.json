@@ -1,0 +1,32 @@
+{
+  "file": "X51005433514.jpg",
+  "store_name": {
+    "value": "wy \u00bb UNIHARKKA INTERNATIONAL: SDN BHD . .",
+    "confidence": 0.406,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "03 Mar 2018",
+    "confidence": 0.897,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Invoice # .0R",
+      "price": 18030302170430.0,
+      "confidence": 0.477
+    },
+    {
+      "name": "_ HAG 4",
+      "price": 1.4,
+      "confidence": 0.472
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

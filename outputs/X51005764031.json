@@ -1,0 +1,72 @@
+{
+  "file": "X51005764031.jpg",
+  "store_name": {
+    "value": "SUPER SEVEN CASH & CARRY ) HD",
+    "confidence": 0.824,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "04-02-2018",
+    "confidence": 0.837,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Sungai Buioh Seksyen U3 Shah Alam,",
+      "price": 40150.0,
+      "confidence": 0.832
+    },
+    {
+      "name": "TEL : 03",
+      "price": 78590861.0,
+      "confidence": 0.843
+    },
+    {
+      "name": "FAX + 03",
+      "price": 78590864.0,
+      "confidence": 0.747
+    },
+    {
+      "name": "LADY CHOICE \u201cx. TARTAR SAUC",
+      "price": 635.59,
+      "confidence": 0.723
+    },
+    {
+      "name": "SAYUR RH1.00 @",
+      "price": 1.0,
+      "confidence": 0.537
+    },
+    {
+      "name": "SAYUR RM1.00 @",
+      "price": 1.0,
+      "confidence": 0.503
+    },
+    {
+      "name": "KOBIS MERAH @1,",
+      "price": 60.0,
+      "confidence": 0.76
+    },
+    {
+      "name": "Rounding Adjustment RHO",
+      "price": 0.0,
+      "confidence": 0.833
+    },
+    {
+      "name": "SR (6%) 33.49 2,",
+      "price": 1.0,
+      "confidence": 0.902
+    },
+    {
+      "name": "ZR 10%) 6.60",
+      "price": 6.0,
+      "confidence": 0.828
+    }
+  ],
+  "total_amount": {
+    "value": 42.1,
+    "confidence": 0.816,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

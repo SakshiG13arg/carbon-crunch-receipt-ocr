@@ -1,0 +1,32 @@
+{
+  "file": "X51005433553.jpg",
+  "store_name": {
+    "value": "YHH Aeon Tebrau City",
+    "confidence": 0.891,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11/09/2018",
+    "confidence": 0.716,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SubTota? : 13,",
+      "price": 16.0,
+      "confidence": 0.677
+    },
+    {
+      "name": "R 6 1\" 6",
+      "price": 0.74,
+      "confidence": 0.732
+    }
+  ],
+  "total_amount": {
+    "value": 10.0,
+    "confidence": 0.629,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

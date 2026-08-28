@@ -1,0 +1,42 @@
+{
+  "file": "X51005757351.jpg",
+  "store_name": {
+    "value": "KAWASAN PERINDUSTRIAN BALAKONG,",
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "24-03-18",
+    "confidence": 0.683,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "WAI6",
+      "price": 24.0,
+      "confidence": 0.74
+    },
+    {
+      "name": "9555221300282 2X 6.50",
+      "price": 13.0,
+      "confidence": 0.912
+    },
+    {
+      "name": "KE23-33-53 - 12/",
+      "price": 120.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "9074333 1X 1.90",
+      "price": 1.9,
+      "confidence": 0.895
+    }
+  ],
+  "total_amount": {
+    "value": 14.9,
+    "confidence": 0.839,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

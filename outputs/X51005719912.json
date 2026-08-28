@@ -1,0 +1,37 @@
+{
+  "file": "X51005719912.jpg",
+  "store_name": {
+    "value": "BSraiSn BRSae reg Rarity St Bd",
+    "confidence": 0.467,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/03/18",
+    "confidence": 0.657,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Tel:035",
+      "price": 62584088.0,
+      "confidence": 0.4
+    },
+    {
+      "name": "YOUR SAVINGS FOR TODAY",
+      "price": 11.6,
+      "confidence": 0.948
+    },
+    {
+      "name": "\u00a7 &% 11.32",
+      "price": 0.68,
+      "confidence": 0.675
+    }
+  ],
+  "total_amount": {
+    "value": 12.0,
+    "confidence": 0.776,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

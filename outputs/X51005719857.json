@@ -1,0 +1,42 @@
+{
+  "file": "X51005719857.jpg",
+  "store_name": {
+    "value": "| Salon Du Chocolat",
+    "confidence": 0.846,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19-02-2018",
+    "confidence": 0.894,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tal: +603 6211",
+      "price": 2300.0,
+      "confidence": 0.932
+    },
+    {
+      "name": "Table",
+      "price": 11.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "Serv, Charge (10%)",
+      "price": 2.04,
+      "confidence": 0.858
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.01,
+      "confidence": 0.947
+    }
+  ],
+  "total_amount": {
+    "value": 20.4,
+    "confidence": 0.964,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

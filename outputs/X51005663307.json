@@ -1,0 +1,37 @@
+{
+  "file": "X51005663307.jpg",
+  "store_name": {
+    "value": "Tax Invoice",
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.957,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel No.: 03-4023",
+      "price": 88.0,
+      "confidence": 0.7
+    },
+    {
+      "name": "PERMANENT MARKER SHARPIE FINE BLACK",
+      "price": 30051.0,
+      "confidence": 0.947
+    },
+    {
+      "name": "Rounding Adjustment",
+      "price": 0.01,
+      "confidence": 0.943
+    }
+  ],
+  "total_amount": {
+    "value": 56.8,
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

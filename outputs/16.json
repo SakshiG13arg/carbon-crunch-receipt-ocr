@@ -1,0 +1,87 @@
+{
+  "file": "16.jpg",
+  "store_name": {
+    "value": "See back of receipt for your chance",
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11/13/17",
+    "confidence": 0.926,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "to win",
+      "price": 1000.0,
+      "confidence": 0.957
+    },
+    {
+      "name": "\u00ab 704) 223 ~",
+      "price": 3066.0,
+      "confidence": 0.54
+    },
+    {
+      "name": "= BISMARCK ND",
+      "price": 58504.0,
+      "confidence": 0.865
+    },
+    {
+      "name": "ST# 01534 OP# 009048 TE# 48 TRH",
+      "price": 4455.0,
+      "confidence": 0.78
+    },
+    {
+      "name": "TAK 47.500 \u00a5",
+      "price": 0.3,
+      "confidence": 0.765
+    },
+    {
+      "name": "\u2014 DEBIT TEND",
+      "price": 23.19,
+      "confidence": 0.657
+    },
+    {
+      "name": "REF #",
+      "price": 731700494718.0,
+      "confidence": 0.893
+    },
+    {
+      "name": "NETWORK ID. 0081 APPR CODE",
+      "price": 936886.0,
+      "confidence": 0.942
+    },
+    {
+      "name": "| AID Aooo",
+      "price": 980840.0,
+      "confidence": 0.303
+    },
+    {
+      "name": "* Te 58B772390A",
+      "price": 583844.0,
+      "confidence": 0.153
+    },
+    {
+      "name": "TERMINAL # $CO",
+      "price": 11090.0,
+      "confidence": 0.783
+    },
+    {
+      "name": "WV/13/17_\u2014_- 12:34",
+      "price": 4.0,
+      "confidence": 0.05
+    },
+    {
+      "name": "TCH 2188 7274 6444 1567",
+      "price": 3762.0,
+      "confidence": 0.779
+    }
+  ],
+  "total_amount": {
+    "value": 23.19,
+    "confidence": 0.472,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

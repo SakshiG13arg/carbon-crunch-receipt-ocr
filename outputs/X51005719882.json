@@ -1,0 +1,27 @@
+{
+  "file": "X51005719882.jpg",
+  "store_name": {
+    "value": "were eee Oe eee eee eee eevee",
+    "confidence": 0.538,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "17-02-18",
+    "confidence": 0.685,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "$2 \u00e9s 200,94",
+      "price": 12.08,
+      "confidence": 0.62
+    }
+  ],
+  "total_amount": {
+    "value": 213.0,
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

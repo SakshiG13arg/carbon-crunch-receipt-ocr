@@ -1,0 +1,42 @@
+{
+  "file": "X51005587261.jpg",
+  "store_name": {
+    "value": "CHOP YEW LIAN ;",
+    "confidence": 0.851,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "93/03/17",
+    "confidence": 0.949,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "LOT PT 5121, Per. Kiang, Sek",
+      "price": 27.0,
+      "confidence": 0.931
+    },
+    {
+      "name": "Site",
+      "price": 1164.0,
+      "confidence": 0.847
+    },
+    {
+      "name": "Pre auth code A01A",
+      "price": 1490249339.0,
+      "confidence": 0.787
+    },
+    {
+      "name": "11.54 litre Pump #",
+      "price": 1.0,
+      "confidence": 0.82
+    }
+  ],
+  "total_amount": {
+    "value": 30.0,
+    "confidence": 0.817,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

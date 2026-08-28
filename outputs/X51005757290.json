@@ -1,0 +1,47 @@
+{
+  "file": "X51005757290.jpg",
+  "store_name": {
+    "value": "SSS rg",
+    "confidence": 0.489,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "17-03-18",
+    "confidence": 0.673,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "JH61 - 4/",
+      "price": 200.0,
+      "confidence": 0.807
+    },
+    {
+      "name": "9034915 1X 9.50 9,",
+      "price": 50.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Q131 - 12/",
+      "price": 480.0,
+      "confidence": 0.783
+    },
+    {
+      "name": "9034870 1X 22.90",
+      "price": 22.9,
+      "confidence": 0.787
+    },
+    {
+      "name": "955559050u184 1X 10.50",
+      "price": 10.5,
+      "confidence": 0.838
+    }
+  ],
+  "total_amount": {
+    "value": 42.9,
+    "confidence": 0.909,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

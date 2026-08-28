@@ -1,0 +1,57 @@
+{
+  "file": "X51005306399.jpg",
+  "store_name": {
+    "value": "Shell ISNI PETRO TRADING",
+    "confidence": 0.937,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18/03/18",
+    "confidence": 0.933,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "$3300 KL Site",
+      "price": 1066.0,
+      "confidence": 0.77
+    },
+    {
+      "name": "CST No 0010 9010",
+      "price": 344.0,
+      "confidence": 0.82
+    },
+    {
+      "name": "Tavotce nunber",
+      "price": 60000053663.0,
+      "confidence": 0.693
+    },
+    {
+      "name": "35 10 litre Punp #",
+      "price": 2.0,
+      "confidence": 0.822
+    },
+    {
+      "name": "6 00% CST A Rn",
+      "price": 4.87,
+      "confidence": 0.747
+    },
+    {
+      "name": "Points Awarded",
+      "price": 35.0,
+      "confidence": 0.927
+    },
+    {
+      "name": "Diesel & Petrol RON",
+      "price": 95.0,
+      "confidence": 0.914
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.763,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

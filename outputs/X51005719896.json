@@ -1,0 +1,52 @@
+{
+  "file": "X51005719896.jpg",
+  "store_name": {
+    "value": "THE STORE (HALAYSIAY SDN BHD CA195K)",
+    "confidence": 0.754,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14-01-2018",
+    "confidence": 0.858,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "RNs 1012-3001",
+      "price": 94.0,
+      "confidence": 0.41
+    },
+    {
+      "name": "0000004500% 4@ 3.10 12",
+      "price": 409.0,
+      "confidence": 0.545
+    },
+    {
+      "name": "DOOOOOISIZ02L 182 \u00ab1,30 25",
+      "price": 408.0,
+      "confidence": 0.307
+    },
+    {
+      "name": "CAcH",
+      "price": 50.0,
+      "confidence": 0.595
+    },
+    {
+      "name": "Z: 6ST OF 0.00",
+      "price": 0.0,
+      "confidence": 0.686
+    },
+    {
+      "name": "35.82",
+      "price": 1.99,
+      "confidence": 0.795
+    }
+  ],
+  "total_amount": {
+    "value": 5.8,
+    "confidence": 0.804,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

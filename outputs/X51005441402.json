@@ -1,0 +1,27 @@
+{
+  "file": "X51005441402.jpg",
+  "store_name": {
+    "value": "THREE STOOGES",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "03/03/2018",
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SVC SERVICE CHARGE 10 180.00",
+      "price": 15.0,
+      "confidence": 0.857
+    }
+  ],
+  "total_amount": {
+    "value": 174.9,
+    "confidence": 0.862,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

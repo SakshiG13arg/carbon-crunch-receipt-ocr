@@ -1,0 +1,21 @@
+{
+  "file": "19.jpg",
+  "store_name": {
+    "value": "Walmart se ~ Ls,",
+    "confidence": 0.572,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/16/21",
+    "confidence": 0.394,
+    "low_confidence": true
+  },
+  "items": [],
+  "total_amount": {
+    "value": 965.0,
+    "confidence": 0.196,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

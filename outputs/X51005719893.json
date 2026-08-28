@@ -1,0 +1,37 @@
+{
+  "file": "X51005719893.jpg",
+  "store_name": {
+    "value": "He Dako Solaris",
+    "confidence": 0.624,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "2018-01-05",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "No.J-G-02, Soho KI, Solaris Mont Kiera,",
+      "price": 50.0,
+      "confidence": 0.916
+    },
+    {
+      "name": "TEL)03 6206",
+      "price": 5567.0,
+      "confidence": 0.863
+    },
+    {
+      "name": "Round Amt",
+      "price": 0.0,
+      "confidence": 0.953
+    }
+  ],
+  "total_amount": {
+    "value": 968.0,
+    "confidence": 0.402,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

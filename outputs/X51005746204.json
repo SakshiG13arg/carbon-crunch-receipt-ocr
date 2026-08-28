@@ -1,0 +1,47 @@
+{
+  "file": "X51005746204.jpg",
+  "store_name": {
+    "value": "BEMED (SP) SDN. BHD.",
+    "confidence": 0.908,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "03-7845",
+      "price": 8155.0,
+      "confidence": 0.695
+    },
+    {
+      "name": "CB# = 236100411023 ZiMaN2018 0627",
+      "price": 41.0,
+      "confidence": 0.296
+    },
+    {
+      "name": "1 184810 165.00",
+      "price": 165.0,
+      "confidence": 0.845
+    },
+    {
+      "name": "Rounding Adj : ; f",
+      "price": 0.0,
+      "confidence": 0.584
+    },
+    {
+      "name": "MASTER .\u00b0",
+      "price": 308.7,
+      "confidence": 0.603
+    }
+  ],
+  "total_amount": {
+    "value": 308.7,
+    "confidence": 0.839,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

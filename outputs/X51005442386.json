@@ -1,0 +1,47 @@
+{
+  "file": "X51005442386.jpg",
+  "store_name": {
+    "value": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 0.957,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "\u2018 21 Mae 2018 17",
+      "price": 59.0,
+      "confidence": 0.623
+    },
+    {
+      "name": "$1.60 t",
+      "price": 1.8,
+      "confidence": 0.683
+    },
+    {
+      "name": "* $2.19 1",
+      "price": 7.1,
+      "confidence": 0.547
+    },
+    {
+      "name": "OST @a%",
+      "price": 0.49,
+      "confidence": 0.4
+    },
+    {
+      "name": "Sh= 0ST @bes aa O",
+      "price": 48.0,
+      "confidence": 0.24
+    }
+  ],
+  "total_amount": {
+    "value": 70.0,
+    "confidence": 0.83,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

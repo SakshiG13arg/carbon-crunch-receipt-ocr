@@ -1,0 +1,47 @@
+{
+  "file": "X51005741944.jpg",
+  "store_name": {
+    "value": "' TAX INVOICE",
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18-01-2018",
+    "confidence": 0.895,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "intinitt 97 E403 2.570 16.32 41",
+      "price": 998.0,
+      "confidence": 0.692
+    },
+    {
+      "name": "EDC MASTER RM",
+      "price": 41.95,
+      "confidence": 0.848
+    },
+    {
+      "name": "Hershant Number 000001026",
+      "price": 138429.0,
+      "confidence": 0.735
+    },
+    {
+      "name": "Reference Number",
+      "price": 199258579655.0,
+      "confidence": 0.817
+    },
+    {
+      "name": "Custemer Service 1-300-22",
+      "price": 2828.0,
+      "confidence": 0.893
+    }
+  ],
+  "total_amount": {
+    "value": 95.0,
+    "confidence": 0.902,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

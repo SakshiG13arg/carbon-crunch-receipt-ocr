@@ -1,0 +1,57 @@
+{
+  "file": "X51005577192.jpg",
+  "store_name": {
+    "value": "FY EAGLE ENTERPRISE",
+    "confidence": 0.942,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "04/12/2017",
+    "confidence": 0.832,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: O3-89433143 FAX: 03",
+      "price": 9433143.0,
+      "confidence": 0.443
+    },
+    {
+      "name": "SALESPERSON = TIME",
+      "price": 15214300.0,
+      "confidence": 0.64
+    },
+    {
+      "name": "12089 2 3.50",
+      "price": 7.0,
+      "confidence": 0.598
+    },
+    {
+      "name": "NTSC 6",
+      "price": 0.0,
+      "confidence": 0.37
+    },
+    {
+      "name": "est",
+      "price": 0.4,
+      "confidence": 0.375
+    },
+    {
+      "name": "ROUNDING 0\u00b0",
+      "price": 0.0,
+      "confidence": 0.69
+    },
+    {
+      "name": "SR 6.60 6",
+      "price": 0.4,
+      "confidence": 0.515
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.951,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,82 @@
+{
+  "file": "X51005447848.jpg",
+  "store_name": {
+    "value": "LIAN CHI PU TIAN VEGETARIAN",
+    "confidence": 0.947,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06/01/18",
+    "confidence": 0.614,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "54, JALAN $S23/",
+      "price": 11.0,
+      "confidence": 0.67
+    },
+    {
+      "name": "TAMAN SEA,",
+      "price": 47400.0,
+      "confidence": 0.915
+    },
+    {
+      "name": "Tel 03-7805 7889, 016-3020",
+      "price": 669.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "| (S) @",
+      "price": 15.9,
+      "confidence": 0.883
+    },
+    {
+      "name": "(S) @",
+      "price": 13.9,
+      "confidence": 0.79
+    },
+    {
+      "name": "(12 PCS) @",
+      "price": 12.0,
+      "confidence": 0.94
+    },
+    {
+      "name": "(POT) @3",
+      "price": 0.0,
+      "confidence": 0.943
+    },
+    {
+      "name": "(B) @1",
+      "price": 50.0,
+      "confidence": 0.927
+    },
+    {
+      "name": "Gross Amt* 47",
+      "price": 80.0,
+      "confidence": 0.698
+    },
+    {
+      "name": "Net Amt",
+      "price": 53.55,
+      "confidence": 0.932
+    },
+    {
+      "name": "@ Wo 2.87 U",
+      "price": 0.0,
+      "confidence": 0.668
+    },
+    {
+      "name": "| SR @ 6% 47.80",
+      "price": 26.0,
+      "confidence": 0.687
+    }
+  ],
+  "total_amount": {
+    "value": 922.0,
+    "confidence": 0.402,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

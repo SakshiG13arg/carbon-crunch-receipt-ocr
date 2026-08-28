@@ -1,0 +1,47 @@
+{
+  "file": "X51005675095.jpg",
+  "store_name": {
+    "value": "ape",
+    "confidence": 0.342,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "14/01/2018",
+    "confidence": 0.929,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "| TEL.:03-6205",
+      "price": 5386.0,
+      "confidence": 0.6
+    },
+    {
+      "name": "P/S #OF A INV-No,",
+      "price": 207140118000488.0,
+      "confidence": 0.432
+    },
+    {
+      "name": "T/O 444 Ticket. No",
+      "price": 28165.0,
+      "confidence": 0.466
+    },
+    {
+      "name": "Parking Time 1",
+      "price": 45.0,
+      "confidence": 0.93
+    },
+    {
+      "name": "Pa king Fee Rate A FM",
+      "price": 4.0,
+      "confidence": 0.858
+    }
+  ],
+  "total_amount": {
+    "value": 800.0,
+    "confidence": 0.181,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

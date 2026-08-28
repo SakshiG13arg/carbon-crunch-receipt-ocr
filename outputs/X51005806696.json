@@ -1,0 +1,37 @@
+{
+  "file": "X51005806696.jpg",
+  "store_name": {
+    "value": "IMAGE PRINTEC (M) SON BHD",
+    "confidence": 0.936,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "23/02/2018",
+    "confidence": 0.735,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "T: +(603) 4144 9822 F'4(603) 4144",
+      "price": 9722.0,
+      "confidence": 0.694
+    },
+    {
+      "name": "8 Type 3 ~~ 252_",
+      "price": 800.0,
+      "confidence": 0.368
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.02,
+      "confidence": 0.943
+    }
+  ],
+  "total_amount": {
+    "value": 7.65,
+    "confidence": 0.914,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

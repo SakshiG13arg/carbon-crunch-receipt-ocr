@@ -1,0 +1,47 @@
+{
+  "file": "X51005230659.jpg",
+  "store_name": {
+    "value": "SWC ENTERPRISE SDN BHD",
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "08/01/2018",
+    "confidence": 0.965,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Sekysen 4, Bandar Utama,",
+      "price": 44300.0,
+      "confidence": 0.934
+    },
+    {
+      "name": "Tel : 03-6057",
+      "price": 1377.0,
+      "confidence": 0.818
+    },
+    {
+      "name": "11:07:06 Nos",
+      "price": 100080332.0,
+      "confidence": 0.505
+    },
+    {
+      "name": "20X30 1KG 1 8.00",
+      "price": 8.0,
+      "confidence": 0.906
+    },
+    {
+      "name": "G = 646 Included In Totel",
+      "price": 0.45,
+      "confidence": 0.633
+    }
+  ],
+  "total_amount": {
+    "value": 1.0,
+    "confidence": 0.937,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

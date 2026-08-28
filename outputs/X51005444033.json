@@ -1,0 +1,47 @@
+{
+  "file": "X51005444033.jpg",
+  "store_name": {
+    "value": "BENS INDEPENDENT GROCER SDN. BHD",
+    "confidence": 0.969,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12/03/18",
+    "confidence": 0.926,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "T: 03-2093 7358 | F: 03-2093",
+      "price": 7359.0,
+      "confidence": 0.903
+    },
+    {
+      "name": "Qry 4 Rounding 0,",
+      "price": 0.0,
+      "confidence": 0.807
+    },
+    {
+      "name": "S = 6% 50.47",
+      "price": 303.0,
+      "confidence": 0.808
+    },
+    {
+      "name": "Z = 0% 23.70",
+      "price": 0.0,
+      "confidence": 0.682
+    },
+    {
+      "name": "BATO",
+      "price": 2201803120255.0,
+      "confidence": 0.55
+    }
+  ],
+  "total_amount": {
+    "value": 77.2,
+    "confidence": 0.866,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,112 @@
+{
+  "file": "X51005719914.jpg",
+  "store_name": {
+    "value": "| MR. D.I.\u00a5.(KUCHAI) SON BHD",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "16-03-18",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "WAIT - 12/",
+      "price": 144.0,
+      "confidence": 0.907
+    },
+    {
+      "name": "9555075106825 1X 8.50",
+      "price": 8.5,
+      "confidence": 0.863
+    },
+    {
+      "name": "AFi2 - 10/",
+      "price": 1000.0,
+      "confidence": 0.767
+    },
+    {
+      "name": "9067170 1X 2.70",
+      "price": 2.7,
+      "confidence": 0.925
+    },
+    {
+      "name": "NI11/3-21 - 12/",
+      "price": 480.0,
+      "confidence": 0.733
+    },
+    {
+      "name": "9082115 1X 2.50",
+      "price": 2.5,
+      "confidence": 0.945
+    },
+    {
+      "name": "DC11/2 - 20/",
+      "price": 160.0,
+      "confidence": 0.787
+    },
+    {
+      "name": "6946759900212 1X 2,50 2,",
+      "price": 50.0,
+      "confidence": 0.907
+    },
+    {
+      "name": "TJ12 - 10/",
+      "price": 100.0,
+      "confidence": 0.903
+    },
+    {
+      "name": "9002148 3X 4.50 13,",
+      "price": 50.0,
+      "confidence": 0.922
+    },
+    {
+      "name": "WA50",
+      "price": 30.0,
+      "confidence": 0.877
+    },
+    {
+      "name": "9750008 1X 6.30",
+      "price": 6.3,
+      "confidence": 0.932
+    },
+    {
+      "name": "OIGO - 12/",
+      "price": 480.0,
+      "confidence": 0.757
+    },
+    {
+      "name": "9045734 1X 7.50 7,",
+      "price": 50.0,
+      "confidence": 0.877
+    },
+    {
+      "name": "1033 - 5/",
+      "price": 200.0,
+      "confidence": 0.713
+    },
+    {
+      "name": "9002107 2X 4.90",
+      "price": 9.8,
+      "confidence": 0.848
+    },
+    {
+      "name": "Item(s) : 8 Qty(s)",
+      "price": 11.0,
+      "confidence": 0.878
+    },
+    {
+      "name": "EOC RM",
+      "price": 53.3,
+      "confidence": 0.853
+    }
+  ],
+  "total_amount": {
+    "value": 53.3,
+    "confidence": 0.822,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,57 @@
+{
+  "file": "X51005441407.jpg",
+  "store_name": {
+    "value": "Geoventure",
+    "confidence": 0.944,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL 03 - 8079",
+      "price": 255.0,
+      "confidence": 0.844
+    },
+    {
+      "name": "Date 5 3/2018 22 52",
+      "price": 33.0,
+      "confidence": 0.872
+    },
+    {
+      "name": "Table No",
+      "price": 38.0,
+      "confidence": 0.902
+    },
+    {
+      "name": "GTEN2 1 65 00 O+0 68",
+      "price": 30.0,
+      "confidence": 0.623
+    },
+    {
+      "name": "Rounding Adjustment RM O",
+      "price": 2.0,
+      "confidence": 0.86
+    },
+    {
+      "name": "$s 6% 60 50 3",
+      "price": 63.0,
+      "confidence": 0.64
+    },
+    {
+      "name": "z 0% 0 00 0",
+      "price": 0.0,
+      "confidence": 0.697
+    }
+  ],
+  "total_amount": {
+    "value": 13.0,
+    "confidence": 0.843,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,47 @@
+{
+  "file": "X51005684949.jpg",
+  "store_name": {
+    "value": "\u00bb WESTERN EASTERN",
+    "confidence": 0.904,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "26-02-2018",
+    "confidence": 0.963,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "; TEL : 03-4043",
+      "price": 7678.0,
+      "confidence": 0.814
+    },
+    {
+      "name": "cot KL 001",
+      "price": 35857.0,
+      "confidence": 0.743
+    },
+    {
+      "name": "s RM7",
+      "price": 42.0,
+      "confidence": 0.673
+    },
+    {
+      "name": "lest TA AMT RM",
+      "price": 7.0,
+      "confidence": 0.84
+    },
+    {
+      "name": "ROUNDING ~",
+      "price": 0.02,
+      "confidence": 0.38
+    }
+  ],
+  "total_amount": {
+    "value": 42.0,
+    "confidence": 0.524,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

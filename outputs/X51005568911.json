@@ -1,0 +1,62 @@
+{
+  "file": "X51005568911.jpg",
+  "store_name": {
+    "value": "MR. D.I.\u00a5. (KUCHAI) SDN BHD",
+    "confidence": 0.923,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "08-03-17",
+    "confidence": 0.851,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "CE72",
+      "price": 10.0,
+      "confidence": 0.907
+    },
+    {
+      "name": "9001620 1X 29.90 29,",
+      "price": 90.0,
+      "confidence": 0.89
+    },
+    {
+      "name": "EC21-41-71 - 10/",
+      "price": 100.0,
+      "confidence": 0.893
+    },
+    {
+      "name": "9063977 1X 2,10",
+      "price": 2.1,
+      "confidence": 0.892
+    },
+    {
+      "name": "LB22 - 20/",
+      "price": 1500.0,
+      "confidence": 0.933
+    },
+    {
+      "name": "9071246 1X 2.50",
+      "price": 2.5,
+      "confidence": 0.85
+    },
+    {
+      "name": "LG32-42 - 10/",
+      "price": 400.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "6909906163107 1X 3.30",
+      "price": 3.3,
+      "confidence": 0.833
+    }
+  ],
+  "total_amount": {
+    "value": 37.8,
+    "confidence": 0.884,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

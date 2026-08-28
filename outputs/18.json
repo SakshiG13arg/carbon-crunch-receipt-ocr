@@ -1,0 +1,52 @@
+{
+  "file": "18.jpg",
+  "store_name": {
+    "value": "Gi r",
+    "confidence": 0.471,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "oa FF TURD DEBIT Se week week 9832",
+      "price": 10.0,
+      "confidence": 0.472
+    },
+    {
+      "name": "reTWoRK TD 0076 APPR CODE",
+      "price": 1740.0,
+      "confidence": 0.629
+    },
+    {
+      "name": "ATp a00n",
+      "price": 42203.0,
+      "confidence": 0.04
+    },
+    {
+      "name": "TERMINAL ee 10:08",
+      "price": 22.0,
+      "confidence": 0.66
+    },
+    {
+      "name": "10% TENS SOLD B",
+      "price": 3318.0,
+      "confidence": 0.312
+    },
+    {
+      "name": "ome emaleal 10:08",
+      "price": 26.0,
+      "confidence": 0.047
+    }
+  ],
+  "total_amount": {
+    "value": 82.38,
+    "confidence": 0.599,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

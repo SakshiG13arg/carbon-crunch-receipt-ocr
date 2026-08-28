@@ -1,0 +1,52 @@
+{
+  "file": "X51005763958.jpg",
+  "store_name": {
+    "value": "SUPER SEVEN CASH & CARRY SCN BHD",
+    "confidence": 0.879,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "27-01-2018",
+    "confidence": 0.944,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Sungai Buloh Seksyen U3 Shah Alam,",
+      "price": 40150.0,
+      "confidence": 0.779
+    },
+    {
+      "name": "TEL : 03",
+      "price": 78599861.0,
+      "confidence": 0.737
+    },
+    {
+      "name": "FAX ; 03",
+      "price": 78599864.0,
+      "confidence": 0.667
+    },
+    {
+      "name": "Rounding Adjustment RMO",
+      "price": 0.0,
+      "confidence": 0.783
+    },
+    {
+      "name": "SR (6%) 55.66",
+      "price": 3.34,
+      "confidence": 0.897
+    },
+    {
+      "name": "ZR (0%) 0.00",
+      "price": 6.0,
+      "confidence": 0.905
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.802,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "file": "X51005605332.jpg",
+  "store_name": {
+    "value": "No 8, Jalan 7/118B, Desa Tun Razak",
+    "confidence": 0.964,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "14/03/18",
+    "confidence": 0.936,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-9201 6281/",
+      "price": 8920.0,
+      "confidence": 0.875
+    },
+    {
+      "name": "LEE WIN LEE Trans",
+      "price": 90243.0,
+      "confidence": 0.952
+    },
+    {
+      "name": "T @ 6% 7.50 0,",
+      "price": 45.0,
+      "confidence": 0.782
+    }
+  ],
+  "total_amount": {
+    "value": 7.95,
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

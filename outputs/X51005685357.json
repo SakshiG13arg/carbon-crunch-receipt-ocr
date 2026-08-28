@@ -1,0 +1,42 @@
+{
+  "file": "X51005685357.jpg",
+  "store_name": {
+    "value": "for sty : Leavy fap Fende-",
+    "confidence": 0.614,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/03/18",
+    "confidence": 0.894,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "ROUNDING",
+      "price": 0.0,
+      "confidence": 0.8
+    },
+    {
+      "name": "NET 79,",
+      "price": 35.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "2RL 60. 00% 7.00",
+      "price": 0.0,
+      "confidence": 0.674
+    },
+    {
+      "name": "\u201cSR @6. 00% - 68, 25",
+      "price": 4.4,
+      "confidence": 0.751
+    }
+  ],
+  "total_amount": {
+    "value": 969.0,
+    "confidence": 0.333,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

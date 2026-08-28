@@ -1,0 +1,37 @@
+{
+  "file": "X51005712017.jpg",
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.952,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18/03/2018",
+    "confidence": 0.953,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "_ Tel No. 03-6092",
+      "price": 1968.0,
+      "confidence": 0.838
+    },
+    {
+      "name": "INV#",
+      "price": 1881904580783.0,
+      "confidence": 0.87
+    },
+    {
+      "name": "Guest Relations Center : 1300-13",
+      "price": 1300.0,
+      "confidence": 0.926
+    }
+  ],
+  "total_amount": {
+    "value": 13.1,
+    "confidence": 0.843,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

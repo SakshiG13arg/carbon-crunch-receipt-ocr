@@ -1,0 +1,42 @@
+{
+  "file": "X00016469671.jpg",
+  "store_name": {
+    "value": "tan cha y yee",
+    "confidence": 0.904,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "2/01/2019",
+    "confidence": 0.825,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Contdiy iy 1 170,09",
+      "price": 170.09,
+      "confidence": 0.378
+    },
+    {
+      "name": "KINGS SAFETY PO",
+      "price": 4.0,
+      "confidence": 0.59
+    },
+    {
+      "name": "Tota} Amount",
+      "price": 0.0,
+      "confidence": 0.497
+    },
+    {
+      "name": "Poe 14",
+      "price": 378.0,
+      "confidence": 0.05
+    }
+  ],
+  "total_amount": {
+    "value": 79.06,
+    "confidence": 0.548,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

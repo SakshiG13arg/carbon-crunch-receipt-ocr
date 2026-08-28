@@ -1,0 +1,47 @@
+{
+  "file": "X51005806692.jpg",
+  "store_name": {
+    "value": "Tax Invoice",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18/02/2018",
+    "confidence": 0.831,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Document No, : KLG",
+      "price": 201130227.0,
+      "confidence": 0.74
+    },
+    {
+      "name": "| Terminal : KLGO",
+      "price": 201.0,
+      "confidence": 0.738
+    },
+    {
+      "name": "PP 3X5",
+      "price": 4.0,
+      "confidence": 0.863
+    },
+    {
+      "name": "Service Charge",
+      "price": 0.0,
+      "confidence": 0.83
+    },
+    {
+      "name": "Rounding Adjustment \u00ab",
+      "price": 0.0,
+      "confidence": 0.792
+    }
+  ],
+  "total_amount": {
+    "value": 367.3,
+    "confidence": 0.779,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

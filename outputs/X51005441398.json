@@ -1,0 +1,37 @@
+{
+  "file": "X51005441398.jpg",
+  "store_name": {
+    "value": "BREWERY TAF",
+    "confidence": 0.843,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "30/03/2618",
+    "confidence": 0.733,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: +693",
+      "price": 62529219.0,
+      "confidence": 0.42
+    },
+    {
+      "name": "Order No oo",
+      "price": 11649.0,
+      "confidence": 0.652
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 6.61,
+      "confidence": 0.773
+    }
+  ],
+  "total_amount": {
+    "value": 189.75,
+    "confidence": 0.895,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

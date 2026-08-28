@@ -1,0 +1,42 @@
+{
+  "file": "X51005763940.jpg",
+  "store_name": {
+    "value": "TT eh",
+    "confidence": 0.394,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "UOB Terminal RM",
+      "price": 60.0,
+      "confidence": 0.695
+    },
+    {
+      "name": "Auth Code : R",
+      "price": 13299.0,
+      "confidence": 0.86
+    },
+    {
+      "name": "$6 = 6.00 %& of 60.00",
+      "price": 3.4,
+      "confidence": 0.787
+    },
+    {
+      "name": "66000200",
+      "price": 7.000020024409121e+27,
+      "confidence": 0.56
+    }
+  ],
+  "total_amount": {
+    "value": 60.0,
+    "confidence": 0.901,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

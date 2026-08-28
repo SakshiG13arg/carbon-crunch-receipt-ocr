@@ -1,0 +1,52 @@
+{
+  "file": "X51005447833.jpg",
+  "store_name": {
+    "value": "SUN WONG KUT SDN BHD",
+    "confidence": 0.845,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/02/18",
+    "confidence": 0.922,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Site",
+      "price": 1046.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "Letephons: 03",
+      "price": 9221345.0,
+      "confidence": 0.46
+    },
+    {
+      "name": "Invoice number",
+      "price": 60000483942.0,
+      "confidence": 0.803
+    },
+    {
+      "name": "39.54 litre Punp &",
+      "price": 7.0,
+      "confidence": 0.828
+    },
+    {
+      "name": "Points Awarded\u2019",
+      "price": 39.0,
+      "confidence": 0.723
+    },
+    {
+      "name": "Diesel & Petrol RON",
+      "price": 95.0,
+      "confidence": 0.863
+    }
+  ],
+  "total_amount": {
+    "value": 88.17,
+    "confidence": 0.748,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

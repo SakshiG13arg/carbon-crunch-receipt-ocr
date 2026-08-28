@@ -1,0 +1,42 @@
+{
+  "file": "X51005806698.jpg",
+  "store_name": {
+    "value": "ADVANCO COMPANY",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28/02/2018",
+    "confidence": 0.874,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "03",
+      "price": 41318972.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "2 27755 5,80",
+      "price": 11.6,
+      "confidence": 0.767
+    },
+    {
+      "name": "[tem Discount 10% \u201c",
+      "price": 1.16,
+      "confidence": 0.743
+    },
+    {
+      "name": "SR 6% 9.85 059",
+      "price": 10.44,
+      "confidence": 0.756
+    }
+  ],
+  "total_amount": {
+    "value": 60.0,
+    "confidence": 0.906,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

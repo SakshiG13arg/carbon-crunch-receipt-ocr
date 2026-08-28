@@ -1,0 +1,32 @@
+{
+  "file": "X51005447842.jpg",
+  "store_name": {
+    "value": "S aN Ne ay",
+    "confidence": 0.403,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "14/03/2018",
+    "confidence": 0.727,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "| TRN: CRO",
+      "price": 8955.0,
+      "confidence": 0.76
+    },
+    {
+      "name": "ZRL=0% 0.90",
+      "price": 0.0,
+      "confidence": 0.93
+    }
+  ],
+  "total_amount": {
+    "value": 0.9,
+    "confidence": 0.72,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

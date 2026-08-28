@@ -1,0 +1,27 @@
+{
+  "file": "X51005568884.jpg",
+  "store_name": {
+    "value": "MR. D.I.Y. SDN BHD",
+    "confidence": 0.858,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "24-11-17",
+    "confidence": 0.648,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "9021937 1X 3.90 3,",
+      "price": 90.0,
+      "confidence": 0.868
+    }
+  ],
+  "total_amount": {
+    "value": 3.9,
+    "confidence": 0.888,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

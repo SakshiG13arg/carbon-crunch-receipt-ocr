@@ -1,0 +1,37 @@
+{
+  "file": "X51005442346.jpg",
+  "store_name": {
+    "value": ", PERNIAGAAN ZHENG HUI : .",
+    "confidence": 0.669,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "16/03/2018",
+    "confidence": 0.676,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Recep,",
+      "price": 800086288.0,
+      "confidence": 0.205
+    },
+    {
+      "name": "Rounding (RM) +",
+      "price": 8.0,
+      "confidence": 0.647
+    },
+    {
+      "name": "Ghange (RM) +",
+      "price": 0.0,
+      "confidence": 0.695
+    }
+  ],
+  "total_amount": {
+    "value": 8.0,
+    "confidence": 0.783,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

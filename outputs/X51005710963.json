@@ -1,0 +1,52 @@
+{
+  "file": "X51005710963.jpg",
+  "store_name": {
+    "value": "TS TOOLS HARDWARE & NACHIRERT SUR DED",
+    "confidence": 0.778,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 03",
+      "price": 58790352.0,
+      "confidence": 0.72
+    },
+    {
+      "name": "SALESPERSON + TIME",
+      "price": 13240200.0,
+      "confidence": 0.495
+    },
+    {
+      "name": "2017 1 7.00",
+      "price": 7.0,
+      "confidence": 0.562
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "ROUNDING _ -0,",
+      "price": 2.0,
+      "confidence": 0.423
+    },
+    {
+      "name": "SR 7.00 6",
+      "price": 0.42,
+      "confidence": 0.67
+    }
+  ],
+  "total_amount": {
+    "value": 7.4,
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

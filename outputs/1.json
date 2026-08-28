@@ -1,0 +1,37 @@
+{
+  "file": "1.jpg",
+  "store_name": {
+    "value": "se . oa",
+    "confidence": 0.617,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "06-28-2014",
+    "confidence": 0.762,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "~ TOMATOES WHOLE NO SALT W/BASIL",
+      "price": 1.59,
+      "confidence": 0.633
+    },
+    {
+      "name": "| ORGANIC OLD _FASHTCNED DATHEAL \u00ab=",
+      "price": 2.69,
+      "confidence": 0.357
+    },
+    {
+      "name": "ar id A-PEPPER BELL EACH XL RED",
+      "price": 0.99,
+      "confidence": 0.765
+    }
+  ],
+  "total_amount": {
+    "value": 38.68,
+    "confidence": 0.823,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,52 @@
+{
+  "file": "X51005568891.jpg",
+  "store_name": {
+    "value": "HON HWA HARDWARE TRADING",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "08/02/2017",
+    "confidence": 0.937,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "+603-9136",
+      "price": 2672.0,
+      "confidence": 0.695
+    },
+    {
+      "name": "Item Discount",
+      "price": 0.0,
+      "confidence": 0.747
+    },
+    {
+      "name": "44 Type: 10 Tolal",
+      "price": 277.9,
+      "confidence": 0.81
+    },
+    {
+      "name": "Discount",
+      "price": 0.8,
+      "confidence": 0.84
+    },
+    {
+      "name": "| Rounding Adj",
+      "price": 0.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "Tofal 261.32 15.68",
+      "price": 277.0,
+      "confidence": 0.922
+    }
+  ],
+  "total_amount": {
+    "value": 277.0,
+    "confidence": 0.857,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

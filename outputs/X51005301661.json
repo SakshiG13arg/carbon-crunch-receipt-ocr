@@ -1,0 +1,72 @@
+{
+  "file": "X51005301661.jpg",
+  "store_name": {
+    "value": "| LIGHTROOM GALLERY SDN BHD",
+    "confidence": 0.896,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "20/12/2017",
+    "confidence": 0.957,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "| Tel:03-3362 4395 Fax:03-3362",
+      "price": 4395.0,
+      "confidence": 0.856
+    },
+    {
+      "name": "Code : 300-C",
+      "price": 1.0,
+      "confidence": 0.747
+    },
+    {
+      "name": "1 * RM 2.83 UNT ( 0.17)=RM",
+      "price": 2.83,
+      "confidence": 0.686
+    },
+    {
+      "name": "a * RM 33.02 UNI ( 3.9G)=RM 66,",
+      "price": 4.0,
+      "confidence": 0.667
+    },
+    {
+      "name": "Service\u2019Charge : RM 0,",
+      "price": 0.0,
+      "confidence": 0.732
+    },
+    {
+      "name": "; TOP*S. : RM 73",
+      "price": 0.0,
+      "confidence": 0.43
+    },
+    {
+      "name": "BANK ACC MBB 5128 4851",
+      "price": 2118.0,
+      "confidence": 0.927
+    },
+    {
+      "name": "BANK ACC AMBANK 888 100 123",
+      "price": 3706.0,
+      "confidence": 0.949
+    },
+    {
+      "name": "Sk @ 6% - 68. 87 4,",
+      "price": 13.0,
+      "confidence": 0.736
+    },
+    {
+      "name": "7R/08/EZ 0. 00 0",
+      "price": 0.0,
+      "confidence": 0.854
+    }
+  ],
+  "total_amount": {
+    "value": 888.0,
+    "confidence": 0.399,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

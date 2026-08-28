@@ -1,0 +1,21 @@
+{
+  "file": "4.jpg",
+  "store_name": {
+    "value": "tind t dy",
+    "confidence": 0.641,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [],
+  "total_amount": {
+    "value": 366.0,
+    "confidence": 0.197,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,52 @@
+{
+  "file": "X51005453729.jpg",
+  "store_name": {
+    "value": ". UAN HING STATIONERY SDN BHD",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "27-03-2018",
+    "confidence": 0.575,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Dursfile 1399 (110 x 35min) 100 SR",
+      "price": 330.0,
+      "confidence": 0.65
+    },
+    {
+      "name": "_ Name Badge (H) @05S",
+      "price": 0.0,
+      "confidence": 0.566
+    },
+    {
+      "name": "809 Metal Name Badge Cip 1 SR",
+      "price": 2120.0,
+      "confidence": 0.806
+    },
+    {
+      "name": "> 100's @ 20",
+      "price": 0.0,
+      "confidence": 0.726
+    },
+    {
+      "name": "Paid Amount",
+      "price": 100.0,
+      "confidence": 0.937
+    },
+    {
+      "name": "iSR@A wee $8.00 +",
+      "price": 4505.0,
+      "confidence": 0.405
+    }
+  ],
+  "total_amount": {
+    "value": 6.0,
+    "confidence": 0.841,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

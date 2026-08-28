@@ -1,0 +1,47 @@
+{
+  "file": "9.jpg",
+  "store_name": {
+    "value": "\u201cYinCo",
+    "confidence": 0.468,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Sore gay SK",
+      "price": 78897.0,
+      "confidence": 0.33
+    },
+    {
+      "name": "og/08/34 ; 11.18",
+      "price": 24.0,
+      "confidence": 0.398
+    },
+    {
+      "name": "m1) EE asosog,",
+      "price": 2878.0,
+      "confidence": 0.16
+    },
+    {
+      "name": "28",
+      "price": 1.82,
+      "confidence": 0.68
+    },
+    {
+      "name": "SUNBEAN BUNS",
+      "price": 776331.0,
+      "confidence": 0.43
+    }
+  ],
+  "total_amount": {
+    "value": 121.92,
+    "confidence": 0.863,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

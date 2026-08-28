@@ -1,0 +1,47 @@
+{
+  "file": "X51005719863.jpg",
+  "store_name": {
+    "value": "7 _ SEN LEE HEONG RESTAURANT | -",
+    "confidence": 0.804,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12-01-2018",
+    "confidence": 0.753,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL 3012-2525903/ 03-6258",
+      "price": 5997.0,
+      "confidence": 0.66
+    },
+    {
+      "name": "| FOOD SR 1 67.00 RM",
+      "price": 47.0,
+      "confidence": 0.793
+    },
+    {
+      "name": "2 > 1,60 BM",
+      "price": 3.0,
+      "confidence": 0.6
+    },
+    {
+      "name": "BST( 6.0%) Amounts RM 4,",
+      "price": 38.0,
+      "confidence": 0.534
+    },
+    {
+      "name": "ROUND ADJ RM",
+      "price": 0.02,
+      "confidence": 0.915
+    }
+  ],
+  "total_amount": {
+    "value": 77.4,
+    "confidence": 0.853,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

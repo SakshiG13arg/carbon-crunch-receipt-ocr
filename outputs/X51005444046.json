@@ -1,0 +1,42 @@
+{
+  "file": "X51005444046.jpg",
+  "store_name": {
+    "value": "STAR GROCER SDN BHD (1171881-W)",
+    "confidence": 0.955,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25/03/18",
+    "confidence": 0.682,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "US GREEN APPLE (175)",
+      "price": 105.0,
+      "confidence": 0.916
+    },
+    {
+      "name": "S = 6% 0.00",
+      "price": 0.0,
+      "confidence": 0.926
+    },
+    {
+      "name": "Z = 0% 66,17",
+      "price": 0.0,
+      "confidence": 0.798
+    },
+    {
+      "name": "Consider PTS",
+      "price": 66.0,
+      "confidence": 0.887
+    }
+  ],
+  "total_amount": {
+    "value": 66.17,
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "file": "X51005441408.jpg",
+  "store_name": {
+    "value": "32 PUB & BISTRO own by CNU TRADING",
+    "confidence": 0.938,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "10-03-2018",
+    "confidence": 0.861,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SR (@ 6%) 4.95",
+      "price": 10.75,
+      "confidence": 0.612
+    }
+  ],
+  "total_amount": {
+    "value": 0.09,
+    "confidence": 0.793,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

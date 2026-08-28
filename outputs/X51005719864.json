@@ -1,0 +1,47 @@
+{
+  "file": "X51005719864.jpg",
+  "store_name": {
+    "value": "FUN N CHEER (MALURD",
+    "confidence": 0.883,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "05/01/2018",
+    "confidence": 0.813,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel + 03~",
+      "price": 4626125356.0,
+      "confidence": 0.567
+    },
+    {
+      "name": "11:44:44 S/P:MAL No",
+      "price": 10200419363.0,
+      "confidence": 0.647
+    },
+    {
+      "name": "0412638 2 14.90",
+      "price": 29.8,
+      "confidence": 0.873
+    },
+    {
+      "name": "SR= 6% 28,11",
+      "price": 1.69,
+      "confidence": 0.682
+    },
+    {
+      "name": "0.00",
+      "price": 0.0,
+      "confidence": 0.91
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.965,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

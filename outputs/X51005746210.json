@@ -1,0 +1,62 @@
+{
+  "file": "X51005746210.jpg",
+  "store_name": {
+    "value": "tp)",
+    "confidence": 0.482,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12 Mar 2018",
+    "confidence": 0.817,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "LKK HOI SIN SAUCE",
+      "price": 2406.0,
+      "confidence": 0.952
+    },
+    {
+      "name": "No of items",
+      "price": 12.0,
+      "confidence": 0.945
+    },
+    {
+      "name": "Rounding:RH",
+      "price": 0.04,
+      "confidence": 0.235
+    },
+    {
+      "name": "Master xxxxxxxxxxxx0000s 145",
+      "price": 108.0,
+      "confidence": 0.597
+    },
+    {
+      "name": "Missed Point Today",
+      "price": 143.0,
+      "confidence": 0.925
+    },
+    {
+      "name": "Z 40.0% 123.90",
+      "price": 0.0,
+      "confidence": 0.805
+    },
+    {
+      "name": "Ref No",
+      "price": 600736645031911.0,
+      "confidence": 0.75
+    },
+    {
+      "name": "Goods Sold Are Not Returnable",
+      "price": 78.0,
+      "confidence": 0.865
+    }
+  ],
+  "total_amount": {
+    "value": 145.1,
+    "confidence": 0.811,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

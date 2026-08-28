@@ -1,0 +1,47 @@
+{
+  "file": "X51005757282.jpg",
+  "store_name": {
+    "value": "fection",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12/09/2017",
+    "confidence": 0.835,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel:012-373",
+      "price": 2096.0,
+      "confidence": 0.935
+    },
+    {
+      "name": "olteNo : 01",
+      "price": 144386.0,
+      "confidence": 0.187
+    },
+    {
+      "name": "1L",
+      "price": 502.0,
+      "confidence": 0.57
+    },
+    {
+      "name": "eeetreneereene ROUNG AME",
+      "price": 0.0,
+      "confidence": 0.287
+    },
+    {
+      "name": "5R=6.00% 23.11",
+      "price": 1.39,
+      "confidence": 0.763
+    }
+  ],
+  "total_amount": {
+    "value": 24.5,
+    "confidence": 0.41,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

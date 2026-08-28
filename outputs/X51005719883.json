@@ -1,0 +1,32 @@
+{
+  "file": "X51005719883.jpg",
+  "store_name": {
+    "value": "LOT P.T. 2811, JALAN ANGSA,",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "17-02-18",
+    "confidence": 0.799,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "gs = 6/ 102.36",
+      "price": 6.14,
+      "confidence": 0.658
+    },
+    {
+      "name": "hae ae cn in plinth pedal part 10a pitta RRR,",
+      "price": 55.0,
+      "confidence": 0.2
+    }
+  ],
+  "total_amount": {
+    "value": 108.5,
+    "confidence": 0.894,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

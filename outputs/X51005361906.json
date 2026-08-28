@@ -1,0 +1,32 @@
+{
+  "file": "X51005361906.jpg",
+  "store_name": {
+    "value": "TEO HENG STATION RY BOOKS",
+    "confidence": 0.807,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "27/01/2018",
+    "confidence": 0.574,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "ROUNDING",
+      "price": 0.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "SR 6.00 25,80",
+      "price": 1.55,
+      "confidence": 0.845
+    }
+  ],
+  "total_amount": {
+    "value": 25.8,
+    "confidence": 0.916,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,47 @@
+{
+  "file": "X51005663309.jpg",
+  "store_name": {
+    "value": "KOH SENG HARDWARE",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 0.903,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 03-62504769 FAX: 03",
+      "price": 62504769.0,
+      "confidence": 0.695
+    },
+    {
+      "name": "3674 10 0653",
+      "price": 5308.0,
+      "confidence": 0.62
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.7
+    },
+    {
+      "name": "ROUNDING 0",
+      "price": 0.0,
+      "confidence": 0.73
+    },
+    {
+      "name": "GR 5.00 4",
+      "price": 0.3,
+      "confidence": 0.73
+    }
+  ],
+  "total_amount": {
+    "value": 10.0,
+    "confidence": 0.953,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

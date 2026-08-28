@@ -1,0 +1,37 @@
+{
+  "file": "X51005453802.jpg",
+  "store_name": {
+    "value": ": afi aa",
+    "confidence": 0.694,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Name Badge (Hy @",
+      "price": 5500.0,
+      "confidence": 0.87
+    },
+    {
+      "name": "1190's @ 20",
+      "price": 0.0,
+      "confidence": 0.525
+    },
+    {
+      "name": "Paid Amount",
+      "price": 200.0,
+      "confidence": 0.917
+    }
+  ],
+  "total_amount": {
+    "value": 159.0,
+    "confidence": 0.789,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

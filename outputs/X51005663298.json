@@ -1,0 +1,57 @@
+{
+  "file": "X51005663298.jpg",
+  "store_name": {
+    "value": "J AL MENDIS-THE MINES",
+    "confidence": 0.829,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.911,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SRI KEMBANGAN,",
+      "price": 43300.0,
+      "confidence": 0.88
+    },
+    {
+      "name": "Table",
+      "price": 23.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "Order#",
+      "price": 116455.0,
+      "confidence": 0.78
+    },
+    {
+      "name": "180321142900_515592_bjcb691918+",
+      "price": 365.0,
+      "confidence": 0.48
+    },
+    {
+      "name": "Serv. Charge (10%): 4,",
+      "price": 13.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "Rounding Ad)",
+      "price": 0.01,
+      "confidence": 0.89
+    },
+    {
+      "name": "Closed: 011 21 03-2018 14:29",
+      "price": 0.0,
+      "confidence": 0.812
+    }
+  ],
+  "total_amount": {
+    "value": 41.3,
+    "confidence": 0.924,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

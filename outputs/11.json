@@ -1,0 +1,27 @@
+{
+  "file": "11.jpg",
+  "store_name": {
+    "value": "ge ge COS SB os a ht Ng aot oe 8,",
+    "confidence": 0.462,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": ">. ra? . PL TORTILLA\u2019S eo PIs",
+      "price": 34.0,
+      "confidence": 0.328
+    }
+  ],
+  "total_amount": {
+    "value": 941.0,
+    "confidence": 0.176,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

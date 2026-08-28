@@ -1,0 +1,72 @@
+{
+  "file": "X51005712021.jpg",
+  "store_name": {
+    "value": "HAPPY SNACKS ENTERPRISE",
+    "confidence": 0.97,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.926,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "BANDAR BARU BATANG KALI,",
+      "price": 44300.0,
+      "confidence": 0.916
+    },
+    {
+      "name": "03",
+      "price": 60570314.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "rade. bi Reg No",
+      "price": 129863660.0,
+      "confidence": 0.354
+    },
+    {
+      "name": "Bi NO: \u201cHPO1",
+      "price": 188357.0,
+      "confidence": 0.147
+    },
+    {
+      "name": "2 SR 9556296307411 1 12.51",
+      "price": 12.51,
+      "confidence": 0.798
+    },
+    {
+      "name": "bad",
+      "price": 88.0,
+      "confidence": 0.2
+    },
+    {
+      "name": "\u00b0 ennnneen nnn O",
+      "price": 0.0,
+      "confidence": 0.193
+    },
+    {
+      "name": "Rounding Adjustment: +",
+      "price": 0.02,
+      "confidence": 0.893
+    },
+    {
+      "name": "~ Amount To Be Paid",
+      "price": 26.8,
+      "confidence": 0.817
+    },
+    {
+      "name": "SR 6.00 25.30",
+      "price": 1.52,
+      "confidence": 0.94
+    }
+  ],
+  "total_amount": {
+    "value": 26.82,
+    "confidence": 0.816,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

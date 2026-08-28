@@ -1,0 +1,21 @@
+{
+  "file": "10.jpg",
+  "store_name": {
+    "value": "* Pe oe ee",
+    "confidence": 0.394,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [],
+  "total_amount": {
+    "value": 14.0,
+    "confidence": 0.597,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

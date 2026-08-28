@@ -1,0 +1,42 @@
+{
+  "file": "X51005444041.jpg",
+  "store_name": {
+    "value": "BENS INDEPENDENT GROCER SDN, BHD",
+    "confidence": 0.957,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "08/03/18",
+    "confidence": 0.859,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "T: 03-2093 7358 | F: 03-2093",
+      "price": 7359.0,
+      "confidence": 0.937
+    },
+    {
+      "name": "Qty 9 Rounding",
+      "price": 0.0,
+      "confidence": 0.875
+    },
+    {
+      "name": "Pmpe (debit) 0012 App: 578149",
+      "price": 81.0,
+      "confidence": 0.843
+    },
+    {
+      "name": "z= 0% 50.40 0,",
+      "price": 0.0,
+      "confidence": 0.695
+    }
+  ],
+  "total_amount": {
+    "value": 81.0,
+    "confidence": 0.944,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

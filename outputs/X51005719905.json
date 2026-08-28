@@ -1,0 +1,52 @@
+{
+  "file": "X51005719905.jpg",
+  "store_name": {
+    "value": "SAINT HEART PASTRY",
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25/03/2018",
+    "confidence": 0.807,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 61372830.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "| Recelpt#: CS00264837 Table",
+      "price": 45.0,
+      "confidence": 0.72
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.853
+    },
+    {
+      "name": "Service Charge",
+      "price": 0.0,
+      "confidence": 0.93
+    },
+    {
+      "name": "| Rounding",
+      "price": 0.0,
+      "confidence": 0.812
+    },
+    {
+      "name": "SR 6 7.74",
+      "price": 0.46,
+      "confidence": 0.945
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

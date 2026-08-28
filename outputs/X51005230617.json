@@ -1,0 +1,47 @@
+{
+  "file": "X51005230617.jpg",
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.959,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18/01/2018",
+    "confidence": 0.949,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel No. 03-4162",
+      "price": 2318.0,
+      "confidence": 0.883
+    },
+    {
+      "name": "INV#",
+      "price": 3281900229170.0,
+      "confidence": 0.825
+    },
+    {
+      "name": "\u00b02 ChichcHuffin",
+      "price": 11.0,
+      "confidence": 0.54
+    },
+    {
+      "name": "Jota? Rounded",
+      "price": 26.6,
+      "confidence": 0.857
+    },
+    {
+      "name": "Customer Service Hotline : 03-2726",
+      "price": 5600.0,
+      "confidence": 0.934
+    }
+  ],
+  "total_amount": {
+    "value": 26.6,
+    "confidence": 0.866,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

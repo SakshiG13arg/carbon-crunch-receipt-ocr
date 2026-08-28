@@ -1,0 +1,102 @@
+{
+  "file": "X00016469623.jpg",
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.942,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Wad? 72a",
+      "price": 12.0,
+      "confidence": 0.455
+    },
+    {
+      "name": "955* 41650193 TX 3.1b",
+      "price": 3.11,
+      "confidence": 0.35
+    },
+    {
+      "name": "KILAT\u00ae EPO AUTU WASH GWAX EW-1000",
+      "price": 11.0,
+      "confidence": 0.499
+    },
+    {
+      "name": "WAdS A",
+      "price": 12.0,
+      "confidence": 0.44
+    },
+    {
+      "name": "\u00a555' 4165001 26 1k 4.62 4,",
+      "price": 62.0,
+      "confidence": 0.433
+    },
+    {
+      "name": "Whdl 277m) MUO",
+      "price": 2572.0,
+      "confidence": 0.432
+    },
+    {
+      "name": "WAG: A",
+      "price": 24.0,
+      "confidence": 0.522
+    },
+    {
+      "name": "OT9Eh760u084 1 \u00a5 14.23 11",
+      "price": 23.0,
+      "confidence": 0.27
+    },
+    {
+      "name": "KEEFNSO AJAIB 99 SERAT WANYI",
+      "price": 9006.0,
+      "confidence": 0.637
+    },
+    {
+      "name": "Wbuo",
+      "price": 18.0,
+      "confidence": 0.597
+    },
+    {
+      "name": "985565140U385 1k 7.45",
+      "price": 7.45,
+      "confidence": 0.603
+    },
+    {
+      "name": "PlizPdlt 4 - 6/",
+      "price": 300.0,
+      "confidence": 0.645
+    },
+    {
+      "name": "9000822 1X 4.80",
+      "price": 4.5,
+      "confidence": 0.632
+    },
+    {
+      "name": "Item(s} : Qty(s)",
+      "price": 15.0,
+      "confidence": 0.403
+    },
+    {
+      "name": "ROUNDING ADJUSIMENT RH",
+      "price": 0.01,
+      "confidence": 0.657
+    },
+    {
+      "name": "WA-11 td U3:58 out 2153 12 ROGdQU",
+      "price": 2902.0,
+      "confidence": 0.303
+    }
+  ],
+  "total_amount": {
+    "value": 30.0,
+    "confidence": 0.881,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

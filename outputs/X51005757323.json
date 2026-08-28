@@ -1,0 +1,52 @@
+{
+  "file": "X51005757323.jpg",
+  "store_name": {
+    "value": "KAWASAN PERINDUSTRIAN BALAKONG,",
+    "confidence": 0.937,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "26-03-18",
+    "confidence": 0.761,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "0Z05 - 5/",
+      "price": 60.0,
+      "confidence": 0.897
+    },
+    {
+      "name": "9074624 1X 19.90",
+      "price": 19.9,
+      "confidence": 0.83
+    },
+    {
+      "name": "WA33 - 100/",
+      "price": 1000.0,
+      "confidence": 0.88
+    },
+    {
+      "name": "9180501 1X 0.80",
+      "price": 0.8,
+      "confidence": 0.93
+    },
+    {
+      "name": "AD41/2 - 5/",
+      "price": 100.0,
+      "confidence": 0.923
+    },
+    {
+      "name": "9067474 1X 7.30 7,",
+      "price": 30.0,
+      "confidence": 0.807
+    }
+  ],
+  "total_amount": {
+    "value": 28.0,
+    "confidence": 0.815,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

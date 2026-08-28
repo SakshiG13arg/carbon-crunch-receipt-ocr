@@ -1,0 +1,42 @@
+{
+  "file": "X51005442338.jpg",
+  "store_name": {
+    "value": "Age ise \u2018",
+    "confidence": 0.657,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "18/09/18",
+    "confidence": 0.426,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL + 7-48",
+      "price": 74004.0,
+      "confidence": 0.35
+    },
+    {
+      "name": "TLRM",
+      "price": 28.6,
+      "confidence": 0.45
+    },
+    {
+      "name": "6x Ost",
+      "price": 0.07,
+      "confidence": 0.44
+    },
+    {
+      "name": "SR (63) 1.20",
+      "price": 0.07,
+      "confidence": 0.69
+    }
+  ],
+  "total_amount": {
+    "value": 917.0,
+    "confidence": 0.134,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

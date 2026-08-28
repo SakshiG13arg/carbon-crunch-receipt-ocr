@@ -1,0 +1,52 @@
+{
+  "file": "X51005442343.jpg",
+  "store_name": {
+    "value": "yong TAT HARDWARE TRADING",
+    "confidence": 0.883,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "ye: 07-2614733 FAK: 0F",
+      "price": 2814133.0,
+      "confidence": 0.255
+    },
+    {
+      "name": "en a 500036862 Date, 1303/",
+      "price": 2015.0,
+      "confidence": 0.42
+    },
+    {
+      "name": "Discount %",
+      "price": 9.0,
+      "confidence": 0.56
+    },
+    {
+      "name": "Rounding =",
+      "price": 0.0,
+      "confidence": 0.697
+    },
+    {
+      "name": "sR 6 67.92",
+      "price": 408.0,
+      "confidence": 0.66
+    },
+    {
+      "name": "ees e702,",
+      "price": 48.0,
+      "confidence": 0.293
+    }
+  ],
+  "total_amount": {
+    "value": 678.0,
+    "confidence": 0.567,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

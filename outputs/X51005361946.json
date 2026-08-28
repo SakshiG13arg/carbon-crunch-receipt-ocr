@@ -1,0 +1,21 @@
+{
+  "file": "X51005361946.jpg",
+  "store_name": {
+    "value": "er,",
+    "confidence": 0.489,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [],
+  "total_amount": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "status": "partial_extraction",
+  "error": null
+}

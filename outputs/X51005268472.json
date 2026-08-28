@@ -1,0 +1,57 @@
+{
+  "file": "X51005268472.jpg",
+  "store_name": {
+    "value": "| ASIA MART",
+    "confidence": 0.848,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "B5862311T004E 1 3.85 3.55",
+      "price": 3.55,
+      "confidence": 0.556
+    },
+    {
+      "name": "| HUY NS LIME S",
+      "price": 6.0,
+      "confidence": 0.534
+    },
+    {
+      "name": "DOREMON CATCAT JOY",
+      "price": 156.0,
+      "confidence": 0.815
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.793
+    },
+    {
+      "name": "Rouriding ;",
+      "price": 0.02,
+      "confidence": 0.693
+    },
+    {
+      "name": "ZRL 0 3.65",
+      "price": 165.0,
+      "confidence": 0.718
+    },
+    {
+      "name": "tere",
+      "price": 1.65,
+      "confidence": 0.267
+    }
+  ],
+  "total_amount": {
+    "value": 3.03,
+    "confidence": 0.866,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

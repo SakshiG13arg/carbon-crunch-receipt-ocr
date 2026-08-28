@@ -1,0 +1,37 @@
+{
+  "file": "X51005361898.jpg",
+  "store_name": {
+    "value": "\u2018TEO HENG STATIONERY & BOOKS",
+    "confidence": 0.853,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "15/01/2018",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tatal Qty. : 2 . \u00a7",
+      "price": 2.0,
+      "confidence": 0.76
+    },
+    {
+      "name": "| ROUNDING : -0,",
+      "price": 2.0,
+      "confidence": 0.848
+    },
+    {
+      "name": "SR 6,00 52.00",
+      "price": 3.12,
+      "confidence": 0.85
+    }
+  ],
+  "total_amount": {
+    "value": 12.0,
+    "confidence": 0.806,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

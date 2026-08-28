@@ -1,0 +1,42 @@
+{
+  "file": "X51005568866.jpg",
+  "store_name": {
+    "value": "an Tae",
+    "confidence": 0.391,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "3 Sept 2017",
+    "confidence": 0.918,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Yen Lee Trans",
+      "price": 304168.0,
+      "confidence": 0.94
+    },
+    {
+      "name": "Member Discount -0,",
+      "price": 58.0,
+      "confidence": 0.733
+    },
+    {
+      "name": "\u2018Rounding Adj",
+      "price": 0.01,
+      "confidence": 0.797
+    },
+    {
+      "name": "T @ 6% 4,75",
+      "price": 0.29,
+      "confidence": 0.882
+    }
+  ],
+  "total_amount": {
+    "value": 5.04,
+    "confidence": 0.842,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

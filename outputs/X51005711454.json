@@ -1,0 +1,57 @@
+{
+  "file": "X51005711454.jpg",
+  "store_name": {
+    "value": "PappaRich BMC",
+    "confidence": 0.909,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "24 Mar 18",
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "NO.19 &",
+      "price": 21.0,
+      "confidence": 0.913
+    },
+    {
+      "name": "GT 10",
+      "price": 164270080.0,
+      "confidence": 0.72
+    },
+    {
+      "name": "2 RO3 N\u2019 LEMAK+fc E @17.83 35",
+      "price": 668.0,
+      "confidence": 0.599
+    },
+    {
+      "name": "10% Srv Chg",
+      "price": 6.25,
+      "confidence": 0.958
+    },
+    {
+      "name": "RND ADJ",
+      "price": 0.02,
+      "confidence": 0.947
+    },
+    {
+      "name": "| TTL ATF RNO",
+      "price": 72.95,
+      "confidence": 0.862
+    },
+    {
+      "name": "Payment 73,",
+      "price": 0.0,
+      "confidence": 0.95
+    }
+  ],
+  "total_amount": {
+    "value": 72.93,
+    "confidence": 0.923,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,37 @@
+{
+  "file": "X51005361950.jpg",
+  "store_name": {
+    "value": "99 SPEED nant 5% Gig)",
+    "confidence": 0.591,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "24-01-18",
+    "confidence": 0.58,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "THVOICE NO: 18287/102/T",
+      "price": 49.0,
+      "confidence": 0.407
+    },
+    {
+      "name": "CHARGE RM 2,",
+      "price": 50.0,
+      "confidence": 0.48
+    },
+    {
+      "name": "z= \u00e9s 2.36",
+      "price": 14.0,
+      "confidence": 0.568
+    }
+  ],
+  "total_amount": {
+    "value": 657.0,
+    "confidence": 0.82,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

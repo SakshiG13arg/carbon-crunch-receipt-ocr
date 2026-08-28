@@ -1,0 +1,52 @@
+{
+  "file": "X51005568829.jpg",
+  "store_name": {
+    "value": "> THAI DELICIOUS RESTAURANT \u2018",
+    "confidence": 0.762,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/02/2017",
+    "confidence": 0.835,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "4 84 THAISTYLE 1 15.00",
+      "price": 15.0,
+      "confidence": 0.765
+    },
+    {
+      "name": "5 \\130 PLAIN RICE 4 1.80",
+      "price": 7.2,
+      "confidence": 0.639
+    },
+    {
+      "name": "6 [113 COCONUT 1 6,50",
+      "price": 650.0,
+      "confidence": 0.697
+    },
+    {
+      "name": "7 116DiISTILLED 1 0.60",
+      "price": 60.0,
+      "confidence": 0.792
+    },
+    {
+      "name": "8 106BCOLD 1 250",
+      "price": 2.5,
+      "confidence": 0.746
+    },
+    {
+      "name": "hy AVERAGE / PAX(S)",
+      "price": 23.2,
+      "confidence": 0.672
+    }
+  ],
+  "total_amount": {
+    "value": 82.0,
+    "confidence": 0.488,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,32 @@
+{
+  "file": "X51005361923.jpg",
+  "store_name": {
+    "value": "\u2018 awed Pov ww e- fey Teme WN IN, \u2014",
+    "confidence": 0.511,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 0.876,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "30546255 NorGi0Go",
+      "price": 76262.0,
+      "confidence": 0.0
+    },
+    {
+      "name": "CASE",
+      "price": 50.2,
+      "confidence": 0.675
+    }
+  ],
+  "total_amount": {
+    "value": 4.2,
+    "confidence": 0.897,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

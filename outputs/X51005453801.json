@@ -1,0 +1,47 @@
+{
+  "file": "X51005453801.jpg",
+  "store_name": {
+    "value": "GL HANDICRAFT & TAILORING",
+    "confidence": 0.84,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Involde No cS",
+      "price": 10012.0,
+      "confidence": 0.69
+    },
+    {
+      "name": "Date 2003/2018",
+      "price": 13.01,
+      "confidence": 0.813
+    },
+    {
+      "name": "Payment",
+      "price": 102.0,
+      "confidence": 0.827
+    },
+    {
+      "name": "SR @ 6% 96 23",
+      "price": 77.0,
+      "confidence": 0.645
+    },
+    {
+      "name": "\u201c\"\"* PLEASE COME AGAIN \u201c",
+      "price": 14.0,
+      "confidence": 0.496
+    }
+  ],
+  "total_amount": {
+    "value": 3.0,
+    "confidence": 0.69,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

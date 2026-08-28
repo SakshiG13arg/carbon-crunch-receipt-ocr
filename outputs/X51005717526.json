@@ -1,0 +1,27 @@
+{
+  "file": "X51005717526.jpg",
+  "store_name": {
+    "value": "y hg Alaf Restaurants Sdn Bhd",
+    "confidence": 0.839,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 0.822,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "1 L McChicken ~",
+      "price": 1.1,
+      "confidence": 0.496
+    }
+  ],
+  "total_amount": {
+    "value": 7.0,
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

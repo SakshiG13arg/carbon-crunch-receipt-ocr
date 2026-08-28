@@ -1,0 +1,47 @@
+{
+  "file": "X51005757324.jpg",
+  "store_name": {
+    "value": "HR. D.I.Y. (MH) SON BHD +",
+    "confidence": 0.748,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25-03-18",
+    "confidence": 0.817,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "3 (",
+      "price": 2054.0,
+      "confidence": 0.18
+    },
+    {
+      "name": "WA10",
+      "price": 12.0,
+      "confidence": 0.853
+    },
+    {
+      "name": "9555493002853 1 26.90",
+      "price": 26.9,
+      "confidence": 0.897
+    },
+    {
+      "name": "J052-63",
+      "price": 20.0,
+      "confidence": 0.887
+    },
+    {
+      "name": "9034713 1X 23.90",
+      "price": 23.9,
+      "confidence": 0.825
+    }
+  ],
+  "total_amount": {
+    "value": 50.8,
+    "confidence": 0.927,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

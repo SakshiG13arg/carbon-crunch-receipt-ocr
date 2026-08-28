@@ -1,0 +1,42 @@
+{
+  "file": "X51005677328.jpg",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE |",
+    "confidence": 0.895,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12/02/2018",
+    "confidence": 0.915,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Foal Qty 4",
+      "price": 630.0,
+      "confidence": 0.278
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.867
+    },
+    {
+      "name": "| Rounding",
+      "price": 0.0,
+      "confidence": 0.785
+    },
+    {
+      "name": "SR 6 5.00",
+      "price": 0.3,
+      "confidence": 0.948
+    }
+  ],
+  "total_amount": {
+    "value": 5.0,
+    "confidence": 0.879,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

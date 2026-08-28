@@ -1,0 +1,92 @@
+{
+  "file": "X51005568855.jpg",
+  "store_name": {
+    "value": "No 8 Jalan 7/118B, Desa Tun Razak",
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "23/12/17",
+    "confidence": 0.916,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-91322435/",
+      "price": 437.0,
+      "confidence": 0.793
+    },
+    {
+      "name": "ainaa | Trans",
+      "price": 309782.0,
+      "confidence": 0.843
+    },
+    {
+      "name": "Member Discount -0,",
+      "price": 42.0,
+      "confidence": 0.912
+    },
+    {
+      "name": "Member Discount -0",
+      "price": 42.0,
+      "confidence": 0.818
+    },
+    {
+      "name": "STAT-PROMO SPEGIAL ~",
+      "price": 3.69,
+      "confidence": 0.73
+    },
+    {
+      "name": "STAT-PROMO SPEGIAL -2",
+      "price": 99.0,
+      "confidence": 0.767
+    },
+    {
+      "name": "STAT-PROMO SPECIAL ~3",
+      "price": 89.0,
+      "confidence": 0.693
+    },
+    {
+      "name": "STAT-PROMO SPEGIAL",
+      "price": 0.91,
+      "confidence": 0.827
+    },
+    {
+      "name": "Rev-BTS Promotion -1",
+      "price": 49.0,
+      "confidence": 0.84
+    },
+    {
+      "name": "Rev-BTS Promotion -7,",
+      "price": 40.0,
+      "confidence": 0.833
+    },
+    {
+      "name": "Rev-BTS Promotion \u201c",
+      "price": 7.14,
+      "confidence": 0.58
+    },
+    {
+      "name": "Item Count",
+      "price": 14.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "T @ 6% ; 69. 90 4,",
+      "price": 18.0,
+      "confidence": 0.706
+    },
+    {
+      "name": "2 @ 0% 66.57 0",
+      "price": 0.0,
+      "confidence": 0.67
+    }
+  ],
+  "total_amount": {
+    "value": 65.0,
+    "confidence": 0.94,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

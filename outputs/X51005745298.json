@@ -1,0 +1,32 @@
+{
+  "file": "X51005745298.jpg",
+  "store_name": {
+    "value": "SPY Peres re rey Ee",
+    "confidence": 0.444,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "31-03-18",
+    "confidence": 0.577,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Rounding RH ~* 4,",
+      "price": 0.0,
+      "confidence": 0.797
+    },
+    {
+      "name": "s = of 3.77",
+      "price": 222.0,
+      "confidence": 0.622
+    }
+  ],
+  "total_amount": {
+    "value": 3.99,
+    "confidence": 0.76,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

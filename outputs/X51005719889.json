@@ -1,0 +1,57 @@
+{
+  "file": "X51005719889.jpg",
+  "store_name": {
+    "value": "EE IETS\u201d TIL",
+    "confidence": 0.41,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 0.956,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "H/P : 016~",
+      "price": 6555553.0,
+      "confidence": 0.713
+    },
+    {
+      "name": "180104074210 TBO11530_ dj\u00a3#537854+",
+      "price": 23.0,
+      "confidence": 0.517
+    },
+    {
+      "name": "Voucher Discount",
+      "price": 0.0,
+      "confidence": 0.937
+    },
+    {
+      "name": "Redeem Point Discount",
+      "price": 0.0,
+      "confidence": 0.945
+    },
+    {
+      "name": "Deposit",
+      "price": 0.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.88
+    },
+    {
+      "name": "Amount (sR)",
+      "price": 39.62,
+      "confidence": 0.733
+    }
+  ],
+  "total_amount": {
+    "value": 42.0,
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

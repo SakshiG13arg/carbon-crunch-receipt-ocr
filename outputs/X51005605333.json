@@ -1,0 +1,57 @@
+{
+  "file": "X51005605333.jpg",
+  "store_name": {
+    "value": "a won so",
+    "confidence": 0.375,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Tel : 03-91424540/",
+      "price": 20.0,
+      "confidence": 0.58
+    },
+    {
+      "name": "O7/O1/18 14:41 Slip No.s",
+      "price": 7010388004.0,
+      "confidence": 0.454
+    },
+    {
+      "name": "Norhasmida Trans",
+      "price": 364810.0,
+      "confidence": 0.677
+    },
+    {
+      "name": "Stat-Great Saving ~\u00a5",
+      "price": 88.0,
+      "confidence": 0.503
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 6.82,
+      "confidence": 0.667
+    },
+    {
+      "name": "T@ & 29.89",
+      "price": 1.78,
+      "confidence": 0.552
+    },
+    {
+      "name": "Fotal Savings",
+      "price": 4.4,
+      "confidence": 0.683
+    }
+  ],
+  "total_amount": {
+    "value": 34.45,
+    "confidence": 0.804,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

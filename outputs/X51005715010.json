@@ -1,0 +1,42 @@
+{
+  "file": "X51005715010.jpg",
+  "store_name": {
+    "value": "watsons\u00ae",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "PUP LESS 30% HAR 18",
+      "price": 2.37,
+      "confidence": 0.69
+    },
+    {
+      "name": "ROUNDING RNO",
+      "price": 2.0,
+      "confidence": 0.84
+    },
+    {
+      "name": "Earned Points",
+      "price": 43.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "Closing Salance",
+      "price": 2307.0,
+      "confidence": 0.67
+    }
+  ],
+  "total_amount": {
+    "value": 88003.0,
+    "confidence": 0.038,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

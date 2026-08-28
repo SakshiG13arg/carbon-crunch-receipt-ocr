@@ -1,0 +1,52 @@
+{
+  "file": "X51005442383.jpg",
+  "store_name": {
+    "value": "CARREFOUR RESTAURANT ; ;",
+    "confidence": 0.636,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "SALESPERSON TIRE: 12:42",
+      "price": 0.0,
+      "confidence": 0.703
+    },
+    {
+      "name": "238 4 10.00",
+      "price": 40.0,
+      "confidence": 0.775
+    },
+    {
+      "name": "1033 ai 3.00",
+      "price": 3.0,
+      "confidence": 0.555
+    },
+    {
+      "name": "DISC",
+      "price": 0.0,
+      "confidence": 0.3
+    },
+    {
+      "name": "SERVICE CHARGE z",
+      "price": 0.0,
+      "confidence": 0.735
+    },
+    {
+      "name": "ROUNDING",
+      "price": 0.02,
+      "confidence": 0.833
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.963,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

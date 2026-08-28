@@ -1,0 +1,37 @@
+{
+  "file": "X51005365179.jpg",
+  "store_name": {
+    "value": "CW KHOO HARDWARE SDN BHD",
+    "confidence": 0.91,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01-03-18",
+    "confidence": 0.871,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : 03-89410243 Fax : 03",
+      "price": 89410243.0,
+      "confidence": 0.777
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.0,
+      "confidence": 0.897
+    },
+    {
+      "name": "SR @ 6% 1 20.00",
+      "price": 1.2,
+      "confidence": 0.878
+    }
+  ],
+  "total_amount": {
+    "value": 36.0,
+    "confidence": 0.843,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

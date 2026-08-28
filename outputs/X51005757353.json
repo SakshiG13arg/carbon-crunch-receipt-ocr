@@ -1,0 +1,52 @@
+{
+  "file": "X51005757353.jpg",
+  "store_name": {
+    "value": "ttn _",
+    "confidence": 0.485,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "94-03-18",
+    "confidence": 0.67,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "UB52 - 20/",
+      "price": 250.0,
+      "confidence": 0.713
+    },
+    {
+      "name": "9072317 1X 3.90",
+      "price": 3.9,
+      "confidence": 0.875
+    },
+    {
+      "name": "UH32 - 10/",
+      "price": 150.0,
+      "confidence": 0.847
+    },
+    {
+      "name": "9072318 1X 6.50",
+      "price": 6.5,
+      "confidence": 0.925
+    },
+    {
+      "name": "KE23-93-53 - 12/",
+      "price": 120.0,
+      "confidence": 0.753
+    },
+    {
+      "name": "9074333 1X 1.90",
+      "price": 1.9,
+      "confidence": 0.917
+    }
+  ],
+  "total_amount": {
+    "value": 12.3,
+    "confidence": 0.934,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "file": "X51005806719.jpg",
+  "store_name": {
+    "value": "SOSTED |",
+    "confidence": 0.93,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "13/01/2015",
+    "confidence": 0.782,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.843
+    }
+  ],
+  "total_amount": {
+    "value": 4.0,
+    "confidence": 0.558,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

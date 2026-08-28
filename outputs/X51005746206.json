@@ -1,0 +1,32 @@
+{
+  "file": "X51005746206.jpg",
+  "store_name": {
+    "value": "CB EEETEIOOTDBESS OO",
+    "confidence": 0.391,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "1-03-2018",
+    "confidence": 0.701,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL:03-7847 2376 FAX:03~-7847",
+      "price": 2378.0,
+      "confidence": 0.75
+    },
+    {
+      "name": "$A (@ 6%) 99.06",
+      "price": 5.94,
+      "confidence": 0.828
+    }
+  ],
+  "total_amount": {
+    "value": 99.06,
+    "confidence": 0.741,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "file": "X51005433492.jpg",
+  "store_name": {
+    "value": "+ pozo/e",
+    "confidence": 0.342,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "05 Mar 2018",
+    "confidence": 0.804,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Invoice #; 0R",
+      "price": 18620502160249.0,
+      "confidence": 0.587
+    },
+    {
+      "name": "$5.50 1 rs",
+      "price": 5.5,
+      "confidence": 0.52
+    },
+    {
+      "name": "Tote! Amount",
+      "price": 8.2,
+      "confidence": 0.412
+    },
+    {
+      "name": "Shange",
+      "price": 0.0,
+      "confidence": 0.615
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.767,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

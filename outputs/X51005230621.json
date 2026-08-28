@@ -1,0 +1,52 @@
+{
+  "file": "X51005230621.jpg",
+  "store_name": {
+    "value": "hhh And hhh Aik nae hi bile eaten",
+    "confidence": 0.451,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "\u2018TEL: 03-80752222{HUNTING LIN) FAX 02",
+      "price": 60752572.0,
+      "confidence": 0.73
+    },
+    {
+      "name": "toooPC x",
+      "price": 2.0,
+      "confidence": 0.577
+    },
+    {
+      "name": "100OPG -#",
+      "price": 5.2,
+      "confidence": 0.36
+    },
+    {
+      "name": "Salata",
+      "price": 7.3,
+      "confidence": 0.525
+    },
+    {
+      "name": "tounding Adjustment ;",
+      "price": 0.0,
+      "confidence": 0.77
+    },
+    {
+      "name": "Payment",
+      "price": 234.0,
+      "confidence": 0.783
+    }
+  ],
+  "total_amount": {
+    "value": 740.0,
+    "confidence": 0.9,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

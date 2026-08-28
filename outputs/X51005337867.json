@@ -1,0 +1,42 @@
+{
+  "file": "X51005337867.jpg",
+  "store_name": {
+    "value": "SY Lex.",
+    "confidence": 0.811,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "22 Mar 18",
+    "confidence": 0.95,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel: 03-4148",
+      "price": 1876.0,
+      "confidence": 0.95
+    },
+    {
+      "name": "10% Srv Chg",
+      "price": 2.59,
+      "confidence": 0.95
+    },
+    {
+      "name": "Rounding",
+      "price": 0.01,
+      "confidence": 0.895
+    },
+    {
+      "name": "Z=QST @0%: 0.00",
+      "price": 0.0,
+      "confidence": 0.685
+    }
+  ],
+  "total_amount": {
+    "value": 30.24,
+    "confidence": 0.909,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

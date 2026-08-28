@@ -1,0 +1,42 @@
+{
+  "file": "X51005677339.jpg",
+  "store_name": {
+    "value": "BEYOND BROTHERS HARDWARE",
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "08/02/2018",
+    "confidence": 0.843,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL. : 03-40211233 FAX : 03",
+      "price": 40223233.0,
+      "confidence": 0.758
+    },
+    {
+      "name": "Caster . USER Time. 11",
+      "price": 14.0,
+      "confidence": 0.75
+    },
+    {
+      "name": "Rounding",
+      "price": 6.9,
+      "confidence": 0.817
+    },
+    {
+      "name": "| SR 6 E030",
+      "price": 360.0,
+      "confidence": 0.542
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.495,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,57 @@
+{
+  "file": "X51005711452.jpg",
+  "store_name": {
+    "value": "Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.958,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.903,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "McDonald\u2019s Shel] Mahkota Cheras DT (#",
+      "price": 36.0,
+      "confidence": 0.935
+    },
+    {
+      "name": "Tel No, 03-9010",
+      "price": 9849.0,
+      "confidence": 0.87
+    },
+    {
+      "name": "INV#",
+      "price": 3621900086840.0,
+      "confidence": 0.67
+    },
+    {
+      "name": "1M McChicken",
+      "price": 9.5,
+      "confidence": 0.823
+    },
+    {
+      "name": "1 McChicken",
+      "price": 5.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "1 SNuggets",
+      "price": 10.9,
+      "confidence": 0.923
+    },
+    {
+      "name": "|} Guest Relations Center : 1300-13",
+      "price": 1300.0,
+      "confidence": 0.792
+    }
+  ],
+  "total_amount": {
+    "value": 25.4,
+    "confidence": 0.832,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

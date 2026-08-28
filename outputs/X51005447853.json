@@ -1,0 +1,47 @@
+{
+  "file": "X51005447853.jpg",
+  "store_name": {
+    "value": "ee oa net ee, bleh ees",
+    "confidence": 0.455,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "134th 5\u00e980i? $5 92",
+      "price": 16.0,
+      "confidence": 0.235
+    },
+    {
+      "name": "eS X RM 12,",
+      "price": 56.0,
+      "confidence": 0.723
+    },
+    {
+      "name": "\u20acS X RH",
+      "price": 15.8,
+      "confidence": 0.677
+    },
+    {
+      "name": "| CUANGE RH",
+      "price": 8.5,
+      "confidence": 0.62
+    },
+    {
+      "name": "z= | 144,56",
+      "price": 400.0,
+      "confidence": 0.425
+    }
+  ],
+  "total_amount": {
+    "value": 141.56,
+    "confidence": 0.744,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

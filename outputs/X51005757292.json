@@ -1,0 +1,32 @@
+{
+  "file": "X51005757292.jpg",
+  "store_name": {
+    "value": "KAWASAN PERINDUSTRIAN BALAKONG,",
+    "confidence": 0.809,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18-03-18",
+    "confidence": 0.783,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "WA38",
+      "price": 100.0,
+      "confidence": 0.807
+    },
+    {
+      "name": "9690059 2X 3.30",
+      "price": 6.6,
+      "confidence": 0.873
+    }
+  ],
+  "total_amount": {
+    "value": 60.0,
+    "confidence": 0.849,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

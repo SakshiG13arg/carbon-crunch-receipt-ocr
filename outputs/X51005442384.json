@@ -1,0 +1,32 @@
+{
+  "file": "X51005442384.jpg",
+  "store_name": {
+    "value": ". UNIHAKKA INTERNATIONAL SDN BHD",
+    "confidence": 0.801,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19 Mar 2018",
+    "confidence": 0.599,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "$2.70 i",
+      "price": 2.7,
+      "confidence": 0.65
+    },
+    {
+      "name": "$6.50 1",
+      "price": 5.5,
+      "confidence": 0.873
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.793,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

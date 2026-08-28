@@ -1,0 +1,47 @@
+{
+  "file": "X51005444040.jpg",
+  "store_name": {
+    "value": "BENS INDEPENDENT GROCER SDN. BHD",
+    "confidence": 0.969,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09/03/18",
+    "confidence": 0.782,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "* T: 03-2093 7358 | F: 03-2093",
+      "price": 7359.0,
+      "confidence": 0.804
+    },
+    {
+      "name": "Qty S$ Pounding",
+      "price": 0.0,
+      "confidence": 0.797
+    },
+    {
+      "name": "S = 6% 100.94",
+      "price": 6.06,
+      "confidence": 0.874
+    },
+    {
+      "name": "Z=0% 26,70",
+      "price": 0.0,
+      "confidence": 0.667
+    },
+    {
+      "name": "\\ BATO",
+      "price": 1201803090220.0,
+      "confidence": 0.53
+    }
+  ],
+  "total_amount": {
+    "value": 133.7,
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

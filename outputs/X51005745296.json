@@ -1,0 +1,72 @@
+{
+  "file": "X51005745296.jpg",
+  "store_name": {
+    "value": "SUSHI MENTAI - PANDAN INDAH |",
+    "confidence": 0.897,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09-04-2018",
+    "confidence": 0.902,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel : +803 2856",
+      "price": 385.0,
+      "confidence": 0.886
+    },
+    {
+      "name": "Table",
+      "price": 113.0,
+      "confidence": 0.69
+    },
+    {
+      "name": "Order#",
+      "price": 275705.0,
+      "confidence": 0.905
+    },
+    {
+      "name": "Date ; 09-04~2018 19:22",
+      "price": 25.0,
+      "confidence": 0.662
+    },
+    {
+      "name": "1x 0.00 0,",
+      "price": 0.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "Sushi 1,",
+      "price": 80.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Sushi 2,",
+      "price": 80.0,
+      "confidence": 0.835
+    },
+    {
+      "name": "| Serv, Charge (10%)",
+      "price": 2.66,
+      "confidence": 0.842
+    },
+    {
+      "name": "Rounding Adj: -0,",
+      "price": 2.0,
+      "confidence": 0.923
+    },
+    {
+      "name": "SR (@ 6%) 29.26 ~=s-_:'1",
+      "price": 78.0,
+      "confidence": 0.682
+    }
+  ],
+  "total_amount": {
+    "value": 26.6,
+    "confidence": 0.935,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

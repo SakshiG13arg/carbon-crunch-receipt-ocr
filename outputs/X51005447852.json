@@ -1,0 +1,37 @@
+{
+  "file": "X51005447852.jpg",
+  "store_name": {
+    "value": "Oe Ye EE",
+    "confidence": 0.505,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "20-02-19",
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "B37 1D, NO s",
+      "price": 191747712.0,
+      "confidence": 0.534
+    },
+    {
+      "name": "INYDICE NO : 18314/102/",
+      "price": 70422.0,
+      "confidence": 0.667
+    },
+    {
+      "name": "z= 0/ 9.90",
+      "price": 0.0,
+      "confidence": 0.645
+    }
+  ],
+  "total_amount": {
+    "value": 9.9,
+    "confidence": 0.829,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

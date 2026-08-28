@@ -1,0 +1,21 @@
+{
+  "file": "X51005676536.jpg",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.952,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 0.825,
+    "low_confidence": false
+  },
+  "items": [],
+  "total_amount": {
+    "value": 93.07,
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

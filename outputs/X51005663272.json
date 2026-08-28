@@ -1,0 +1,42 @@
+{
+  "file": "X51005663272.jpg",
+  "store_name": {
+    "value": "WAHIN HARDWARE SmN BHD",
+    "confidence": 0.699,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Gross. Amount",
+      "price": 40.0,
+      "confidence": 0.795
+    },
+    {
+      "name": "j Rounding Adj",
+      "price": 0.0,
+      "confidence": 0.598
+    },
+    {
+      "name": "Amount Paid =; qZ",
+      "price": 40.0,
+      "confidence": 0.46
+    },
+    {
+      "name": "SRE4Z 40.00 2",
+      "price": 407.0,
+      "confidence": 0.643
+    }
+  ],
+  "total_amount": {
+    "value": 2.4,
+    "confidence": 0.943,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

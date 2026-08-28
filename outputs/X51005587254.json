@@ -1,0 +1,57 @@
+{
+  "file": "X51005587254.jpg",
+  "store_name": {
+    "value": "MYDIN MART SRI MUDA",
+    "confidence": 0.902,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19/03/2017",
+    "confidence": 0.54,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "\u2018 Tel: 03-51217970., Fax : 03",
+      "price": 51218059.0,
+      "confidence": 0.564
+    },
+    {
+      "name": "Terminal: 488 ,-, 5505P0S",
+      "price": 4.0,
+      "confidence": 0.578
+    },
+    {
+      "name": "Trans # : \"",
+      "price": 265018.0,
+      "confidence": 0.657
+    },
+    {
+      "name": "8999002310564 2 * 2.50",
+      "price": 5.03,
+      "confidence": 0.738
+    },
+    {
+      "name": "S = 6% 4.72",
+      "price": 0.28,
+      "confidence": 0.738
+    },
+    {
+      "name": "Z = OF 0.00",
+      "price": 0.0,
+      "confidence": 0.886
+    },
+    {
+      "name": "O6U55050GL88 00002550",
+      "price": 18.0,
+      "confidence": 0.217
+    }
+  ],
+  "total_amount": {
+    "value": 5.0,
+    "confidence": 0.897,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

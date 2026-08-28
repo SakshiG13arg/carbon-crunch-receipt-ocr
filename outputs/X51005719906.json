@@ -1,0 +1,32 @@
+{
+  "file": "X51005719906.jpg",
+  "store_name": {
+    "value": "Zen and coffee 28 S/B",
+    "confidence": 0.961,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25 Mar 2018",
+    "confidence": 0.964,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "S @6% 99,85",
+      "price": 5.95,
+      "confidence": 0.86
+    },
+    {
+      "name": "Tel: 03",
+      "price": 62619337.0,
+      "confidence": 0.87
+    }
+  ],
+  "total_amount": {
+    "value": 626.0,
+    "confidence": 0.365,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

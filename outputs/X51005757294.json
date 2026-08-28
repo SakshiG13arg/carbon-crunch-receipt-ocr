@@ -1,0 +1,32 @@
+{
+  "file": "X51005757294.jpg",
+  "store_name": {
+    "value": "KAWASAN PERINDUSTRIAN BALAKONG,",
+    "confidence": 0.844,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "18-03-18",
+    "confidence": 0.873,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "CC22-52-62",
+      "price": 25.0,
+      "confidence": 0.687
+    },
+    {
+      "name": "9063785 2% \u00a7.30",
+      "price": 106.6,
+      "confidence": 0.703
+    }
+  ],
+  "total_amount": {
+    "value": 6.0,
+    "confidence": 0.735,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

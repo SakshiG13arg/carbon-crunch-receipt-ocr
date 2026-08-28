@@ -1,0 +1,32 @@
+{
+  "file": "X51005806679.jpg",
+  "store_name": {
+    "value": "LEE WAH FLORIST SDN BHD",
+    "confidence": 0.938,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "92/02/2018",
+    "confidence": 0.782,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.687
+    },
+    {
+      "name": "Rounding",
+      "price": 0.02,
+      "confidence": 0.645
+    }
+  ],
+  "total_amount": {
+    "value": 353.0,
+    "confidence": 0.869,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,52 @@
+{
+  "file": "X51005663278.jpg",
+  "store_name": {
+    "value": "TKANO HANDEL SON BHD",
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "23/12/17",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "318d",
+      "price": 2.0,
+      "confidence": 0.455
+    },
+    {
+      "name": "Slip: 000000011",
+      "price": 1000395667.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "Time: 7",
+      "price": 18.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "Trans: 411395068 Staff",
+      "price": 95651.0,
+      "confidence": 0.78
+    },
+    {
+      "name": "BRAIN TREA Drink 1,",
+      "price": 0.0,
+      "confidence": 0.41
+    },
+    {
+      "name": "| Rounding 4d)",
+      "price": 0.0,
+      "confidence": 0.725
+    }
+  ],
+  "total_amount": {
+    "value": 30.0,
+    "confidence": 0.774,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

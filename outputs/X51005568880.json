@@ -1,0 +1,67 @@
+{
+  "file": "X51005568880.jpg",
+  "store_name": {
+    "value": "MR.D.I.Y(M)SDN BHD",
+    "confidence": 0.825,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "5/40/160",
+    "confidence": 0.855,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "9067860 1X 2.70",
+      "price": 2.7,
+      "confidence": 0.895
+    },
+    {
+      "name": "KF12 - 12/",
+      "price": 240.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "9071872 1X 1.60",
+      "price": 1.8,
+      "confidence": 0.865
+    },
+    {
+      "name": "KH22 - 10/",
+      "price": 500.0,
+      "confidence": 0.913
+    },
+    {
+      "name": "6909906183102 1X 3.30",
+      "price": 3.3,
+      "confidence": 0.87
+    },
+    {
+      "name": "KH12 - 10/",
+      "price": 500.0,
+      "confidence": 0.877
+    },
+    {
+      "name": "6909906163103 1X 3.90 3,",
+      "price": 30.0,
+      "confidence": 0.868
+    },
+    {
+      "name": "CK11-22-31 - 10/",
+      "price": 400.0,
+      "confidence": 0.927
+    },
+    {
+      "name": "8720019 2X 2.50",
+      "price": 5.0,
+      "confidence": 0.927
+    }
+  ],
+  "total_amount": {
+    "value": 15.9,
+    "confidence": 0.738,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

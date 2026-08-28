@@ -1,0 +1,62 @@
+{
+  "file": "X51005757201.jpg",
+  "store_name": {
+    "value": "SRD FLR, ASGN TAMAN MALURT SC",
+    "confidence": 0.736,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28/02/2018",
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "VALUED CUSTOMER",
+      "price": 1370001392.0,
+      "confidence": 0.887
+    },
+    {
+      "name": "DISC 10% 8.01",
+      "price": 0.89,
+      "confidence": 0.69
+    },
+    {
+      "name": "DISC 10% 42.25",
+      "price": 0.25,
+      "confidence": 0.723
+    },
+    {
+      "name": "DISC 41% @11.16 ~",
+      "price": 7.74,
+      "confidence": 0.708
+    },
+    {
+      "name": "Rounding Adj -J",
+      "price": 2.0,
+      "confidence": 0.62
+    },
+    {
+      "name": "Item Count 42 Char-j2 Asst",
+      "price": 11.05,
+      "confidence": 0.722
+    },
+    {
+      "name": "Invuice No: 2015u22816082",
+      "price": 100090.0,
+      "confidence": 0.588
+    },
+    {
+      "name": "OR 6Y 83,93",
+      "price": 5.04,
+      "confidence": 0.375
+    }
+  ],
+  "total_amount": {
+    "value": 97.0,
+    "confidence": 0.888,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

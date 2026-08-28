@@ -1,0 +1,62 @@
+{
+  "file": "X51005741929.jpg",
+  "store_name": {
+    "value": ": MyMydin Subang Bestari 2300",
+    "confidence": 0.818,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "15/01/2018",
+    "confidence": 0.813,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "MyMydin Subang Bestari",
+      "price": 2300.0,
+      "confidence": 0.74
+    },
+    {
+      "name": "Tel: 03",
+      "price": 78322935.0,
+      "confidence": 0.3
+    },
+    {
+      "name": "TERMINAL",
+      "price": 1670.0,
+      "confidence": 0.873
+    },
+    {
+      "name": "$55650090368 7 * 5.50 5,",
+      "price": 50.0,
+      "confidence": 0.432
+    },
+    {
+      "name": "Rounding Adjustment 0,",
+      "price": 0.0,
+      "confidence": 0.93
+    },
+    {
+      "name": "PASH",
+      "price": 100.0,
+      "confidence": 0.655
+    },
+    {
+      "name": "5 = 6 5.19",
+      "price": 0.31,
+      "confidence": 0.516
+    },
+    {
+      "name": "Recaipt Wa;",
+      "price": 1670327556.0,
+      "confidence": 0.777
+    }
+  ],
+  "total_amount": {
+    "value": 5.5,
+    "confidence": 0.683,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

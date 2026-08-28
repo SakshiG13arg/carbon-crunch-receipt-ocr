@@ -1,0 +1,47 @@
+{
+  "file": "X51005719904.jpg",
+  "store_name": {
+    "value": "Yam Fresh",
+    "confidence": 0.968,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "2018-03-18",
+    "confidence": 0.939,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel: (603) 6243",
+      "price": 5520.0,
+      "confidence": 0.958
+    },
+    {
+      "name": "ROS Oyster Mee 1 -RM",
+      "price": 9.9,
+      "confidence": 0.542
+    },
+    {
+      "name": "AG7 BlackSugar Ice 1 RN",
+      "price": 7.5,
+      "confidence": 0.49
+    },
+    {
+      "name": "sHerb.J RH",
+      "price": 3.0,
+      "confidence": 0.58
+    },
+    {
+      "name": "$02 Pudding Soybean 1 -RM",
+      "price": 8.9,
+      "confidence": 0.702
+    }
+  ],
+  "total_amount": {
+    "value": 3.0,
+    "confidence": 0.705,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

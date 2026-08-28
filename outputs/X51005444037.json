@@ -1,0 +1,37 @@
+{
+  "file": "X51005444037.jpg",
+  "store_name": {
+    "value": ". Nanclos.",
+    "confidence": 0.755,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28 Mar 18",
+    "confidence": 0.967,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel: 1300-88-6555 Fax: 603-6203",
+      "price": 6355.0,
+      "confidence": 0.944
+    },
+    {
+      "name": "Amt Due",
+      "price": 129.3,
+      "confidence": 0.92
+    },
+    {
+      "name": "Survey Code:MAL",
+      "price": 25.0,
+      "confidence": 0.815
+    }
+  ],
+  "total_amount": {
+    "value": 992.0,
+    "confidence": 0.244,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

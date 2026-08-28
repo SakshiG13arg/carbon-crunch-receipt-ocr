@@ -1,0 +1,42 @@
+{
+  "file": "X51005568885.jpg",
+  "store_name": {
+    "value": "EVERGREEN LIGHT SON BHD",
+    "confidence": 0.901,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TELIFAX: 03-\u00a306097",
+      "price": 19.0,
+      "confidence": 0.733
+    },
+    {
+      "name": "11598 4 1321 S2",
+      "price": 845.0,
+      "confidence": 0.578
+    },
+    {
+      "name": "Tots! GETIE}",
+      "price": 347.0,
+      "confidence": 0.547
+    },
+    {
+      "name": "SER(E]-6% S284",
+      "price": 3.47,
+      "confidence": 0.517
+    }
+  ],
+  "total_amount": {
+    "value": 8.0,
+    "confidence": 0.65,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,77 @@
+{
+  "file": "X00016469672.jpg",
+  "store_name": {
+    "value": "tan chay yee",
+    "confidence": 0.956,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11/01/2019",
+    "confidence": 0.71,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL . 07-5647360 /016-7993391 FAX: 07",
+      "price": 5624059.0,
+      "confidence": 0.707
+    },
+    {
+      "name": "4072 1 60.00 40.00",
+      "price": 80.0,
+      "confidence": 0.746
+    },
+    {
+      "name": "70548 4 160.00 180.00 460,",
+      "price": 0.0,
+      "confidence": 0.658
+    },
+    {
+      "name": "4071 4% i7au 17.00",
+      "price": 17.0,
+      "confidence": 0.534
+    },
+    {
+      "name": "70781 4 10.00 10.00",
+      "price": 10.0,
+      "confidence": 0.694
+    },
+    {
+      "name": "70837 1 6.00 6.00",
+      "price": 6.0,
+      "confidence": 0.828
+    },
+    {
+      "name": "1643 1 8.00 6.09",
+      "price": 4.0,
+      "confidence": 0.784
+    },
+    {
+      "name": "70197 + 10.00 10.00",
+      "price": 10.0,
+      "confidence": 0.736
+    },
+    {
+      "name": "70564 2 18.00 18.00",
+      "price": 36.0,
+      "confidence": 0.594
+    },
+    {
+      "name": "Discount *",
+      "price": 0.0,
+      "confidence": 0.677
+    },
+    {
+      "name": "Rounding \u00a2 0,",
+      "price": 0.0,
+      "confidence": 0.61
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.811,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

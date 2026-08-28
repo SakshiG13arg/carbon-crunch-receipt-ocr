@@ -1,0 +1,27 @@
+{
+  "file": "X51005605286.jpg",
+  "store_name": {
+    "value": "ORD FLR, AEON TAMAN MALURT SC",
+    "confidence": 0.893,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.965,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SR @ 6% 5.57 0,",
+      "price": 33.0,
+      "confidence": 0.828
+    }
+  ],
+  "total_amount": {
+    "value": 5.9,
+    "confidence": 0.933,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

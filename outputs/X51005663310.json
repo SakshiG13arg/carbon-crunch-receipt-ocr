@@ -1,0 +1,42 @@
+{
+  "file": "X51005663310.jpg",
+  "store_name": {
+    "value": "LIM SENG THO HARDWARE FRADING",
+    "confidence": 0.923,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.944,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tei & Fax Mo - 03-6258",
+      "price": 7191.0,
+      "confidence": 0.774
+    },
+    {
+      "name": "03-6258",
+      "price": 7191.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "t oreNo CE",
+      "price": 24388.0,
+      "confidence": 0.78
+    },
+    {
+      "name": "Payment 8",
+      "price": 40.0,
+      "confidence": 0.927
+    }
+  ],
+  "total_amount": {
+    "value": 12.0,
+    "confidence": 0.77,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

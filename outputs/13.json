@@ -1,0 +1,77 @@
+{
+  "file": "13.jpg",
+  "store_name": {
+    "value": "\\ a Ibe AtswoveKce",
+    "confidence": 0.63,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "( B43 > 297",
+      "price": 462.0,
+      "confidence": 0.456
+    },
+    {
+      "name": "TLORENCE $C",
+      "price": 23506.0,
+      "confidence": 0.593
+    },
+    {
+      "name": "bid O2/Us OPH 005049 TEH 49 TRE O",
+      "price": 74.0,
+      "confidence": 0.453
+    },
+    {
+      "name": "GINT caRn bB7asBuIa3s3",
+      "price": 50000.0,
+      "confidence": 0.253
+    },
+    {
+      "name": "SUBIOLAL",
+      "price": 50.0,
+      "confidence": 0.54
+    },
+    {
+      "name": "TON",
+      "price": 50.0,
+      "confidence": 0.525
+    },
+    {
+      "name": "vas NY",
+      "price": 60.0,
+      "confidence": 0.4
+    },
+    {
+      "name": "ClaNE 10\u00b0",
+      "price": 0.0,
+      "confidence": 0.367
+    },
+    {
+      "name": "REF WOUEs",
+      "price": 742.0,
+      "confidence": 0.21
+    },
+    {
+      "name": "0.00 50-05 30",
+      "price": 0.0,
+      "confidence": 0.552
+    },
+    {
+      "name": "Ica 9755 SHES 9287 \"E33",
+      "price": 1992.0,
+      "confidence": 0.492
+    }
+  ],
+  "total_amount": {
+    "value": 50000.0,
+    "confidence": 0.106,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

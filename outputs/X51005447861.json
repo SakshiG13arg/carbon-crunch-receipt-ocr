@@ -1,0 +1,57 @@
+{
+  "file": "X51005447861.jpg",
+  "store_name": {
+    "value": "No 8, Jalan 7/118B, Desa Tun Razak",
+    "confidence": 0.962,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "01/03/18",
+    "confidence": 0.908,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "* Tel : 03-9201 6281/",
+      "price": 6920.0,
+      "confidence": 0.736
+    },
+    {
+      "name": "WONG PEI YI Trans",
+      "price": 114793.0,
+      "confidence": 0.948
+    },
+    {
+      "name": "Member Discount",
+      "price": 1.2,
+      "confidence": 0.89
+    },
+    {
+      "name": "Member Discount",
+      "price": 2.09,
+      "confidence": 0.86
+    },
+    {
+      "name": "Rounding Adi",
+      "price": 0.01,
+      "confidence": 0.883
+    },
+    {
+      "name": "T @ 6% 36. 41",
+      "price": 2.18,
+      "confidence": 0.892
+    },
+    {
+      "name": "Z @ 0% 10, 80 0",
+      "price": 0.0,
+      "confidence": 0.684
+    }
+  ],
+  "total_amount": {
+    "value": 39.0,
+    "confidence": 0.89,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

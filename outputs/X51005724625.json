@@ -1,0 +1,52 @@
+{
+  "file": "X51005724625.jpg",
+  "store_name": {
+    "value": "M8 dedo 9",
+    "confidence": 0.449,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12/03/2078",
+    "confidence": 0.573,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL ; 03-87686092 FAX: 03",
+      "price": 87686092.0,
+      "confidence": 0.75
+    },
+    {
+      "name": "TAMAN DESA",
+      "price": 43800.0,
+      "confidence": 0.937
+    },
+    {
+      "name": "017",
+      "price": 6057770.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "| Rounding",
+      "price": 0.0,
+      "confidence": 0.748
+    },
+    {
+      "name": "| SR 6 267.50",
+      "price": 16.05,
+      "confidence": 0.906
+    }
+  ],
+  "total_amount": {
+    "value": 263.55,
+    "confidence": 0.541,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

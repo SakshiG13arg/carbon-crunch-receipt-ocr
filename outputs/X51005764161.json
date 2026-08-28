@@ -1,0 +1,42 @@
+{
+  "file": "X51005764161.jpg",
+  "store_name": {
+    "value": "LOT PLT, 2811, JALAN ANGSA,",
+    "confidence": 0.821,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28-04-18",
+    "confidence": 0.485,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "@i1 X RM",
+      "price": 8.97,
+      "confidence": 0.688
+    },
+    {
+      "name": "Totst Sales (Inclusive 6ST) RN 98,",
+      "price": 87.0,
+      "confidence": 0.598
+    },
+    {
+      "name": "Rounding Rt 78",
+      "price": 741.0,
+      "confidence": 0.6
+    },
+    {
+      "name": "CREDIT RM 98",
+      "price": 90.0,
+      "confidence": 0.603
+    }
+  ],
+  "total_amount": {
+    "value": 747.0,
+    "confidence": 0.21,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

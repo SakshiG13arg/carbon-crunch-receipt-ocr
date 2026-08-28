@@ -1,0 +1,42 @@
+{
+  "file": "X51005719903.jpg",
+  "store_name": {
+    "value": "* Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.843,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "11/03/2018",
+    "confidence": 0.911,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel No. 03-6259",
+      "price": 6498.0,
+      "confidence": 0.72
+    },
+    {
+      "name": "INV#",
+      "price": 2511900167877.0,
+      "confidence": 0.85
+    },
+    {
+      "name": "2 ChocTop 4,",
+      "price": 0.0,
+      "confidence": 0.89
+    },
+    {
+      "name": "1 McFlurryOreos",
+      "price": 4.4,
+      "confidence": 0.73
+    }
+  ],
+  "total_amount": {
+    "value": 8.5,
+    "confidence": 0.915,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

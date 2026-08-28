@@ -1,0 +1,57 @@
+{
+  "file": "21.jpg",
+  "store_name": {
+    "value": "Dollar Tree Stores, tne.",
+    "confidence": 0.749,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "2/20/44",
+    "confidence": 0.619,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Storell 4581 (305 835",
+      "price": 4004.0,
+      "confidence": 0.507
+    },
+    {
+      "name": "Mant Fl 43147",
+      "price": 4911.0,
+      "confidence": 0.5
+    },
+    {
+      "name": "CLIF BaR 28 1020",
+      "price": 100.0,
+      "confidence": 0.5
+    },
+    {
+      "name": "GENERAL",
+      "price": 0.0,
+      "confidence": 0.51
+    },
+    {
+      "name": "Totat",
+      "price": 0.21,
+      "confidence": 0.495
+    },
+    {
+      "name": "CHANG sess \u00a7",
+      "price": 10.0,
+      "confidence": 0.073
+    },
+    {
+      "name": "there Evervthing \u00ab",
+      "price": 1.0,
+      "confidence": 0.618
+    }
+  ],
+  "total_amount": {
+    "value": 10.0,
+    "confidence": 0.879,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

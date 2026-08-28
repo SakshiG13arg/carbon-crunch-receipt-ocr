@@ -1,0 +1,52 @@
+{
+  "file": "X51005715007.jpg",
+  "store_name": {
+    "value": "KATSON FURNISHING SDN BHO",
+    "confidence": 0.868,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25-03-18",
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Seksyen",
+      "price": 90.0,
+      "confidence": 0.935
+    },
+    {
+      "name": "Tel: 03",
+      "price": 92017701.0,
+      "confidence": 0.895
+    },
+    {
+      "name": "Slip GO00MTW-P",
+      "price": 2000086706.0,
+      "confidence": 0.465
+    },
+    {
+      "name": "Staff: 1710 Athirah = Trans",
+      "price": 1502102697.0,
+      "confidence": 0.843
+    },
+    {
+      "name": "Tten HHo.;",
+      "price": 30001916.0,
+      "confidence": 0.487
+    },
+    {
+      "name": "SRG 17.64 1,06",
+      "price": 18.7,
+      "confidence": 0.662
+    }
+  ],
+  "total_amount": {
+    "value": 18.7,
+    "confidence": 0.806,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

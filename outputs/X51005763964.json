@@ -1,0 +1,37 @@
+{
+  "file": "X51005763964.jpg",
+  "store_name": {
+    "value": "YONG CEN ENTERPRISE bide",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "06/01/2018",
+    "confidence": 0.833,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "SALESPERSON: TIME: 10:47",
+      "price": 0.0,
+      "confidence": 0.78
+    },
+    {
+      "name": "9555223500000 24 258",
+      "price": 61.99,
+      "confidence": 0.94
+    },
+    {
+      "name": "Disc",
+      "price": 0.0,
+      "confidence": 0.555
+    }
+  ],
+  "total_amount": {
+    "value": 24.0,
+    "confidence": 0.767,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

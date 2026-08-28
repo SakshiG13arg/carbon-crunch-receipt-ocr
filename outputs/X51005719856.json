@@ -1,0 +1,37 @@
+{
+  "file": "X51005719856.jpg",
+  "store_name": {
+    "value": "baskin]3 Propbins",
+    "confidence": 0.524,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "18/02/2018",
+    "confidence": 0.635,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Outlet Tel: (603) 6280",
+      "price": 7131.0,
+      "confidence": 0.96
+    },
+    {
+      "name": "POS No : DPC",
+      "price": 11.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "SR 6.0% 20.28",
+      "price": 1.22,
+      "confidence": 0.948
+    }
+  ],
+  "total_amount": {
+    "value": 21.5,
+    "confidence": 0.818,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

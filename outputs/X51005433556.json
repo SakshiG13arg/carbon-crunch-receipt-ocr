@@ -1,0 +1,27 @@
+{
+  "file": "X51005433556.jpg",
+  "store_name": {
+    "value": "Mp2obd",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "11/04/2018",
+    "confidence": 0.692,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Totat",
+      "price": 49.7,
+      "confidence": 0.365
+    }
+  ],
+  "total_amount": {
+    "value": 70.0,
+    "confidence": 0.706,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

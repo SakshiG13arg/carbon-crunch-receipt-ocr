@@ -1,0 +1,37 @@
+{
+  "file": "X51005663311.jpg",
+  "store_name": {
+    "value": "LIM SENG THO HARDWARE TRADING",
+    "confidence": 0.962,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Tel & Fax No : 03-6258",
+      "price": 7191.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "03-6258",
+      "price": 7191.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "Payment \u00b0",
+      "price": 7.0,
+      "confidence": 0.703
+    }
+  ],
+  "total_amount": {
+    "value": 700.0,
+    "confidence": 0.961,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

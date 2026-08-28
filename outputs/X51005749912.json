@@ -1,0 +1,37 @@
+{
+  "file": "X51005749912.jpg",
+  "store_name": {
+    "value": "/ A rary",
+    "confidence": 0.767,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "28-03-18",
+    "confidence": 0.665,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "JA01~04 ~ 2/",
+      "price": 60.0,
+      "confidence": 0.44
+    },
+    {
+      "name": "9072363 1X 29.90 29",
+      "price": 90.0,
+      "confidence": 0.75
+    },
+    {
+      "name": "6942131561408 1X 8.90\u00b0",
+      "price": 8.9,
+      "confidence": 0.48
+    }
+  ],
+  "total_amount": {
+    "value": 38.8,
+    "confidence": 0.838,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

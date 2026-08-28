@@ -1,0 +1,27 @@
+{
+  "file": "2.jpg",
+  "store_name": {
+    "value": "= Give us feedback @ survey.walnart com ara",
+    "confidence": 0.662,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/48/20",
+    "confidence": 0.561,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Zee TERMINAL # SCO",
+      "price": 11004.0,
+      "confidence": 0.468
+    }
+  ],
+  "total_amount": {
+    "value": 49.9,
+    "confidence": 0.523,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

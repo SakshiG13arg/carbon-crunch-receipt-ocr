@@ -1,0 +1,47 @@
+{
+  "file": "X51005442327.jpg",
+  "store_name": {
+    "value": "As oS",
+    "confidence": 0.338,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "48 Mar 2018",
+    "confidence": 0.819,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Invoice #: OR",
+      "price": 48031802170884.0,
+      "confidence": 0.303
+    },
+    {
+      "name": "\u00a5 80,80. 1",
+      "price": 0.5,
+      "confidence": 0.55
+    },
+    {
+      "name": "cw) 1",
+      "price": 3.7,
+      "confidence": 0.593
+    },
+    {
+      "name": "AST @6%",
+      "price": 0.49,
+      "confidence": 0.547
+    },
+    {
+      "name": "@ST REG #",
+      "price": 656195534.0,
+      "confidence": 0.64
+    }
+  ],
+  "total_amount": {
+    "value": 6.6,
+    "confidence": 0.568,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

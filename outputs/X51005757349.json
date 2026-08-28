@@ -1,0 +1,47 @@
+{
+  "file": "X51005757349.jpg",
+  "store_name": {
+    "value": "GOLDEN KEY MAKER",
+    "confidence": 0.965,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL: 03",
+      "price": 58919941.0,
+      "confidence": 0.645
+    },
+    {
+      "name": "S/) + HOE Inv No : CS~",
+      "price": 14134.0,
+      "confidence": 0.647
+    },
+    {
+      "name": "33100 4 4,00 0.00 16,",
+      "price": 0.0,
+      "confidence": 0.858
+    },
+    {
+      "name": "33101 1 5.00 0.00",
+      "price": 5.0,
+      "confidence": 0.74
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.927
+    }
+  ],
+  "total_amount": {
+    "value": 21.0,
+    "confidence": 0.942,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

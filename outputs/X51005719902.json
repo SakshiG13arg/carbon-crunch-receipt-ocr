@@ -1,0 +1,67 @@
+{
+  "file": "X51005719902.jpg",
+  "store_name": {
+    "value": "KING\u2019S CONFECTIONERY \u00a7/B 273500-U (KSB)",
+    "confidence": 0.703,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL NOr~ O42 - 602",
+      "price": 8822.0,
+      "confidence": 0.775
+    },
+    {
+      "name": "Inv No skSB@0051978 Dater11/03/18 21",
+      "price": 20.0,
+      "confidence": 0.728
+    },
+    {
+      "name": "231027 Slice Cak 1 8.70 0 8,",
+      "price": 705.0,
+      "confidence": 0.66
+    },
+    {
+      "name": "251030 Cheese Ta 1 3.40 Q 3,",
+      "price": 405.0,
+      "confidence": 0.827
+    },
+    {
+      "name": "(71153 D/R BUTTE 1 4.20 0 4",
+      "price": 205.0,
+      "confidence": 0.684
+    },
+    {
+      "name": "Aty 8",
+      "price": 25.15,
+      "confidence": 0.743
+    },
+    {
+      "name": "Rounding Adj",
+      "price": 0.0,
+      "confidence": 0.863
+    },
+    {
+      "name": "Due",
+      "price": 20.15,
+      "confidence": 0.71
+    },
+    {
+      "name": "Pay",
+      "price": 20.15,
+      "confidence": 0.84
+    }
+  ],
+  "total_amount": {
+    "value": 6.0,
+    "confidence": 0.857,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,57 @@
+{
+  "file": "X51005255805.jpg",
+  "store_name": {
+    "value": "SAM SAM TRADING CO",
+    "confidence": 0.942,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "29-12-2017",
+    "confidence": 0.769,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL/FAX = 03",
+      "price": 51213881.0,
+      "confidence": 0.563
+    },
+    {
+      "name": "9557368063013 1X 5.20 5",
+      "price": 205.0,
+      "confidence": 0.62
+    },
+    {
+      "name": "88 EZL Aq CYBER MIX COLOR PAPER",
+      "price": 100758.0,
+      "confidence": 0.849
+    },
+    {
+      "name": "2\"\"908 iX 8.99 8",
+      "price": 905.0,
+      "confidence": 0.613
+    },
+    {
+      "name": "BST-6Y RM",
+      "price": 0.8,
+      "confidence": 0.58
+    },
+    {
+      "name": "BST 0% RH",
+      "price": 0.0,
+      "confidence": 0.812
+    },
+    {
+      "name": "| eS SWH Of InveRO",
+      "price": 721136.0,
+      "confidence": 0.306
+    }
+  ],
+  "total_amount": {
+    "value": 14.1,
+    "confidence": 0.937,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

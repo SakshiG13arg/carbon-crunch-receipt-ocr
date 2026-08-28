@@ -1,0 +1,42 @@
+{
+  "file": "X51005433541.jpg",
+  "store_name": {
+    "value": "., Hoxos?",
+    "confidence": 0.419,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Tawar 2018 18",
+      "price": 40.0,
+      "confidence": 0.245
+    },
+    {
+      "name": "snvoice # -oRte",
+      "price": 31402160971.0,
+      "confidence": 0.287
+    },
+    {
+      "name": "AST BO g",
+      "price": 0.48,
+      "confidence": 0.077
+    },
+    {
+      "name": "@sTRES #D0B56\"!",
+      "price": 95584.0,
+      "confidence": 0.37
+    }
+  ],
+  "total_amount": {
+    "value": 8.2,
+    "confidence": 0.736,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "file": "X51005677329.jpg",
+  "store_name": {
+    "value": "Z1eorele \u00abpe",
+    "confidence": 0.349,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "12/02/2018",
+    "confidence": 0.796,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.907
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.937
+    },
+    {
+      "name": "SR 6 255.00",
+      "price": 15.3,
+      "confidence": 0.948
+    }
+  ],
+  "total_amount": {
+    "value": 270.3,
+    "confidence": 0.962,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

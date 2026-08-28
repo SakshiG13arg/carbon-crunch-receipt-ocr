@@ -1,0 +1,42 @@
+{
+  "file": "X51005676537.jpg",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "03/01/2018",
+    "confidence": 0.87,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "\u2014\u2014\u201cToalaty. 2",
+      "price": 9434.0,
+      "confidence": 0.333
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.873
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.955
+    },
+    {
+      "name": "SR 6 89.00",
+      "price": 5.34,
+      "confidence": 0.948
+    }
+  ],
+  "total_amount": {
+    "value": 5.34,
+    "confidence": 0.916,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

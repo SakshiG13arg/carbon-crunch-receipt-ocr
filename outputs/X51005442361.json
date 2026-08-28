@@ -1,0 +1,67 @@
+{
+  "file": "X51005442361.jpg",
+  "store_name": {
+    "value": "Morganfield\u2019s\u201d",
+    "confidence": 0.482,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "2018-03-23",
+    "confidence": 0.631,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Qpen: 18:43:34 Tables",
+      "price": 25.0,
+      "confidence": 0.755
+    },
+    {
+      "name": "+ taghty Spare Rib-> Full SR 106,",
+      "price": 96.0,
+      "confidence": 0.584
+    },
+    {
+      "name": "1 Apale - 35007 SR 13,",
+      "price": 90.0,
+      "confidence": 0.507
+    },
+    {
+      "name": "1 Berry Easy SR",
+      "price": 18.9,
+      "confidence": 0.722
+    },
+    {
+      "name": "1 Aust Rib-eye Steak $R 74,",
+      "price": 90.0,
+      "confidence": 0.778
+    },
+    {
+      "name": "1 Fruity Garden Satad SR",
+      "price": 21.9,
+      "confidence": 0.602
+    },
+    {
+      "name": "2 Hi Asabt t1/2 SR",
+      "price": 77.8,
+      "confidence": 0.405
+    },
+    {
+      "name": "Suo-totai: \u201c",
+      "price": 3.1,
+      "confidence": 0.34
+    },
+    {
+      "name": "SRe aR 559.53",
+      "price": 33.57,
+      "confidence": 0.6
+    }
+  ],
+  "total_amount": {
+    "value": 152.0,
+    "confidence": 0.703,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

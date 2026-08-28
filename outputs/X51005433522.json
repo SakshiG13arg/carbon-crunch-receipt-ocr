@@ -1,0 +1,42 @@
+{
+  "file": "X51005433522.jpg",
+  "store_name": {
+    "value": "UNIHAKICA INTERNATIONAL SDN BHD",
+    "confidence": 0.895,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "10 Mar 2018",
+    "confidence": 0.832,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "10g",
+      "price": 1.1,
+      "confidence": 0.34
+    },
+    {
+      "name": "Totai Amount",
+      "price": 8.26,
+      "confidence": 0.383
+    },
+    {
+      "name": "SST 6%: \u00a7",
+      "price": 46.0,
+      "confidence": 0.31
+    },
+    {
+      "name": "Nelt Tota",
+      "price": 8.2,
+      "confidence": 0.573
+    }
+  ],
+  "total_amount": {
+    "value": 867.0,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

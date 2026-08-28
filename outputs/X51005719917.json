@@ -1,0 +1,67 @@
+{
+  "file": "X51005719917.jpg",
+  "store_name": {
+    "value": "TAX INVOICE",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "26/03/18",
+    "confidence": 0.937,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Order 2 1955 By",
+      "price": 25224.0,
+      "confidence": 0.6
+    },
+    {
+      "name": "Pickup Time: 13:09",
+      "price": 37.0,
+      "confidence": 0.957
+    },
+    {
+      "name": "\u2018L o\"HT (BQ) 20 2P2c-R-7",
+      "price": 30.3,
+      "confidence": 0.277
+    },
+    {
+      "name": "1 9\u201d\"NYC (CP) 21 2P2C-R-<",
+      "price": 30.3,
+      "confidence": 0.533
+    },
+    {
+      "name": "re 27.60",
+      "price": 60.6,
+      "confidence": 0.667
+    },
+    {
+      "name": "Coupon Discount",
+      "price": 27.6,
+      "confidence": 0.848
+    },
+    {
+      "name": "Payment 2",
+      "price": 50.0,
+      "confidence": 0.847
+    },
+    {
+      "name": ", Survey Code: CBC",
+      "price": 261940195554.0,
+      "confidence": 0.71
+    },
+    {
+      "name": "1-300-888",
+      "price": 3333.0,
+      "confidence": 0.0
+    }
+  ],
+  "total_amount": {
+    "value": 33.0,
+    "confidence": 0.928,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

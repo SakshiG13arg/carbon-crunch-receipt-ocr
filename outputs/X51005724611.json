@@ -1,0 +1,47 @@
+{
+  "file": "X51005724611.jpg",
+  "store_name": {
+    "value": "| KEDAI PAPAN YEW CHUAN",
+    "confidence": 0.915,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "27/03/2018",
+    "confidence": 0.845,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03-87686092 FAX: 03",
+      "price": 87686092.0,
+      "confidence": 0.814
+    },
+    {
+      "name": "017",
+      "price": 6057770.0,
+      "confidence": 0.92
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "| \u2018 Rounding",
+      "price": 0.0,
+      "confidence": 0.798
+    },
+    {
+      "name": "SR 6 136.00",
+      "price": 8.16,
+      "confidence": 0.953
+    }
+  ],
+  "total_amount": {
+    "value": 144.16,
+    "confidence": 0.629,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

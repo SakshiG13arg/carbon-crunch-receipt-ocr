@@ -1,0 +1,67 @@
+{
+  "file": "X51005663297.jpg",
+  "store_name": {
+    "value": "BEYOND BROTHERS HARDWARE",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "3 1803 O",
+      "price": 14.0,
+      "confidence": 0.537
+    },
+    {
+      "name": "TEL : 03-40211233 FAX : 03",
+      "price": 40223233.0,
+      "confidence": 0.807
+    },
+    {
+      "name": "\u201cBocNo. : CSG008774T Bate\u2019",
+      "price": 1403018.0,
+      "confidence": 0.48
+    },
+    {
+      "name": "> \u2018BENANG NYLON #",
+      "price": 18.0,
+      "confidence": 0.802
+    },
+    {
+      "name": "MAYBANK- $122 0481",
+      "price": 6723.0,
+      "confidence": 0.858
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.81
+    },
+    {
+      "name": "Zz Pe Rounding ;",
+      "price": 0.02,
+      "confidence": 0.552
+    },
+    {
+      "name": "SR 6 565.50",
+      "price": 33.93,
+      "confidence": 0.943
+    },
+    {
+      "name": "Tatal> \u2014kee en \"",
+      "price": 93.0,
+      "confidence": 0.125
+    }
+  ],
+  "total_amount": {
+    "value": 207.0,
+    "confidence": 0.608,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

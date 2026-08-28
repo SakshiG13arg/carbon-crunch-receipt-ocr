@@ -1,0 +1,42 @@
+{
+  "file": "12.jpg",
+  "store_name": {
+    "value": "WAL* MART",
+    "confidence": 0.412,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/20/07",
+    "confidence": 0.891,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "cugsfeseters Mo \u00a2s",
+      "price": 5.0,
+      "confidence": 0.287
+    },
+    {
+      "name": "ST# 2600 OP# ODOOTESS TEs 17 TRE",
+      "price": 3359.0,
+      "confidence": 0.69
+    },
+    {
+      "name": "HARD TEND =\u2014",
+      "price": 18.75,
+      "confidence": 0.253
+    },
+    {
+      "name": "APPROVAL #",
+      "price": 7190.0,
+      "confidence": 0.96
+    }
+  ],
+  "total_amount": {
+    "value": 1875.0,
+    "confidence": 0.599,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "file": "X51005757233.jpg",
+  "store_name": {
+    "value": "huardian lgalth And Beauty sen fad",
+    "confidence": 0.686,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "09/03/18",
+    "confidence": 0.461,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Fel 05-5682",
+      "price": 9000.0,
+      "confidence": 0.617
+    },
+    {
+      "name": "J2L040375 GEN UR ELS 100120",
+      "price": 9.95,
+      "confidence": 0.493
+    },
+    {
+      "name": "cAI",
+      "price": 10.0,
+      "confidence": 0.4
+    },
+    {
+      "name": "\u00a7 6k 9.39",
+      "price": 0.56,
+      "confidence": 0.685
+    }
+  ],
+  "total_amount": {
+    "value": 5.95,
+    "confidence": 0.699,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

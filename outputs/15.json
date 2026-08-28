@@ -1,0 +1,27 @@
+{
+  "file": "15.jpg",
+  "store_name": {
+    "value": "at bee y",
+    "confidence": 0.517,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Jf Note 1e",
+      "price": 88.0,
+      "confidence": 0.183
+    }
+  ],
+  "total_amount": {
+    "value": 764.0,
+    "confidence": 0.251,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

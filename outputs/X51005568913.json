@@ -1,0 +1,42 @@
+{
+  "file": "X51005568913.jpg",
+  "store_name": {
+    "value": "Lemme",
+    "confidence": 0.3,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "27/07/17",
+    "confidence": 0.948,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Slip",
+      "price": 11000136498.0,
+      "confidence": 0.49
+    },
+    {
+      "name": "Time; 1",
+      "price": 12.0,
+      "confidence": 0.66
+    },
+    {
+      "name": "Trans: 311138194 Staff",
+      "price": 95837.0,
+      "confidence": 0.877
+    },
+    {
+      "name": "Rounding Adj. 0,",
+      "price": 0.0,
+      "confidence": 0.893
+    }
+  ],
+  "total_amount": {
+    "value": 698.0,
+    "confidence": 0.751,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

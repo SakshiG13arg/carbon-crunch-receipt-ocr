@@ -1,0 +1,32 @@
+{
+  "file": "X51005447851.jpg",
+  "store_name": {
+    "value": "/ PASARAYA BORONG PINTAR",
+    "confidence": 0.938,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "30/01/2018",
+    "confidence": 0.755,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TRN: CRO",
+      "price": 2815.0,
+      "confidence": 0.695
+    },
+    {
+      "name": "ZRL=0% 170",
+      "price": 0.0,
+      "confidence": 0.93
+    }
+  ],
+  "total_amount": {
+    "value": 4.7,
+    "confidence": 0.765,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

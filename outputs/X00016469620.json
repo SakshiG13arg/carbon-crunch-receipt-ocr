@@ -1,0 +1,67 @@
+{
+  "file": "X00016469620.jpg",
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.939,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "12-01-19",
+    "confidence": 0.593,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "\u00a3Z10H005",
+      "price": 24.0,
+      "confidence": 0.72
+    },
+    {
+      "name": "8970669 1X 19.00",
+      "price": 19.0,
+      "confidence": 0.728
+    },
+    {
+      "name": "HCO3-7",
+      "price": 15.0,
+      "confidence": 0.697
+    },
+    {
+      "name": "9066468 1X 8.02",
+      "price": 8.02,
+      "confidence": 0.82
+    },
+    {
+      "name": "WAI4-3A",
+      "price": 48.0,
+      "confidence": 0.603
+    },
+    {
+      "name": "9557031100236 TX 3.02",
+      "price": 9.02,
+      "confidence": 0.767
+    },
+    {
+      "name": "Fz-04",
+      "price": 36.0,
+      "confidence": 0.68
+    },
+    {
+      "name": "935818350846 1X 3.88",
+      "price": 3.88,
+      "confidence": 0.693
+    },
+    {
+      "name": "ROUNDING ADJUSTHE} -RH",
+      "price": 0.02,
+      "confidence": 0.755
+    }
+  ],
+  "total_amount": {
+    "value": 39.92,
+    "confidence": 0.888,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

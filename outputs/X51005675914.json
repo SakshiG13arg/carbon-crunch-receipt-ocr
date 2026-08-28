@@ -1,0 +1,62 @@
+{
+  "file": "X51005675914.jpg",
+  "store_name": {
+    "value": "3 PPoVE ean",
+    "confidence": 0.631,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "TEL. : 03-40211233 FAX : 03",
+      "price": 40223233.0,
+      "confidence": 0.577
+    },
+    {
+      "name": "Doc No. > GS00059502 Cate 10/1*/",
+      "price": 2017.0,
+      "confidence": 0.703
+    },
+    {
+      "name": "Castuer ~ USER Time: 18:43",
+      "price": 0.0,
+      "confidence": 0.704
+    },
+    {
+      "name": "PENTENS PUTTY FILLER",
+      "price": 5006.0,
+      "confidence": 0.835
+    },
+    {
+      "name": "MAXILITE 7'L",
+      "price": 14134.0,
+      "confidence": 0.53
+    },
+    {
+      "name": "Discount ; 0,",
+      "price": 0.0,
+      "confidence": 0.687
+    },
+    {
+      "name": "Rounding",
+      "price": 0.01,
+      "confidence": 0.72
+    },
+    {
+      "name": "SR 6 64.00",
+      "price": 384.0,
+      "confidence": 0.818
+    }
+  ],
+  "total_amount": {
+    "value": 64.0,
+    "confidence": 0.716,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

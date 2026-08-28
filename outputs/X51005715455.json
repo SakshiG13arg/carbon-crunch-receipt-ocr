@@ -1,0 +1,32 @@
+{
+  "file": "X51005715455.jpg",
+  "store_name": {
+    "value": "LOT PT. HELL, JALAN ANESA,",
+    "confidence": 0.656,
+    "low_confidence": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "ik AF SAFER 24-M3",
+      "price": 19.0,
+      "confidence": 0.175
+    },
+    {
+      "name": "@2 X FA",
+      "price": 5.3,
+      "confidence": 0.335
+    }
+  ],
+  "total_amount": {
+    "value": 40.0,
+    "confidence": 0.733,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

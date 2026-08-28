@@ -1,0 +1,32 @@
+{
+  "file": "X51005719874.jpg",
+  "store_name": {
+    "value": "NADEJE PRESTIGE SDN BHD",
+    "confidence": 0.96,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "2018/02/22",
+    "confidence": 0.8,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Original Slice 2 RN",
+      "price": 26.0,
+      "confidence": 0.6
+    },
+    {
+      "name": "DoubleChoc Slice 1 RH",
+      "price": 13.0,
+      "confidence": 0.463
+    }
+  ],
+  "total_amount": {
+    "value": 0.0,
+    "confidence": 0.751,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

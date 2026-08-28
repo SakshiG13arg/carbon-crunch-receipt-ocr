@@ -1,0 +1,77 @@
+{
+  "file": "X51005685355.jpg",
+  "store_name": {
+    "value": "RESTORAN IBRAHIM MAJU SB",
+    "confidence": 0.957,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "19/03/2018",
+    "confidence": 0.835,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 87342689.0,
+      "confidence": 0.727
+    },
+    {
+      "name": "INVOICE # + 1",
+      "price": 161698.0,
+      "confidence": 0.752
+    },
+    {
+      "name": "SELF SERVICE",
+      "price": 1000.0,
+      "confidence": 0.943
+    },
+    {
+      "name": "1 MAKANAN 2.30 2",
+      "price": 308.0,
+      "confidence": 0.66
+    },
+    {
+      "name": "1 MAKANAN | 1.40 1",
+      "price": 408.0,
+      "confidence": 0.622
+    },
+    {
+      "name": "1 MAKANAN 1.60 1",
+      "price": 605.0,
+      "confidence": 0.718
+    },
+    {
+      "name": "Round Adjustmt RH",
+      "price": 0.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "fo RM",
+      "price": 5.3,
+      "confidence": 0.807
+    },
+    {
+      "name": "asT 6% Paid RN 0,",
+      "price": 30.0,
+      "confidence": 0.512
+    },
+    {
+      "name": "S=6X 5.00",
+      "price": 0.2,
+      "confidence": 0.767
+    },
+    {
+      "name": "120% 0,00",
+      "price": 0.0,
+      "confidence": 0.77
+    }
+  ],
+  "total_amount": {
+    "value": 992.0,
+    "confidence": 0.328,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

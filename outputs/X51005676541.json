@@ -1,0 +1,42 @@
+{
+  "file": "X51005676541.jpg",
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.954,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "03/01/2018",
+    "confidence": 0.798,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.837
+    },
+    {
+      "name": "~~\" Tota Qty. \u00ab6",
+      "price": 94.87,
+      "confidence": 0.304
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "SR 6 89.50",
+      "price": 5.37,
+      "confidence": 0.95
+    }
+  ],
+  "total_amount": {
+    "value": 89.5,
+    "confidence": 0.893,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

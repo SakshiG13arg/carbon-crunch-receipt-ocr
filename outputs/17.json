@@ -1,0 +1,72 @@
+{
+  "file": "17.jpg",
+  "store_name": {
+    "value": "See back of receipt for your chance",
+    "confidence": 0.835,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "to win",
+      "price": 1000.0,
+      "confidence": 0.747
+    },
+    {
+      "name": "( 910 ) 269",
+      "price": 8756.0,
+      "confidence": 0.568
+    },
+    {
+      "name": "DuRANGO CO",
+      "price": 1303.0,
+      "confidence": 0.293
+    },
+    {
+      "name": "ST# 02270 OP# 000144 TES 02 TRE",
+      "price": 3080.0,
+      "confidence": 0.706
+    },
+    {
+      "name": "CAMPART TOM O73447b01213 1",
+      "price": 2.98,
+      "confidence": 0.468
+    },
+    {
+      "name": "HARD SALAKT 020633960343 F",
+      "price": 3.43,
+      "confidence": 0.628
+    },
+    {
+      "name": "PILLS WHITE 068113113619 F 1",
+      "price": 0.0,
+      "confidence": 0.67
+    },
+    {
+      "name": "Tex 1 7.900 x",
+      "price": 1.07,
+      "confidence": 0.526
+    },
+    {
+      "name": "@ ITEMS SOLD",
+      "price": 16.0,
+      "confidence": 0.688
+    },
+    {
+      "name": "1 qed, 3041 466, 0669",
+      "price": 7562272.0,
+      "confidence": 0.392
+    }
+  ],
+  "total_amount": {
+    "value": 38.68,
+    "confidence": 0.664,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

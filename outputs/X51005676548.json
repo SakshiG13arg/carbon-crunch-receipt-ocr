@@ -1,0 +1,42 @@
+{
+  "file": "X51005676548.jpg",
+  "store_name": {
+    "value": "a vwRPol olf fe,",
+    "confidence": 0.602,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "16/01/2018",
+    "confidence": 0.811,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.82
+    },
+    {
+      "name": "Rounding ~",
+      "price": 0.0,
+      "confidence": 0.63
+    },
+    {
+      "name": "SR 6 10.50",
+      "price": 0.63,
+      "confidence": 0.96
+    }
+  ],
+  "total_amount": {
+    "value": 50.0,
+    "confidence": 0.877,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

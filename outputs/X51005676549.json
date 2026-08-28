@@ -1,0 +1,42 @@
+{
+  "file": "X51005676549.jpg",
+  "store_name": {
+    "value": "3 'eOlolt woo",
+    "confidence": 0.552,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 0.884,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "_ TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.748
+    },
+    {
+      "name": "| Discount",
+      "price": 0.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "| Rounding",
+      "price": 0.0,
+      "confidence": 0.66
+    },
+    {
+      "name": "| SR 6 37.50",
+      "price": 225.0,
+      "confidence": 0.878
+    }
+  ],
+  "total_amount": {
+    "value": 3.0,
+    "confidence": 0.917,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,57 @@
+{
+  "file": "3.jpg",
+  "store_name": {
+    "value": "See, back oF re you chance",
+    "confidence": 0.697,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "04/27/19",
+    "confidence": 0.829,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "AC_ACN CHDDR 007874202906 F",
+      "price": 6.98,
+      "confidence": 0.368
+    },
+    {
+      "name": "HARD/PROV/DC go7g?a2I9410 F",
+      "price": 2.68,
+      "confidence": 0.3
+    },
+    {
+      "name": "STOK LY SWI oodiz7i02774 F",
+      "price": 4427.0,
+      "confidence": 0.56
+    },
+    {
+      "name": "ROLLS 007874215416 F",
+      "price": 1289.0,
+      "confidence": 0.785
+    },
+    {
+      "name": "TR HS FRA 4 002240062190",
+      "price": 2.74,
+      "confidence": 0.482
+    },
+    {
+      "name": "WAS 4.54 YOU SAVED",
+      "price": 0.64,
+      "confidence": 0.87
+    },
+    {
+      "name": "nna TOT \u00ab",
+      "price": 144.02,
+      "confidence": 0.167
+    }
+  ],
+  "total_amount": {
+    "value": 972.0,
+    "confidence": 0.202,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

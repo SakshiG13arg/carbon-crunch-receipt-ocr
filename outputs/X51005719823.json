@@ -1,0 +1,67 @@
+{
+  "file": "X51005719823.jpg",
+  "store_name": {
+    "value": "SIMPLIFIED TAX INVOICE",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "29/01/2018",
+    "confidence": 0.903,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 03-6243 8480 FAX: 03-4263",
+      "price": 8480.0,
+      "confidence": 0.932
+    },
+    {
+      "name": "SALESPERSON : C2 TIME: 12:09",
+      "price": 0.0,
+      "confidence": 0.608
+    },
+    {
+      "name": "930602 4 3.00 12",
+      "price": 2.0,
+      "confidence": 0.895
+    },
+    {
+      "name": "9556492002837 4 3.00",
+      "price": 12002.0,
+      "confidence": 0.703
+    },
+    {
+      "name": "| DISc",
+      "price": 0.0,
+      "confidence": 0.58
+    },
+    {
+      "name": "6ST",
+      "price": 1.26,
+      "confidence": 0.83
+    },
+    {
+      "name": "ROUNDING 0,",
+      "price": 0.0,
+      "confidence": 0.49
+    },
+    {
+      "name": "MASTER",
+      "price": 44.2,
+      "confidence": 0.795
+    },
+    {
+      "name": "SR 20.94}",
+      "price": 1.26,
+      "confidence": 0.837
+    }
+  ],
+  "total_amount": {
+    "value": 14.0,
+    "confidence": 0.857,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

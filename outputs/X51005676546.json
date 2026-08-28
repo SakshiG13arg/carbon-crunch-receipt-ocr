@@ -1,0 +1,42 @@
+{
+  "file": "X51005676546.jpg",
+  "store_name": {
+    "value": "ZiRol OF",
+    "confidence": 0.384,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "11/01/2018",
+    "confidence": 0.869,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03",
+      "price": 40210276.0,
+      "confidence": 0.917
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.923
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.9
+    },
+    {
+      "name": "SR 6 20.00",
+      "price": 1.2,
+      "confidence": 0.925
+    }
+  ],
+  "total_amount": {
+    "value": 2.0,
+    "confidence": 0.625,
+    "low_confidence": true
+  },
+  "status": "ok",
+  "error": null
+}

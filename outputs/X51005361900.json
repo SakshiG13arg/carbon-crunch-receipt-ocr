@@ -1,0 +1,47 @@
+{
+  "file": "X51005361900.jpg",
+  "store_name": {
+    "value": "EE CO",
+    "confidence": 0.412,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "23/01/2018",
+    "confidence": 0.86,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL: 03-3271 9872 FAX: 03-3271",
+      "price": 7481.0,
+      "confidence": 0.543
+    },
+    {
+      "name": "9587546631393 \u00ab6 208 0.00 10,",
+      "price": 38.0,
+      "confidence": 0.664
+    },
+    {
+      "name": "SUB-TOTAISEBO <A",
+      "price": 16.98,
+      "confidence": 0.505
+    },
+    {
+      "name": "ROUNDING Wy. yy,\" \\",
+      "price": 0.0,
+      "confidence": 0.696
+    },
+    {
+      "name": "SR 6.00 16.98",
+      "price": 1.02,
+      "confidence": 0.91
+    }
+  ],
+  "total_amount": {
+    "value": 16.98,
+    "confidence": 0.866,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,32 @@
+{
+  "file": "X51005442375.jpg",
+  "store_name": {
+    "value": "Anz ie :",
+    "confidence": 0.522,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "26 Mar 2018",
+    "confidence": 0.614,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "$5.50 i",
+      "price": 5.5,
+      "confidence": 0.687
+    },
+    {
+      "name": "$3.00 t",
+      "price": 3.0,
+      "confidence": 0.603
+    }
+  ],
+  "total_amount": {
+    "value": 8.5,
+    "confidence": 0.949,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

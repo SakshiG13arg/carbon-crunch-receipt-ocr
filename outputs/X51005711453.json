@@ -1,0 +1,52 @@
+{
+  "file": "X51005711453.jpg",
+  "store_name": {
+    "value": "ae fy /",
+    "confidence": 0.608,
+    "low_confidence": true
+  },
+  "date": {
+    "value": "10/03/2018",
+    "confidence": 0.953,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "McDonald\u2019s Shel] Mahkota Cheras DT (#",
+      "price": 36.0,
+      "confidence": 0.832
+    },
+    {
+      "name": "Tel No. 03-9010",
+      "price": 9849.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "INV#",
+      "price": 3621900059163.0,
+      "confidence": 0.525
+    },
+    {
+      "name": "1 M Coke",
+      "price": 3.5,
+      "confidence": 0.892
+    },
+    {
+      "name": "1 KeChicken",
+      "price": 5.0,
+      "confidence": 0.757
+    },
+    {
+      "name": "Tota] Rounded",
+      "price": 8.5,
+      "confidence": 0.9
+    }
+  ],
+  "total_amount": {
+    "value": 8.5,
+    "confidence": 0.903,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

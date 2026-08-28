@@ -1,0 +1,62 @@
+{
+  "file": "X00016469622.jpg",
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.939,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "25/12/2018",
+    "confidence": 0.664,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "NO 422 124 JALAN DEDAP",
+      "price": 13.0,
+      "confidence": 0.858
+    },
+    {
+      "name": "TEL G7",
+      "price": 3523888.0,
+      "confidence": 0.655
+    },
+    {
+      "name": "Castuer USER Time",
+      "price": 123100.0,
+      "confidence": 0.583
+    },
+    {
+      "name": "ELEGANT SUH TRBAG",
+      "price": 15.0,
+      "confidence": 0.615
+    },
+    {
+      "name": "TowlQy 1 ~",
+      "price": 8091.0,
+      "confidence": 0.385
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.87
+    },
+    {
+      "name": "Rounding +",
+      "price": 1.0,
+      "confidence": 0.36
+    },
+    {
+      "name": "SR i) 80.91",
+      "price": 0.0,
+      "confidence": 0.73
+    }
+  ],
+  "total_amount": {
+    "value": 6091.0,
+    "confidence": 0.922,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

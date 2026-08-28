@@ -1,0 +1,57 @@
+{
+  "file": "X51005447839.jpg",
+  "store_name": {
+    "value": "RESTAURANT JIAWEI",
+    "confidence": 0.73,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "9/3/2018",
+    "confidence": 0.917,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Table",
+      "price": 16.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "1 35. 00 0",
+      "price": 0.0,
+      "confidence": 0.926
+    },
+    {
+      "name": "{ 16. 00",
+      "price": 6.0,
+      "confidence": 0.882
+    },
+    {
+      "name": "1 10. 00 6",
+      "price": 0.0,
+      "confidence": 0.864
+    },
+    {
+      "name": "2 0. 60 0. 00",
+      "price": 1.2,
+      "confidence": 0.847
+    },
+    {
+      "name": "| Service Charge \" RM 0",
+      "price": 0.0,
+      "confidence": 0.823
+    },
+    {
+      "name": "Rounding Adjustment : RM 0",
+      "price": 0.0,
+      "confidence": 0.903
+    }
+  ],
+  "total_amount": {
+    "value": 20.0,
+    "confidence": 0.944,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

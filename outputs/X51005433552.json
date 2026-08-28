@@ -1,0 +1,52 @@
+{
+  "file": "X51005433552.jpg",
+  "store_name": {
+    "value": "WARAKUYA PERMAS CITY SON BHD",
+    "confidence": 0.947,
+    "low_confidence": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "low_confidence": true
+  },
+  "items": [
+    {
+      "name": "Tel 0111-888",
+      "price": 0.0,
+      "confidence": 0.632
+    },
+    {
+      "name": "1 SALMON SHIO SET f 21,",
+      "price": 90.0,
+      "confidence": 0.592
+    },
+    {
+      "name": "4 iCEDGREENTEA = >",
+      "price": 4.0,
+      "confidence": 0.502
+    },
+    {
+      "name": "6st 0 6%",
+      "price": 427.0,
+      "confidence": 0.458
+    },
+    {
+      "name": "Rounding Ady: ~",
+      "price": 0.08,
+      "confidence": 0.547
+    },
+    {
+      "name": "SR vi a6",
+      "price": 3.87,
+      "confidence": 0.652
+    }
+  ],
+  "total_amount": {
+    "value": 60.0,
+    "confidence": 0.713,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "file": "X51005568914.jpg",
+  "store_name": {
+    "value": "TKANO HANDEL SDN BHD",
+    "confidence": 0.933,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "09/08/17",
+    "confidence": 0.972,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "Slip",
+      "price": 11000140428.0,
+      "confidence": 0.645
+    },
+    {
+      "name": "Time: 1",
+      "price": 6.0,
+      "confidence": 0.88
+    },
+    {
+      "name": "Trans: 311140123 Staff",
+      "price": 96728.0,
+      "confidence": 0.938
+    },
+    {
+      "name": "Rounding Adj,",
+      "price": 0.0,
+      "confidence": 0.923
+    }
+  ],
+  "total_amount": {
+    "value": 99.8,
+    "confidence": 0.848,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}

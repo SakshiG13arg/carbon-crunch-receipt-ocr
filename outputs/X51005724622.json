@@ -1,0 +1,52 @@
+{
+  "file": "X51005724622.jpg",
+  "store_name": {
+    "value": "Ge R",
+    "confidence": 0.849,
+    "low_confidence": false
+  },
+  "date": {
+    "value": "07/03/2018",
+    "confidence": 0.79,
+    "low_confidence": false
+  },
+  "items": [
+    {
+      "name": "TEL : 03-87686092 FAX: 03",
+      "price": 87686092.0,
+      "confidence": 0.764
+    },
+    {
+      "name": "TAMAN DESA",
+      "price": 43800.0,
+      "confidence": 0.923
+    },
+    {
+      "name": "017",
+      "price": 6057770.0,
+      "confidence": 0.91
+    },
+    {
+      "name": "Discount",
+      "price": 0.0,
+      "confidence": 0.927
+    },
+    {
+      "name": "Rounding",
+      "price": 0.0,
+      "confidence": 0.923
+    },
+    {
+      "name": "| SR 6 86.00",
+      "price": 6.16,
+      "confidence": 0.774
+    }
+  ],
+  "total_amount": {
+    "value": 8.0,
+    "confidence": 0.943,
+    "low_confidence": false
+  },
+  "status": "ok",
+  "error": null
+}
